@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-11-27",
+ "checked_on": "2026-11-28",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -946,19 +946,6 @@
    "issues": [
     "Shown for 12 guests; the register allows 10 places"
    ]
-  },
-  "c841b6b9-0e9f-4c71-b9d6-73903114a683": {
-   "name": "Can Simo",
-   "slug": "can-simo",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2568-E",
-   "register_licence": "ETV2568E",
-   "register_places": 8,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA VENTURA",
-   "issues": []
   },
   "4cbc29a5-782c-44d1-8ee3-98e62a628245": {
    "name": "Can Timo",
@@ -3267,7 +3254,7 @@
  "counts": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 242
+  "verified": 241
  },
  "hidden": [],
  "flagged": [

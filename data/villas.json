@@ -1145,7 +1145,7 @@
   "v_uuid": "e7a2a8ce-63de-4933-bdb2-0d134e076a3b",
   "nightly_from": 1573,
   "nightly_to": 4400,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 9,
   "real_bathrooms": 11,
   "licence_check": {
@@ -6016,10 +6016,6 @@
     0.5
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-bayona",
     1.0
    ],
@@ -10486,10 +10482,6 @@
     3.5
    ],
    [
-    "can-simo",
-    3.5
-   ],
-   [
     "cana-safari",
     3.5
    ],
@@ -11563,10 +11555,6 @@
     4.0
    ],
    [
-    "can-simo",
-    4.0
-   ],
-   [
     "casa-monigue",
     4.0
    ],
@@ -12338,10 +12326,6 @@
     0.5
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-monigue",
     1.0
    ],
@@ -12827,10 +12811,6 @@
    [
     "villa-serenza",
     0.5
-   ],
-   [
-    "can-simo",
-    1.0
    ],
    [
     "casa-monigue",
@@ -15723,10 +15703,6 @@
   },
   "near": [
    [
-    "can-simo",
-    0.5
-   ],
-   [
     "casa-monigue",
     0.5
    ],
@@ -17932,10 +17908,6 @@
    ],
    [
     "can-encore",
-    1.5
-   ],
-   [
-    "can-simo",
     1.5
    ],
    [
@@ -26012,10 +25984,6 @@
     3.0
    ],
    [
-    "can-simo",
-    3.0
-   ],
-   [
     "cana-safari",
     3.0
    ],
@@ -28318,9 +28286,9 @@
   "lng": 1.30985,
   "v_id": 220,
   "v_uuid": "931a43ed-023e-43ea-989d-3fe9ca5536c3",
-  "nightly_from": 755,
+  "nightly_from": 880,
   "nightly_to": 2515,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -29672,10 +29640,6 @@
     4.0
    ],
    [
-    "can-simo",
-    4.0
-   ],
-   [
     "cana-safari",
     4.0
    ],
@@ -30121,10 +30085,6 @@
    ],
    [
     "can-scarlett",
-    5.0
-   ],
-   [
-    "can-simo",
     5.0
    ],
    [
@@ -35182,7 +35142,7 @@
   "v_uuid": "4cbc29a5-782c-44d1-8ee3-98e62a628245",
   "nightly_from": 629,
   "nightly_to": 2138,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 5,
   "real_bathrooms": 3,
   "licence_check": {
@@ -36356,10 +36316,6 @@
    ],
    [
     "can-nemo",
-    3.0
-   ],
-   [
-    "can-simo",
     3.0
    ],
    [
@@ -37896,10 +37852,6 @@
     3.5
    ],
    [
-    "can-simo",
-    3.5
-   ],
-   [
     "cana-gotas",
     3.5
    ],
@@ -38582,10 +38534,6 @@
     1.5
    ],
    [
-    "can-simo",
-    1.5
-   ],
-   [
     "casa-monigue",
     1.5
    ],
@@ -39120,10 +39068,6 @@
    [
     "villa-kni",
     2.5
-   ],
-   [
-    "can-simo",
-    3.0
    ],
    [
     "cana-safari",
@@ -40247,10 +40191,6 @@
     5.0
    ],
    [
-    "can-simo",
-    5.0
-   ],
-   [
     "cana-safari",
     5.0
    ],
@@ -40785,10 +40725,6 @@
    ],
    [
     "can-nemo",
-    0.5
-   ],
-   [
-    "can-simo",
     0.5
    ],
    [
@@ -42388,10 +42324,6 @@
     3.5
    ],
    [
-    "can-simo",
-    3.5
-   ],
-   [
     "cana-gotas",
     3.5
    ],
@@ -43598,10 +43530,6 @@
    ],
    [
     "can-scarlett",
-    2.0
-   ],
-   [
-    "can-simo",
     2.0
    ],
    [
@@ -45130,7 +45058,7 @@
   "v_uuid": "81418f3f-88f2-49b2-8db8-406152f316f5",
   "nightly_from": 5972,
   "nightly_to": 7072,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -45176,10 +45104,6 @@
    [
     "villa-marti",
     0.5
-   ],
-   [
-    "can-simo",
-    1.0
    ],
    [
     "cana-safari",
@@ -50173,10 +50097,6 @@
     0.5
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-bayona",
     1.0
    ],
@@ -52615,10 +52535,6 @@
     4.0
    ],
    [
-    "can-simo",
-    4.0
-   ],
-   [
     "cana-safari",
     4.0
    ],
@@ -54878,10 +54794,6 @@
     0.5
    ],
    [
-    "can-simo",
-    0.5
-   ],
-   [
     "cana-safari",
     0.5
    ],
@@ -56673,10 +56585,6 @@
    [
     "villa-serenza",
     0.5
-   ],
-   [
-    "can-simo",
-    1.0
    ],
    [
     "cana-safari",
@@ -58951,416 +58859,6 @@
   "image_colour": "#8ca6b1"
  },
  {
-  "slug": "can-simo",
-  "name": "Can Simo",
-  "tagline": "Stylish villa with sea views 10 min from Botafoch",
-  "summary": "Villa Simo is a stylish 4-bedroom, 3-bathroom villa located in the exclusive area of Can Pep Simó, offering a unique blend of retro charm and modern comfort. Set across two levels, the property boasts breathtaking sea…",
-  "description": [
-   "Villa Simo is a stylish 4-bedroom, 3-bathroom villa located in the exclusive area of Can Pep Simó, offering a unique blend of retro charm and modern comfort. Set across two levels, the property boasts breathtaking sea views and a serene setting that makes it perfect for relaxation.",
-   "The villa features a spacious master bedroom on the first floor, complete with an ensuite bathroom, walk-in wardrobe, and a private terrace overlooking the sea. The second main bedroom, also on the first floor, includes its own ensuite bathroom, a walk-in wardrobe, and a charming balcony with panoramic mountain views. On the ground floor, a bright and comfortable third bedroom comes with a full annex bathroom, ideal for guests or family members. The fourth bedroom, known as the Garden Pool Room, is accessed externally and offers direct access to the garden and pool area, providing an added layer of privacy.",
-   "The villa's outdoor space is equally inviting, with a private garden, swimming pool, and a barbecue area that’s perfect for relaxing or entertaining. Inside, Villa Simo is styled with a mix of modern mid-century and 70s-inspired interiors, showcasing a curated selection of new and authentic vintage furniture that’s been expertly refurbished to create a warm, sophisticated atmosphere. The fully equipped kitchen includes everything needed for comfortable, effortless living.",
-   "Ideally located, Villa Simo is just a 10-minute drive from Ibiza Town, 5 minutes from the Marina and Talamanca Beach, and only 15 minutes from the airport. With 230 square meters of built space, beautiful design, and incredible views, this home offers an elegant and timeless escape in one of Ibiza’s most desirable neighborhoods."
-  ],
-  "area": "Cap Martinet",
-  "area_key": "Cap Martinet",
-  "region": "ibiza",
-  "region_name": "Ibiza",
-  "district": "Ibiza",
-  "country": "Spain",
-  "bedrooms": 4,
-  "bathrooms": 3,
-  "sleeps": 8,
-  "price_from": 8085,
-  "price_to": 37125,
-  "price_on_request": false,
-  "min_nights": 4,
-  "short_stays": false,
-  "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 350,
-  "check_in": "16:00",
-  "check_out": "10:00",
-  "check_in_days": "Flexible check in days",
-  "license": "ETV-2568-E",
-  "dcc": false,
-  "api_switch_on": false,
-  "unpublished_on": "2026-11-20",
-  "amenities": [
-   "Air Conditioning",
-   "Al Fresco Dining",
-   "Alarm",
-   "BBQ",
-   "Swimming Pool",
-   "Sunloungers",
-   "Sea View",
-   "Lawn Area",
-   "Smart TV",
-   "Fully fitted kitchen",
-   "Terraces"
-  ],
-  "amenity_groups": [
-   {
-    "title": "Outside",
-    "items": [
-     "Al Fresco Dining",
-     "BBQ",
-     "Swimming Pool",
-     "Sunloungers",
-     "Lawn Area",
-     "Terraces"
-    ]
-   },
-   {
-    "title": "Inside",
-    "items": [
-     "Air Conditioning",
-     "Smart TV",
-     "Fully fitted kitchen"
-    ]
-   },
-   {
-    "title": "Setting",
-    "items": [
-     "Alarm",
-     "Sea View"
-    ]
-   }
-  ],
-  "audience": [
-   "Filming",
-   "Private",
-   "Couples",
-   "Families",
-   "Friends",
-   "Retreats",
-   "Honeymoon",
-   "Neighbours"
-  ],
-  "photos": [
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 13.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 18.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 50.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 07.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 38.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 08.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 09.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 04.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 06.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 02.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 05.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 03.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 37.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 54.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 31.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 30.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 36.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 47.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 33.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 35.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 48.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 34.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 39.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 11.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 12.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 49.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 46.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 40.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 27.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 51.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 10.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 52.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 29.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 24.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 14.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 17.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 21.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 26.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 22.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 20.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 23.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 45.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 15.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 41.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 01.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 19.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18263/villa_images/ Cala Moli - 44.jpg"
-  ],
-  "lat": 38.91496,
-  "lng": 1.46741,
-  "v_id": 18263,
-  "v_uuid": "c841b6b9-0e9f-4c71-b9d6-73903114a683",
-  "nightly_from": 1155,
-  "nightly_to": 10395,
-  "rate_rows": 10,
-  "real_bedrooms": 4,
-  "real_bathrooms": 3,
-  "licence_check": {
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2568-E",
-   "register_licence": "ETV2568E",
-   "register_places": 8,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA VENTURA",
-   "issues": []
-  },
-  "near": [
-   [
-    "can-balena",
-    0.5
-   ],
-   [
-    "cana-safari",
-    0.5
-   ],
-   [
-    "casa-monigue",
-    0.5
-   ],
-   [
-    "villa-abigail",
-    0.5
-   ],
-   [
-    "villa-capo",
-    0.5
-   ],
-   [
-    "villa-dalt-view",
-    0.5
-   ],
-   [
-    "villa-equis",
-    0.5
-   ],
-   [
-    "can-mambo",
-    1.0
-   ],
-   [
-    "can-nemo",
-    1.0
-   ],
-   [
-    "casa-bayona",
-    1.0
-   ],
-   [
-    "villa-allison",
-    1.0
-   ],
-   [
-    "villa-alyssa",
-    1.0
-   ],
-   [
-    "villa-azura",
-    1.0
-   ],
-   [
-    "villa-claudette",
-    1.0
-   ],
-   [
-    "villa-kni",
-    1.0
-   ],
-   [
-    "villa-lyla",
-    1.0
-   ],
-   [
-    "villa-marti",
-    1.0
-   ],
-   [
-    "villa-serenza",
-    1.0
-   ],
-   [
-    "can-scarlett",
-    1.5
-   ],
-   [
-    "the-wave-ibiza",
-    1.5
-   ],
-   [
-    "villa-ingrid",
-    1.5
-   ],
-   [
-    "villa-shiva",
-    1.5
-   ],
-   [
-    "villa-ibiza-bay",
-    2.0
-   ],
-   [
-    "villa-noel",
-    2.0
-   ],
-   [
-    "can-encore",
-    2.5
-   ],
-   [
-    "villa-jesus",
-    2.5
-   ],
-   [
-    "villa-jesus-for-four",
-    2.5
-   ],
-   [
-    "villa-mini",
-    2.5
-   ],
-   [
-    "casa-fourteen",
-    3.0
-   ],
-   [
-    "casa-valldaura-1",
-    3.0
-   ],
-   [
-    "casa-valldaura-2",
-    3.0
-   ],
-   [
-    "villa-apia",
-    3.0
-   ],
-   [
-    "villa-ashley",
-    3.0
-   ],
-   [
-    "villa-hazel",
-    3.0
-   ],
-   [
-    "villa-london",
-    3.0
-   ],
-   [
-    "villa-tuscany",
-    3.0
-   ],
-   [
-    "cana-serena",
-    3.5
-   ],
-   [
-    "es-palauet-apartment",
-    3.5
-   ],
-   [
-    "es-palauet-duplex",
-    3.5
-   ],
-   [
-    "house-of-dreams",
-    3.5
-   ],
-   [
-    "villa-fico",
-    3.5
-   ],
-   [
-    "villa-infinite",
-    3.5
-   ],
-   [
-    "villa-perla-blanca",
-    3.5
-   ],
-   [
-    "can-cabrit",
-    4.0
-   ],
-   [
-    "can-sage",
-    4.0
-   ],
-   [
-    "cana-gotas",
-    4.0
-   ],
-   [
-    "casa-clareta",
-    4.0
-   ],
-   [
-    "finca-lucia",
-    4.0
-   ],
-   [
-    "villa-zola",
-    4.0
-   ],
-   [
-    "villa-de-golf",
-    4.5
-   ],
-   [
-    "villa-judith",
-    4.5
-   ],
-   [
-    "villa-auren",
-    5.0
-   ],
-   [
-    "villa-calm",
-    5.0
-   ]
-  ],
-  "images": [
-   {
-    "base": "villas/can-simo/01",
-    "width": 1400,
-    "height": 933,
-    "colour": "#7b7d7b"
-   },
-   {
-    "base": "villas/can-simo/02",
-    "width": 1400,
-    "height": 933,
-    "colour": "#808990"
-   },
-   {
-    "base": "villas/can-simo/03",
-    "width": 1400,
-    "height": 933,
-    "colour": "#b7a595"
-   },
-   {
-    "base": "villas/can-simo/04",
-    "width": 1400,
-    "height": 933,
-    "colour": "#a4998d"
-   },
-   {
-    "base": "villas/can-simo/05",
-    "width": 1400,
-    "height": 933,
-    "colour": "#bcb2a7"
-   },
-   {
-    "base": "villas/can-simo/06",
-    "width": 1400,
-    "height": 933,
-    "colour": "#b6a997"
-   }
-  ],
-  "image": "/assets/villas/can-simo/01-800.webp",
-  "image_large": "/assets/villas/can-simo/01-1400.webp",
-  "image_colour": "#7b7d7b"
- },
- {
   "slug": "cana-celeste",
   "name": "Cana Celeste",
   "tagline": "A Countryside Finca Where Orchard Air Meets Barefoot Sophistication",
@@ -59936,10 +59434,6 @@
    ],
    [
     "can-nemo",
-    0.5
-   ],
-   [
-    "can-simo",
     0.5
    ],
    [
@@ -62964,10 +62458,6 @@
     0.5
    ],
    [
-    "can-simo",
-    0.5
-   ],
-   [
     "cana-safari",
     0.5
    ],
@@ -64613,10 +64103,6 @@
     3.0
    ],
    [
-    "can-simo",
-    3.0
-   ],
-   [
     "casa-monigue",
     3.0
    ],
@@ -65413,10 +64899,6 @@
    ],
    [
     "can-nemo",
-    1.0
-   ],
-   [
-    "can-simo",
     1.0
    ],
    [
@@ -67348,10 +66830,6 @@
     0.5
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-monigue",
     1.0
    ],
@@ -68328,10 +67806,6 @@
     4.5
    ],
    [
-    "can-simo",
-    4.5
-   ],
-   [
     "casa-monigue",
     4.5
    ],
@@ -68620,10 +68094,6 @@
    ],
    [
     "can-nemo",
-    0.5
-   ],
-   [
-    "can-simo",
     0.5
    ],
    [
@@ -70022,10 +69492,6 @@
     3.0
    ],
    [
-    "can-simo",
-    3.0
-   ],
-   [
     "cana-safari",
     3.0
    ],
@@ -71230,10 +70696,6 @@
     3.5
    ],
    [
-    "can-simo",
-    3.5
-   ],
-   [
     "casa-monigue",
     3.5
    ],
@@ -71694,10 +71156,6 @@
     4.5
    ],
    [
-    "can-simo",
-    4.5
-   ],
-   [
     "cana-safari",
     4.5
    ],
@@ -72036,10 +71494,6 @@
    ],
    [
     "can-scarlett",
-    1.0
-   ],
-   [
-    "can-simo",
     1.0
    ],
    [
@@ -75050,10 +74504,6 @@
     1.5
    ],
    [
-    "can-simo",
-    2.0
-   ],
-   [
     "cana-safari",
     2.0
    ],
@@ -76406,10 +75856,6 @@
    ],
    [
     "can-encore",
-    1.5
-   ],
-   [
-    "can-simo",
     1.5
    ],
    [
@@ -79872,10 +79318,6 @@
     2.0
    ],
    [
-    "can-simo",
-    2.5
-   ],
-   [
     "cana-safari",
     2.5
    ],
@@ -82686,10 +82128,6 @@
     1.5
    ],
    [
-    "can-simo",
-    1.5
-   ],
-   [
     "cana-safari",
     1.5
    ],
@@ -83169,10 +82607,6 @@
    ],
    [
     "can-scarlett",
-    4.0
-   ],
-   [
-    "can-simo",
     4.0
    ],
    [
@@ -83868,10 +83302,6 @@
     1.0
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-monigue",
     1.0
    ],
@@ -84396,10 +83826,6 @@
     4.0
    ],
    [
-    "can-simo",
-    4.0
-   ],
-   [
     "cana-safari",
     4.0
    ],
@@ -84749,10 +84175,6 @@
    ],
    [
     "can-scarlett",
-    3.5
-   ],
-   [
-    "can-simo",
     3.5
    ],
    [
@@ -87741,10 +87163,6 @@
     3.0
    ],
    [
-    "can-simo",
-    3.0
-   ],
-   [
     "casa-monigue",
     3.0
    ],
@@ -88585,10 +88003,6 @@
     0.5
    ],
    [
-    "can-simo",
-    1.0
-   ],
-   [
     "casa-monigue",
     1.0
    ],
@@ -89092,10 +88506,6 @@
    ],
    [
     "can-fabulosa",
-    3.5
-   ],
-   [
-    "can-simo",
     3.5
    ],
    [
@@ -89826,10 +89236,6 @@
     3.0
    ],
    [
-    "can-simo",
-    3.0
-   ],
-   [
     "casa-monigue",
     3.0
    ],
@@ -90192,10 +89598,6 @@
    ],
    [
     "can-orange",
-    3.0
-   ],
-   [
-    "can-simo",
     3.0
    ],
    [
@@ -91346,10 +90748,6 @@
     4.0
    ],
    [
-    "can-simo",
-    4.0
-   ],
-   [
     "casa-monigue",
     4.0
    ],
@@ -91613,10 +91011,6 @@
    "issues": []
   },
   "near": [
-   [
-    "can-simo",
-    0.5
-   ],
    [
     "cana-safari",
     0.5
@@ -92095,10 +91489,6 @@
     2.0
    ],
    [
-    "can-simo",
-    2.5
-   ],
-   [
     "casa-bayona",
     2.5
    ],
@@ -92514,10 +91904,6 @@
     2.0
    ],
    [
-    "can-simo",
-    2.5
-   ],
-   [
     "cana-safari",
     2.5
    ],
@@ -92929,10 +92315,6 @@
     2.0
    ],
    [
-    "can-simo",
-    2.5
-   ],
-   [
     "casa-bayona",
     2.5
    ],
@@ -93290,10 +92672,6 @@
    ],
    [
     "can-scarlett",
-    3.5
-   ],
-   [
-    "can-simo",
     3.5
    ],
    [
