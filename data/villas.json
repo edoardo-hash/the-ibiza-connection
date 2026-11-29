@@ -50894,7 +50894,7 @@
   "v_uuid": "82984d73-e0a5-40aa-8a0d-1d21b42adc98",
   "nightly_from": 1981,
   "nightly_to": 5186,
-  "rate_rows": 26,
+  "rate_rows": 25,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -57424,7 +57424,7 @@
   "license": "ET-0479-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-11-28",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -57601,7 +57601,7 @@
   "v_uuid": "eaf431e1-a8f3-4fef-8ad1-870edf394672",
   "nightly_from": 1572,
   "nightly_to": 5500,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
