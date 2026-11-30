@@ -6378,7 +6378,7 @@
   "v_uuid": "776f3315-5d60-45b1-b335-08369da4009a",
   "nightly_from": 693,
   "nightly_to": 6930,
-  "rate_rows": 20,
+  "rate_rows": 19,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -32682,7 +32682,7 @@
   "v_uuid": "8f090aca-ab07-4e48-b81b-af92d89bac4d",
   "nightly_from": 1886,
   "nightly_to": 3246,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -58883,7 +58883,7 @@
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 0,
+  "cleaning_charge": 500,
   "check_in": "16:00",
   "check_out": "10:00",
   "check_in_days": "Flexible check in days",
@@ -77091,7 +77091,7 @@
   "v_uuid": "097a432b-303e-40d1-8576-44b7ff9c9921",
   "nightly_from": 472,
   "nightly_to": 5380,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
