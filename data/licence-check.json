@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-01",
+ "checked_on": "2026-12-03",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -678,6 +678,19 @@
    "issues": [
     "Shown for 10 guests; the register allows 8 places"
    ]
+  },
+  "fc1da1c9-3292-4ce8-b33e-08f475ccd236": {
+   "name": "Can Nala",
+   "slug": "can-nala",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV1941E",
+   "register_licence": "ETV1941E",
+   "register_places": 10,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CALIMA",
+   "issues": []
   },
   "b2095532-7303-41a1-8323-f17f4db66da1": {
    "name": "Can Nemo",
@@ -3254,7 +3267,7 @@
  "counts": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 241
+  "verified": 242
  },
  "hidden": [],
  "flagged": [

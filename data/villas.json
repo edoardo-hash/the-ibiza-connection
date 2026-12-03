@@ -5984,6 +5984,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "cana-safari",
     0.5
    ],
@@ -10482,6 +10486,10 @@
     3.5
    ],
    [
+    "can-nala",
+    3.5
+   ],
+   [
     "cana-safari",
     3.5
    ],
@@ -11591,6 +11599,10 @@
     4.0
    ],
    [
+    "can-nala",
+    4.5
+   ],
+   [
     "cana-safari",
     4.5
    ],
@@ -12294,6 +12306,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -12838,6 +12854,10 @@
    ],
    [
     "can-encore",
+    1.5
+   ],
+   [
+    "can-nala",
     1.5
    ],
    [
@@ -15162,7 +15182,7 @@
   "description": [
    "Villa Charo is a stunning countryside villa situated in the heart of the island on a 4-hectare plot providing loads of privacy and peace. \nThis six-bedroom property is made to suit the Mediterranean climate with many sun-drenched or shaded chill-out areas, a fully fitted outdoor kitchen, a lounge corner, and, situated a few more meters away- a sunset view chillout area, perfect for an evening cocktail while enjoying a spectacular sunset ceremony.",
    "Inside, the tasteful decor features natural materials like wood and stone and blends with the highest quality furnishings and fittings. The living room that features a TV corner opens up to the dining area and a fully equipped kitchen. From the kitchen door, you can access another shaded sitting area and garden. Four spacious suites are located in the main house, one of them with additional external access. Two more ample and tasteful suites are located in the lower grounds across the pool area. Each of the bedrooms is equipped with a safety box and an alarm. The property is fully air-conditioned and has ceiling fans too, including a fan in the outdoor lounge. The sparkling mosaic pool invites for a refreshing dip followed by a tanning session or a break under one of the parasols. The pool can also be heated on request in the cooler months.",
-   "Villa Charo is perfect for family groups with loads of grounds for children to play, a basketball hoop and a tennis table. \nThe guests will enjoy the tranquility of the area while being a short drive away from the village of San Rafael with some of the best restaurants on the island including Coto and El Clodenis. The central location of the property will allow the guests to reach all main towns: Santa Gertrudis, Ibiza Town and San Antonio in a 10 minutes ride.",
+   "Villa Charo is perfect for family groups with loads of grounds for children to play, a basketball hoop and a tennis table.",
    "Property Size: 450m2\nInternet Speed: 400mb"
   ],
   "area": "Santa Gertrudis",
@@ -15723,6 +15743,10 @@
     1.0
    ],
    [
+    "can-nala",
+    1.0
+   ],
+   [
     "can-nemo",
     1.0
    ],
@@ -15986,7 +16010,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ET-0435-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -16716,7 +16740,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1383-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -17948,6 +17972,10 @@
    ],
    [
     "can-balena",
+    2.0
+   ],
+   [
+    "can-nala",
     2.0
    ],
    [
@@ -23954,7 +23982,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1276-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -25980,6 +26008,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-scarlett",
     3.0
    ],
@@ -27062,7 +27094,7 @@
   "bathrooms": 5,
   "sleeps": 12,
   "price_from": 8470,
-  "price_to": 19360,
+  "price_to": 21296,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -27200,7 +27232,7 @@
   "v_id": 82,
   "v_uuid": "159d1fd8-5f4c-4d05-9c7a-4236dae0e0e6",
   "nightly_from": 1210,
-  "nightly_to": 2766,
+  "nightly_to": 3043,
   "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
@@ -27364,8 +27396,8 @@
   "bedrooms": 6,
   "bathrooms": 6,
   "sleeps": 12,
-  "price_from": 19800,
-  "price_to": 41800,
+  "price_from": 23430,
+  "price_to": 46860,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -27509,8 +27541,8 @@
   "lng": 1.28646,
   "v_id": 34,
   "v_uuid": "631d5f0e-6639-4055-9f71-700e9023721b",
-  "nightly_from": 2829,
-  "nightly_to": 5972,
+  "nightly_from": 3348,
+  "nightly_to": 6695,
   "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
@@ -29676,6 +29708,10 @@
     4.5
    ],
    [
+    "can-nala",
+    4.5
+   ],
+   [
     "can-nemo",
     4.5
    ],
@@ -30077,6 +30113,10 @@
    ],
    [
     "can-mambo",
+    5.0
+   ],
+   [
+    "can-nala",
     5.0
    ],
    [
@@ -31468,7 +31508,7 @@
   "license": "ET-0605-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-02",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -33209,7 +33249,7 @@
   "bathrooms": 5,
   "sleeps": 10,
   "price_from": 5517,
-  "price_to": 13464,
+  "price_to": 14493,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -33220,8 +33260,8 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1947-E",
   "dcc": false,
-  "api_switch_on": true,
-  "unpublished_on": null,
+  "api_switch_on": false,
+  "unpublished_on": "2026-12-02",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -33323,8 +33363,8 @@
   "lng": 1.56619,
   "v_id": 62,
   "v_uuid": "6807c8cd-1daa-44a7-9ed3-cc1348b56851",
-  "nightly_from": 655,
-  "nightly_to": 9162,
+  "nightly_from": 695,
+  "nightly_to": 9875,
   "rate_rows": 38,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
@@ -34419,6 +34459,421 @@
   "image": "/assets/villas/can-mistique/01-800.webp",
   "image_large": "/assets/villas/can-mistique/01-1400.webp",
   "image_colour": "#77a1a6"
+ },
+ {
+  "slug": "can-nala",
+  "name": "Can Nala",
+  "tagline": "A beautifully renovated finca with spectacular views close to Ibiza Town",
+  "summary": "Can Nala is a stylish 5 bedroom property offering stunning panoramic sea and island views across Ibiza Town, Dalt Vila and sweeping across to the neighbouring island of Formentera. This elegantly styled villa is set up…",
+  "description": [
+   "Can Nala is a stylish 5 bedroom property offering stunning panoramic sea and island views across Ibiza Town, Dalt Vila and sweeping across to the neighbouring island of Formentera. This elegantly styled villa is set up high on the hillside of the extremely sought after area of Cap Martinet. The perfect location allows for spectacular landscape views and is just a short drive from Ibiza Town with its abundance of attractions.",
+   "The living areas have polished cement floors and are brightly furnished with modern fixtures and fittings, all of the very highest standard throughout. Can Nala has a fabulous fully equipped kitchen, a large open plan lounge, and divine dining areas which open out onto the terrace enhancing the superb location of this home. The five sophisticated and contemporary bedrooms are set across three separate floors, affording space and privacy, with two of the rooms offering Queen sized beds, all with ensuites and four rooms open out directly onto an outdoor terrace space.",
+   "Step outside and delight in the superb salt-water swimming pool which comes complete with luxury sun loungers, daybeds and parasols. The grounds of Can Nala are exceptionally designed, and beautifully sculpted with outstanding garden features, and look onto a wonderful woodland nature reserve. For al-fresco entertaining, the terrace is complete with a spacious dining area, comfortable covered chill-out areas and an outdoor plancha for long lazy lunches or dinners under the starry sky."
+  ],
+  "area": "Cap Martinet",
+  "area_key": "Cap Martinet",
+  "region": "ibiza",
+  "region_name": "Ibiza",
+  "district": "Ibiza",
+  "country": "Spain",
+  "bedrooms": 5,
+  "bathrooms": 5,
+  "sleeps": 10,
+  "price_from": 11000,
+  "price_to": 20166,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": true,
+  "cleaning": "6 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Strictly Saturday-Saturday",
+  "license": "ETV1941E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": "2026-12-02",
+  "amenities": [
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Fenced",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Sunrise View",
+   "Private Parking",
+   "Smart TV",
+   "Fully fitted kitchen",
+   "Gated",
+   "Terraces",
+   "Table Tennis",
+   "Views to Ibiza Old Town"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Terraces"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Smart TV",
+     "Fully fitted kitchen"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Fenced",
+     "Hire Car Recommended",
+     "Sea View",
+     "Gated"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Sunrise View",
+     "Table Tennis",
+     "Views to Ibiza Old Town"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends",
+   "Neighbours"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/01.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/30.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/03.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/07.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/04.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/02.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/06.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/27.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/05.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/08.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/09.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/11.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/12.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/13.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/14.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/15.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/16.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/17.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/18.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/19..jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/20.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/21.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/22.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/23.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/24.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/26.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/28..jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/29.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/31.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/72/villa_images/32..jpg"
+  ],
+  "lat": 38.92122,
+  "lng": 1.46633,
+  "v_id": 72,
+  "v_uuid": "fc1da1c9-3292-4ce8-b33e-08f475ccd236",
+  "nightly_from": 1572,
+  "nightly_to": 2881,
+  "rate_rows": 7,
+  "real_bedrooms": 5,
+  "real_bathrooms": 5,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV1941E",
+   "register_licence": "ETV1941E",
+   "register_places": 10,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CALIMA",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-balena",
+    0.5
+   ],
+   [
+    "can-nemo",
+    0.5
+   ],
+   [
+    "cana-safari",
+    0.5
+   ],
+   [
+    "villa-abigail",
+    0.5
+   ],
+   [
+    "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
+    0.5
+   ],
+   [
+    "villa-capo",
+    0.5
+   ],
+   [
+    "villa-claudette",
+    0.5
+   ],
+   [
+    "villa-equis",
+    0.5
+   ],
+   [
+    "villa-lyla",
+    0.5
+   ],
+   [
+    "villa-marti",
+    0.5
+   ],
+   [
+    "casa-monigue",
+    1.0
+   ],
+   [
+    "villa-dalt-view",
+    1.0
+   ],
+   [
+    "can-mambo",
+    1.5
+   ],
+   [
+    "can-scarlett",
+    1.5
+   ],
+   [
+    "casa-bayona",
+    1.5
+   ],
+   [
+    "villa-alyssa",
+    1.5
+   ],
+   [
+    "villa-kni",
+    1.5
+   ],
+   [
+    "villa-serenza",
+    1.5
+   ],
+   [
+    "the-wave-ibiza",
+    2.0
+   ],
+   [
+    "villa-ibiza-bay",
+    2.0
+   ],
+   [
+    "villa-ingrid",
+    2.0
+   ],
+   [
+    "villa-noel",
+    2.0
+   ],
+   [
+    "villa-shiva",
+    2.0
+   ],
+   [
+    "can-encore",
+    3.0
+   ],
+   [
+    "villa-hazel",
+    3.0
+   ],
+   [
+    "villa-jesus",
+    3.0
+   ],
+   [
+    "villa-jesus-for-four",
+    3.0
+   ],
+   [
+    "villa-london",
+    3.0
+   ],
+   [
+    "villa-mini",
+    3.0
+   ],
+   [
+    "villa-tuscany",
+    3.0
+   ],
+   [
+    "cana-serena",
+    3.5
+   ],
+   [
+    "casa-fourteen",
+    3.5
+   ],
+   [
+    "casa-valldaura-1",
+    3.5
+   ],
+   [
+    "casa-valldaura-2",
+    3.5
+   ],
+   [
+    "es-palauet-apartment",
+    3.5
+   ],
+   [
+    "es-palauet-duplex",
+    3.5
+   ],
+   [
+    "house-of-dreams",
+    3.5
+   ],
+   [
+    "villa-apia",
+    3.5
+   ],
+   [
+    "villa-ashley",
+    3.5
+   ],
+   [
+    "villa-infinite",
+    3.5
+   ],
+   [
+    "cana-gotas",
+    4.0
+   ],
+   [
+    "casa-clareta",
+    4.0
+   ],
+   [
+    "villa-fico",
+    4.0
+   ],
+   [
+    "villa-perla-blanca",
+    4.0
+   ],
+   [
+    "villa-zola",
+    4.0
+   ],
+   [
+    "can-cabrit",
+    4.5
+   ],
+   [
+    "can-sage",
+    4.5
+   ],
+   [
+    "finca-lucia",
+    4.5
+   ],
+   [
+    "villa-calm",
+    4.5
+   ],
+   [
+    "villa-de-golf",
+    4.5
+   ],
+   [
+    "villa-judith",
+    4.5
+   ],
+   [
+    "villa-auren",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-nala/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#a2bed1"
+   },
+   {
+    "base": "villas/can-nala/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#5f8ca0"
+   },
+   {
+    "base": "villas/can-nala/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#a7c9dd"
+   },
+   {
+    "base": "villas/can-nala/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#b7c0cb"
+   },
+   {
+    "base": "villas/can-nala/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#607f87"
+   },
+   {
+    "base": "villas/can-nala/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#88a6b0"
+   }
+  ],
+  "image": "/assets/villas/can-nala/01-800.webp",
+  "image_large": "/assets/villas/can-nala/01-1400.webp",
+  "image_colour": "#a2bed1"
  },
  {
   "slug": "can-puig-lorenzo",
@@ -36339,6 +36794,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.5
+   ],
+   [
     "cana-serena",
     3.5
    ],
@@ -36824,10 +37283,10 @@
   "min_nights": 3,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 575,
+  "cleaning_charge": 600,
   "check_in": "17:00",
   "check_out": "11:00",
-  "check_in_days": "Strictly Saturday-Saturday",
+  "check_in_days": "Flexible check in days",
   "license": "ETV-1818-E",
   "dcc": false,
   "api_switch_on": false,
@@ -36922,7 +37381,7 @@
   "v_uuid": "c04544dd-cd56-4f1f-a015-b79a72891d1f",
   "nightly_from": 396,
   "nightly_to": 1634,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 5,
   "real_bathrooms": 3,
   "licence_check": {
@@ -37848,6 +38307,10 @@
     3.5
    ],
    [
+    "can-nala",
+    3.5
+   ],
+   [
     "can-nemo",
     3.5
    ],
@@ -38562,6 +39025,10 @@
     1.5
    ],
    [
+    "can-nala",
+    2.0
+   ],
+   [
     "cana-safari",
     2.0
    ],
@@ -39094,6 +39561,10 @@
     3.5
    ],
    [
+    "can-nala",
+    3.5
+   ],
+   [
     "can-nemo",
     3.5
    ],
@@ -39577,7 +40048,7 @@
   "check_in_days": "Flexible check in days",
   "license": "ETV-1322-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -40124,6 +40595,10 @@
    ],
    [
     "can-balena",
+    4.5
+   ],
+   [
+    "can-nala",
     4.5
    ],
    [
@@ -40721,6 +41196,10 @@
   "near": [
    [
     "can-balena",
+    0.5
+   ],
+   [
+    "can-nala",
     0.5
    ],
    [
@@ -42380,6 +42859,10 @@
     4.0
    ],
    [
+    "can-nala",
+    4.0
+   ],
+   [
     "villa-allison",
     4.0
    ],
@@ -43529,6 +44012,10 @@
     2.0
    ],
    [
+    "can-nala",
+    2.0
+   ],
+   [
     "can-scarlett",
     2.0
    ],
@@ -43759,7 +44246,7 @@
   "license": "ETV-1168-E",
   "dcc": false,
   "api_switch_on": true,
-  "unpublished_on": "2026-11-24",
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -45078,6 +45565,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -46221,7 +46712,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-2452-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Al Fresco Dining",
@@ -50133,6 +50624,10 @@
     1.5
    ],
    [
+    "can-nala",
+    1.5
+   ],
+   [
     "can-nemo",
     1.5
    ],
@@ -52527,6 +53022,10 @@
     4.0
    ],
    [
+    "can-nala",
+    4.0
+   ],
+   [
     "can-nemo",
     4.0
    ],
@@ -53151,13 +53650,13 @@
   "bedrooms": 6,
   "bathrooms": 6,
   "sleeps": 9,
-  "price_from": 4158,
-  "price_to": 20790,
+  "price_from": 4019,
+  "price_to": 17879,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 625,
+  "cleaning_charge": 650,
   "check_in": "17:00",
   "check_out": "11:00",
   "check_in_days": "Flexible check in days",
@@ -53281,9 +53780,9 @@
   "lng": 1.46876,
   "v_id": 19276,
   "v_uuid": "f5526abb-9f3c-4275-aed6-5ebfe57056e4",
-  "nightly_from": 594,
-  "nightly_to": 2970,
-  "rate_rows": 12,
+  "nightly_from": 575,
+  "nightly_to": 2555,
+  "rate_rows": 11,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -54366,7 +54865,7 @@
   "bathrooms": 4,
   "sleeps": 8,
   "price_from": 5517,
-  "price_to": 13684,
+  "price_to": 14493,
   "price_on_request": false,
   "min_nights": 3,
   "short_stays": false,
@@ -54377,8 +54876,8 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1946-E",
   "dcc": false,
-  "api_switch_on": true,
-  "unpublished_on": null,
+  "api_switch_on": false,
+  "unpublished_on": "2026-12-02",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -54482,8 +54981,8 @@
   "lng": 1.56079,
   "v_id": 26,
   "v_uuid": "06adba92-625f-41d6-90a2-1a9629379fd7",
-  "nightly_from": 655,
-  "nightly_to": 9162,
+  "nightly_from": 695,
+  "nightly_to": 9875,
   "rate_rows": 38,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
@@ -54789,6 +55288,10 @@
    "issues": []
   },
   "near": [
+   [
+    "can-nala",
+    0.5
+   ],
    [
     "can-nemo",
     0.5
@@ -55779,7 +56282,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ET-0917-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Garden",
@@ -56624,6 +57127,10 @@
    ],
    [
     "can-balena",
+    1.5
+   ],
+   [
+    "can-nala",
     1.5
    ],
    [
@@ -59430,6 +59937,10 @@
   "near": [
    [
     "can-balena",
+    0.5
+   ],
+   [
+    "can-nala",
     0.5
    ],
    [
@@ -62454,6 +62965,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -63476,12 +63991,12 @@
   "bathrooms": 2,
   "sleeps": 8,
   "price_from": 2772,
-  "price_to": 7623,
+  "price_to": 8005,
   "price_on_request": false,
   "min_nights": 5,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 575,
+  "cleaning_charge": 600,
   "check_in": "17:00",
   "check_out": "11:00",
   "check_in_days": "Strictly Saturday-Saturday",
@@ -63581,7 +64096,7 @@
   "v_id": 7842,
   "v_uuid": "8c1fba59-753b-41fc-91d0-9969f5e4d952",
   "nightly_from": 396,
-  "nightly_to": 1089,
+  "nightly_to": 1144,
   "rate_rows": 11,
   "real_bedrooms": 4,
   "real_bathrooms": 2,
@@ -64132,6 +64647,10 @@
    ],
    [
     "can-fabulosa",
+    3.5
+   ],
+   [
+    "can-nala",
     3.5
    ],
    [
@@ -64875,6 +65394,10 @@
   "near": [
    [
     "can-balena",
+    0.5
+   ],
+   [
+    "can-nala",
     0.5
    ],
    [
@@ -66794,6 +67317,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -67058,13 +67585,13 @@
   "bedrooms": 4,
   "bathrooms": 3,
   "sleeps": 8,
-  "price_from": 3812,
-  "price_to": 12474,
+  "price_from": 3257,
+  "price_to": 12197,
   "price_on_request": false,
   "min_nights": 5,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 625,
+  "cleaning_charge": 650,
   "check_in": "15:00",
   "check_out": "10:00",
   "check_in_days": "Flexible check in days",
@@ -67216,9 +67743,9 @@
   "lng": 1.30878,
   "v_id": 15024,
   "v_uuid": "0ac83836-1122-48ed-8871-66f5a4a4048d",
-  "nightly_from": 545,
-  "nightly_to": 1782,
-  "rate_rows": 12,
+  "nightly_from": 466,
+  "nightly_to": 1743,
+  "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 3,
   "licence_check": {
@@ -67798,6 +68325,10 @@
     4.5
    ],
    [
+    "can-nala",
+    4.5
+   ],
+   [
     "can-nemo",
     4.5
    ],
@@ -68093,6 +68624,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -68371,7 +68906,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ET-0424-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Garden",
@@ -69489,6 +70024,10 @@
    ],
    [
     "can-mambo",
+    3.0
+   ],
+   [
+    "can-nala",
     3.0
    ],
    [
@@ -70692,6 +71231,10 @@
     3.5
    ],
    [
+    "can-nala",
+    3.5
+   ],
+   [
     "can-nemo",
     3.5
    ],
@@ -71152,6 +71695,10 @@
     4.5
    ],
    [
+    "can-nala",
+    4.5
+   ],
+   [
     "can-scarlett",
     4.5
    ],
@@ -71522,6 +72069,10 @@
    ],
    [
     "can-encore",
+    1.5
+   ],
+   [
+    "can-nala",
     1.5
    ],
    [
@@ -74319,13 +74870,13 @@
   "bedrooms": 4,
   "bathrooms": 4,
   "sleeps": 8,
-  "price_from": 3742,
-  "price_to": 11781,
+  "price_from": 2633,
+  "price_to": 9771,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 575,
+  "cleaning_charge": 600,
   "check_in": "17:00",
   "check_out": "11:00",
   "check_in_days": "Flexible check in days",
@@ -74426,8 +74977,8 @@
   "lng": 1.45299,
   "v_id": 19275,
   "v_uuid": "082ff8da-4a64-4598-965c-1accad1f3b46",
-  "nightly_from": 535,
-  "nightly_to": 1683,
+  "nightly_from": 377,
+  "nightly_to": 1396,
   "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 4,
@@ -74502,6 +75053,10 @@
    [
     "villa-jesus-for-four",
     1.5
+   ],
+   [
+    "can-nala",
+    2.0
    ],
    [
     "cana-safari",
@@ -75903,6 +76458,10 @@
     2.0
    ],
    [
+    "can-nala",
+    2.0
+   ],
+   [
     "can-nemo",
     2.0
    ],
@@ -76456,7 +77015,7 @@
   "check_in_days": "Flexible check in days",
   "license": "ETV-1555-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Garden",
@@ -79366,6 +79925,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-nemo",
     3.0
    ],
@@ -82124,6 +82687,10 @@
     1.5
    ],
    [
+    "can-nala",
+    1.5
+   ],
+   [
     "can-nemo",
     1.5
    ],
@@ -82599,6 +83166,10 @@
    ],
    [
     "can-mambo",
+    4.0
+   ],
+   [
+    "can-nala",
     4.0
    ],
    [
@@ -83322,6 +83893,10 @@
     1.5
    ],
    [
+    "can-nala",
+    1.5
+   ],
+   [
     "cana-safari",
     1.5
    ],
@@ -83818,6 +84393,10 @@
     4.0
    ],
    [
+    "can-nala",
+    4.0
+   ],
+   [
     "can-nemo",
     4.0
    ],
@@ -84163,6 +84742,10 @@
    ],
    [
     "can-mambo",
+    3.5
+   ],
+   [
+    "can-nala",
     3.5
    ],
    [
@@ -87159,6 +87742,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-nemo",
     3.0
    ],
@@ -87971,6 +88558,10 @@
     0.5
    ],
    [
+    "can-nala",
+    0.5
+   ],
+   [
     "can-nemo",
     0.5
    ],
@@ -88549,6 +89140,10 @@
     4.0
    ],
    [
+    "can-nala",
+    4.0
+   ],
+   [
     "can-nemo",
     4.0
    ],
@@ -89044,12 +89639,12 @@
   "bathrooms": 2,
   "sleeps": 5,
   "price_from": 1386,
-  "price_to": 5198,
+  "price_to": 5405,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 295,
+  "cleaning_charge": 320,
   "check_in": "17:00",
   "check_out": "11:00",
   "check_in_days": "Flexible check in days",
@@ -89139,7 +89734,7 @@
   "v_id": 19257,
   "v_uuid": "2d2f9751-7c52-4c07-8e7a-d8568e0a9f42",
   "nightly_from": 198,
-  "nightly_to": 743,
+  "nightly_to": 773,
   "rate_rows": 11,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
@@ -89249,6 +89844,10 @@
    ],
    [
     "can-balena",
+    3.5
+   ],
+   [
+    "can-nala",
     3.5
    ],
    [
@@ -89416,12 +90015,12 @@
   "bathrooms": 2,
   "sleeps": 5,
   "price_from": 1386,
-  "price_to": 5198,
+  "price_to": 5405,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "0 - Final Cleaning",
-  "cleaning_charge": 295,
+  "cleaning_charge": 320,
   "check_in": "17:00",
   "check_out": "11:00",
   "check_in_days": "Flexible check in days",
@@ -89504,7 +90103,7 @@
   "v_id": 19258,
   "v_uuid": "ad676935-0c88-48d9-b84c-581e3295edb4",
   "nightly_from": 198,
-  "nightly_to": 743,
+  "nightly_to": 773,
   "rate_rows": 11,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
@@ -89610,6 +90209,10 @@
    ],
    [
     "can-balena",
+    3.5
+   ],
+   [
+    "can-nala",
     3.5
    ],
    [
@@ -90784,6 +91387,10 @@
     4.5
    ],
    [
+    "can-nala",
+    4.5
+   ],
+   [
     "cana-safari",
     4.5
    ],
@@ -90906,7 +91513,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-2332-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -91033,6 +91640,10 @@
    ],
    [
     "can-mambo",
+    1.0
+   ],
+   [
+    "can-nala",
     1.0
    ],
    [
@@ -91517,6 +92128,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-nemo",
     3.0
    ],
@@ -91956,6 +92571,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-nemo",
     3.0
    ],
@@ -92343,6 +92962,10 @@
     3.0
    ],
    [
+    "can-nala",
+    3.0
+   ],
+   [
     "can-nemo",
     3.0
    ],
@@ -92660,6 +93283,10 @@
    ],
    [
     "can-mambo",
+    3.5
+   ],
+   [
+    "can-nala",
     3.5
    ],
    [
