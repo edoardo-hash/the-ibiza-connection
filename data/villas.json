@@ -881,6 +881,10 @@
     1.5
    ],
    [
+    "can-catalina",
+    2.5
+   ],
+   [
     "can-octavia",
     2.5
    ],
@@ -2119,7 +2123,7 @@
   "license": "ET-1112-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-03",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -2464,6 +2468,10 @@
    ],
    [
     "can-nuri",
+    5.0
+   ],
+   [
+    "can-tehani",
     5.0
    ],
    [
@@ -3098,6 +3106,10 @@
     4.0
    ],
    [
+    "can-tehani",
+    4.5
+   ],
+   [
     "casa-dhort",
     4.5
    ],
@@ -3432,6 +3444,10 @@
    ],
    [
     "can-salvador",
+    4.5
+   ],
+   [
+    "can-tehani",
     4.5
    ],
    [
@@ -3846,6 +3862,10 @@
    [
     "villa-zola",
     4.5
+   ],
+   [
+    "can-catalina",
+    5.0
    ],
    [
     "can-kali",
@@ -4330,6 +4350,10 @@
    [
     "villa-trinity",
     2.5
+   ],
+   [
+    "can-tehani",
+    3.0
    ],
    [
     "cana-sole",
@@ -5415,6 +5439,10 @@
     3.0
    ],
    [
+    "can-tehani",
+    3.0
+   ],
+   [
     "villa-casita",
     3.0
    ],
@@ -6422,6 +6450,10 @@
     3.5
    ],
    [
+    "can-catalina",
+    3.5
+   ],
+   [
     "can-mayans",
     3.5
    ],
@@ -6877,6 +6909,10 @@
     3.5
    ],
    [
+    "can-tehani",
+    3.5
+   ],
+   [
     "casa-can-tina",
     3.5
    ],
@@ -7238,6 +7274,10 @@
    [
     "finca-utopia",
     2.5
+   ],
+   [
+    "can-catalina",
+    3.0
    ],
    [
     "villa-espada",
@@ -8162,6 +8202,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-larish",
     5.0
    ],
@@ -8436,6 +8480,10 @@
    [
     "villa-trinity",
     0.5
+   ],
+   [
+    "can-tehani",
+    1.0
    ],
    [
     "villa-can-exotic",
@@ -9500,6 +9548,532 @@
   "image_colour": "#b9c5c1"
  },
  {
+  "slug": "can-tehani",
+  "name": "Can Tehani",
+  "tagline": "A wonderfully designed, contemporary villa with exceptional views",
+  "summary": "Can Tehani is a modern design masterpiece, a contemporary style 6 bedroom mansion which sits majestically on a hillside with views to the surrounding green hills and the bay of Cala Jondal, home to the world famous Blue…",
+  "description": [
+   "Can Tehani is a modern design masterpiece, a contemporary style 6 bedroom mansion which sits majestically on a hillside with views to the surrounding green hills and the bay of Cala Jondal, home to the world famous Blue Marlin beachclub. The picturesque village of San Jose is within easy reach and celebrates a lively cafe culture, as is the capital of the island Ibiza Town with its many dancing and dining destinations.",
+   "Can Tehani was designed by the famous architect Jaime Serra who has studios in Ibiza and Barcelona and is a truly exceptionally styled property. The interior decoration features vintage 50’s and 60’s pieces bought in Madrid and Paris antique shops that give an edgy touch, as well as beautiful contemporary photographs and paintings A fully equipped kitchen is fitted with every modern day appliance you would expect and the stylish, spacious lounge areas afford you the chance for a quiet moment of reflection",
+   "There are a total of six bedrooms dispatched between the main house with four bedrooms and a separate guest house with two bedrooms.",
+   "Set on a large private plot, the exquisite landscaped garden have a mediterranean theme, and lush green lawn with olive trees, mimosas, lavenders, and a wonderfully mature garden complete with a fountain surrounded by orange trees.",
+   "From the pool you can enjoy the spectacular sea views to Cala Jondal. A large chill out pavilion nearby and sun beds are available for relaxation."
+  ],
+  "area": "San Jose",
+  "area_key": "San Jose",
+  "region": "san-jose",
+  "region_name": "San José",
+  "district": "San Jose de Sa Talaia",
+  "country": "Spain",
+  "bedrooms": 6,
+  "bathrooms": 6,
+  "sleeps": 12,
+  "price_from": 20000,
+  "price_to": 45000,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "2 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Strictly Saturday-Saturday",
+  "license": "ETV-2565-E",
+  "dcc": true,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Garden",
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Country View",
+   "Fenced",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Private Parking",
+   "Fully fitted kitchen",
+   "Infinity pool",
+   "Roof Terrace",
+   "Terraces",
+   "Outdoor Kitchen",
+   "Sunset View",
+   "Outdoor Bar",
+   "Beach Volleyball Court",
+   "Padel Court",
+   "Gym/Fitness Equipment"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Garden",
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Infinity pool",
+     "Roof Terrace",
+     "Terraces",
+     "Outdoor Kitchen",
+     "Outdoor Bar"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fully fitted kitchen",
+     "Gym/Fitness Equipment"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Country View",
+     "Fenced",
+     "Hire Car Recommended",
+     "Sea View",
+     "Sunset View"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Beach Volleyball Court",
+     "Padel Court"
+    ]
+   }
+  ],
+  "audience": [
+   "Private",
+   "Couples",
+   "Families",
+   "Retreats"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-7.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-8.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-9.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-11.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-12.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-13.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-14.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-15.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-16.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-17.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-18.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-19.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-20.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-21.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-22.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-23.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-24.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-26.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-27.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-28.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-29.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-30.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-31.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-32.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-33.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-34.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-35.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-36.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-37.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-38.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-39.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-40.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-41.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-42.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-43.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-44.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-45.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-46.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-47.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-48.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-49.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-50.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-51.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-52.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-53.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-54.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-55.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-56.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-57.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-58.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-59.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-60.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-61.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-62.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-63.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-64.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-65.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-66.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-67.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-68.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-69.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-70.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-71.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-72.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-73.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-74.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-75.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-76.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-77.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-78.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-79.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-80.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-81.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-82.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-83.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-84.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-85.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-86.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-87.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-88.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-89.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-90.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-91.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-92.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-93.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-94.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-95.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-96.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-97.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-98.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-99.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-100.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-101.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-102.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-103.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-104.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-105.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-106.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-107.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-108.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-109.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-110.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-111.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-112.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/295/villa_images/CAN TEHANI 2026-113.jpg"
+  ],
+  "lat": 38.90958,
+  "lng": 1.33415,
+  "v_id": 295,
+  "v_uuid": "e9de14fc-9c93-46ca-a7e5-6584885bb149",
+  "nightly_from": 2572,
+  "nightly_to": 6429,
+  "rate_rows": 12,
+  "real_bedrooms": 7,
+  "real_bathrooms": 8,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-2565-E",
+   "register_licence": "ETV2565E",
+   "register_places": 11,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "CAN TEHANI",
+   "issues": [
+    "Shown for 12 guests; the register allows 11 places"
+   ]
+  },
+  "near": [
+   [
+    "villa-centelleo",
+    0.5
+   ],
+   [
+    "can-salvador",
+    1.0
+   ],
+   [
+    "villa-ronda",
+    1.0
+   ],
+   [
+    "villa-can-exotic",
+    1.5
+   ],
+   [
+    "villa-casita",
+    1.5
+   ],
+   [
+    "villa-escondida",
+    1.5
+   ],
+   [
+    "villa-fabienne",
+    1.5
+   ],
+   [
+    "villa-heidi",
+    1.5
+   ],
+   [
+    "villa-margo",
+    1.5
+   ],
+   [
+    "villa-meghan",
+    1.5
+   ],
+   [
+    "villa-meghan-deluxe",
+    1.5
+   ],
+   [
+    "villa-meghan-grande",
+    1.5
+   ],
+   [
+    "villa-trinity",
+    1.5
+   ],
+   [
+    "villa-jeanette",
+    2.0
+   ],
+   [
+    "villa-nadal",
+    2.0
+   ],
+   [
+    "villa-andana",
+    2.5
+   ],
+   [
+    "can-danza",
+    3.0
+   ],
+   [
+    "can-josie",
+    3.0
+   ],
+   [
+    "can-laurel",
+    3.0
+   ],
+   [
+    "villa-loopa",
+    3.0
+   ],
+   [
+    "villa-marielle",
+    3.0
+   ],
+   [
+    "villa-nia",
+    3.0
+   ],
+   [
+    "can-nuri",
+    3.5
+   ],
+   [
+    "can-pajarito",
+    3.5
+   ],
+   [
+    "can-vista-cala-jondal",
+    3.5
+   ],
+   [
+    "villa-esther-grande",
+    3.5
+   ],
+   [
+    "villa-jayden",
+    3.5
+   ],
+   [
+    "villa-paraiso",
+    3.5
+   ],
+   [
+    "villa-paraiso-luxury",
+    3.5
+   ],
+   [
+    "can-sabina",
+    4.0
+   ],
+   [
+    "casa-can-tina",
+    4.0
+   ],
+   [
+    "la-perla-escondida",
+    4.0
+   ],
+   [
+    "villa-dama",
+    4.0
+   ],
+   [
+    "villa-frankie",
+    4.0
+   ],
+   [
+    "villa-nizra",
+    4.0
+   ],
+   [
+    "villa-paola",
+    4.0
+   ],
+   [
+    "alegre-blue",
+    4.5
+   ],
+   [
+    "can-beso",
+    4.5
+   ],
+   [
+    "can-captur",
+    4.5
+   ],
+   [
+    "cana-sole",
+    4.5
+   ],
+   [
+    "casa-roma",
+    4.5
+   ],
+   [
+    "villa-ceres",
+    4.5
+   ],
+   [
+    "villa-evelyn",
+    4.5
+   ],
+   [
+    "can-elsa",
+    5.0
+   ],
+   [
+    "can-mistique",
+    5.0
+   ],
+   [
+    "can-nik",
+    5.0
+   ],
+   [
+    "can-olivander",
+    5.0
+   ],
+   [
+    "can-sahara",
+    5.0
+   ],
+   [
+    "villa-amaris",
+    5.0
+   ],
+   [
+    "villa-cara",
+    5.0
+   ],
+   [
+    "villa-eliza",
+    5.0
+   ],
+   [
+    "villa-lucy",
+    5.0
+   ],
+   [
+    "villa-maia",
+    5.0
+   ],
+   [
+    "villa-puma",
+    5.0
+   ],
+   [
+    "villa-riley",
+    5.0
+   ],
+   [
+    "villa-serenity",
+    5.0
+   ],
+   [
+    "villa-wendy",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-tehani/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7c9494"
+   },
+   {
+    "base": "villas/can-tehani/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7b9baa"
+   },
+   {
+    "base": "villas/can-tehani/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#8c9586"
+   },
+   {
+    "base": "villas/can-tehani/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6c745c"
+   },
+   {
+    "base": "villas/can-tehani/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#5f7874"
+   },
+   {
+    "base": "villas/can-tehani/06",
+    "width": 1400,
+    "height": 2100,
+    "colour": "#606e5e"
+   }
+  ],
+  "image": "/assets/villas/can-tehani/01-800.webp",
+  "image_large": "/assets/villas/can-tehani/01-1400.webp",
+  "image_colour": "#7c9494"
+ },
+ {
   "slug": "can-vina",
   "name": "Can Vina",
   "tagline": "Can Vina , an exceptional luxury villa nestled amidst the serene mountains of San Lorenzo ,a unique haven in the heart of Ibiza.",
@@ -9770,6 +10344,10 @@
    [
     "finca-utopia",
     1.5
+   ],
+   [
+    "can-catalina",
+    2.0
    ],
    [
     "can-mayans",
@@ -13492,6 +14070,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-centelleo",
     5.0
    ]
@@ -13823,6 +14405,10 @@
    [
     "villa-mia",
     4.5
+   ],
+   [
+    "can-catalina",
+    5.0
    ],
    [
     "can-floral",
@@ -14324,7 +14910,7 @@
   "license": "ETV-1791-E",
   "dcc": true,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-03",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -14937,6 +15523,10 @@
   "near": [
    [
     "can-salvador",
+    0.5
+   ],
+   [
+    "can-tehani",
     0.5
    ],
    [
@@ -16539,6 +17129,10 @@
    [
     "villa-trinity",
     1.0
+   ],
+   [
+    "can-tehani",
+    1.5
    ],
    [
     "villa-andana",
@@ -20098,6 +20692,10 @@
     1.0
    ],
    [
+    "can-tehani",
+    1.5
+   ],
+   [
     "villa-jeanette",
     1.5
    ],
@@ -20565,6 +21163,10 @@
    [
     "villa-ronda",
     1.0
+   ],
+   [
+    "can-tehani",
+    1.5
    ],
    [
     "villa-andana",
@@ -21038,6 +21640,10 @@
     1.0
    ],
    [
+    "can-tehani",
+    1.5
+   ],
+   [
     "villa-andana",
     1.5
    ],
@@ -21509,6 +22115,10 @@
    [
     "villa-ronda",
     1.0
+   ],
+   [
+    "can-tehani",
+    1.5
    ],
    [
     "villa-andana",
@@ -22484,6 +23094,10 @@
     4.0
    ],
    [
+    "can-tehani",
+    4.0
+   ],
+   [
     "can-vista-cala-jondal",
     4.0
    ],
@@ -22857,6 +23471,10 @@
     3.0
    ],
    [
+    "can-catalina",
+    3.0
+   ],
+   [
     "can-mayans",
     3.0
    ],
@@ -23164,6 +23782,10 @@
    [
     "finca-utopia",
     4.0
+   ],
+   [
+    "can-catalina",
+    4.5
    ],
    [
     "can-mayans",
@@ -23620,6 +24242,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-cara",
     5.0
    ],
@@ -23861,6 +24487,10 @@
    [
     "can-melody",
     3.0
+   ],
+   [
+    "can-catalina",
+    3.5
    ],
    [
     "can-nora",
@@ -24686,6 +25316,10 @@
    ],
    [
     "can-salvador",
+    5.0
+   ],
+   [
+    "can-tehani",
     5.0
    ],
    [
@@ -27727,6 +28361,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-aurora",
     5.0
    ],
@@ -28594,6 +29232,10 @@
     2.5
    ],
    [
+    "can-catalina",
+    3.0
+   ],
+   [
     "villa-lino",
     3.0
    ],
@@ -29276,6 +29918,10 @@
    [
     "villa-carrion",
     1.5
+   ],
+   [
+    "can-catalina",
+    2.5
    ],
    [
     "can-octavia",
@@ -31366,6 +32012,10 @@
     0.5
    ],
    [
+    "can-catalina",
+    1.5
+   ],
+   [
     "can-melody",
     2.0
    ],
@@ -32038,6 +32688,276 @@
   "image": "/assets/villas/can-brooke/01-800.webp",
   "image_large": "/assets/villas/can-brooke/01-1400.webp",
   "image_colour": "#899ba2"
+ },
+ {
+  "slug": "can-catalina",
+  "name": "Can Catalina",
+  "tagline": "A stylish property in the heart of the island with panoramic country views",
+  "summary": "This newly modernised five-bedroom Blakstad finca offers sensational south-facing views overlooking miles of the island’s luscious landscape. Can Catalina is located in Santa Gertrudis which is home to many fashionable…",
+  "description": [
+   "This newly modernised five-bedroom Blakstad finca offers sensational south-facing views overlooking miles of the island’s luscious landscape. Can Catalina is located in Santa Gertrudis which is home to many fashionable restaurants and boutiques as well as a rich agricultural landscape. Santa Gertrudis has a truly picturesque village square with a vibrant cafe culture. The bright lights of Ibiza Town with its famous nightlife scene are just a short drive away.",
+   "Traditionally styled to incorporate the natural, rustic elements of its surroundings, Can Catalina blends timeless designer furniture with fresh, modern soft furnishings to create a warm, welcoming environment. Stunning sabina wooden beams and terracotta tiles adorn every luxurious floor of the finca, creating a seamless flow from the ground floor all the way to the sumptuous day bed found on the roof, from where you can immerse yourself in the beauty of the nature which surrounds you.",
+   "All five bedrooms at Can Catalina offer breathtaking views overlooking the lush, green countryside. Leading out to its own private terrace, the master bedroom is the perfect spot for a morning coffee!",
+   "In the grounds of Can Catalina you can delight in a shaded pergola,inviting swimming pool and multiple terraces which all look over the lush, green surroundings making this the ultimate home to escape to. Offering peace and privacy, the outside spaces at this villa offer an array of shaded dining areas, cool relaxation beds and sunny lounge zones. The highest vantage point of all, on the roof terrace is a wonderful spot for extra peaceful sunbathing or stargazing at night."
+  ],
+  "area": "Santa Gertrudis",
+  "area_key": "Santa Gertrudis",
+  "region": "santa-eulalia",
+  "region_name": "Santa Eulalia",
+  "district": "Santa Eulalia del Rio",
+  "country": "Spain",
+  "bedrooms": 5,
+  "bathrooms": 5,
+  "sleeps": 10,
+  "price_from": 16500,
+  "price_to": 22000,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Strictly Saturday-Saturday",
+  "license": "ETV-0913-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": "2026-12-02",
+  "amenities": [
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Country View",
+   "Fenced",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Fully fitted kitchen"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fully fitted kitchen"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Country View",
+     "Fenced",
+     "Hire Car Recommended"
+    ]
+   }
+  ],
+  "audience": [
+   "Families",
+   "Friends",
+   "Retreats"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/02.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/01.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/03.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/04.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/05.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/06.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/07.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/08.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/09.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/11.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/12.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/13.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/14.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/15.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/16.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/17.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/18.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/19.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/20.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/21.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/22.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/23.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/24.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/26.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/27.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/28.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/29.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/30.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/31.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/32.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/33.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/34.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/35.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/36.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/37.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/218/villa_images/38.jpg"
+  ],
+  "lat": 39.0279,
+  "lng": 1.44346,
+  "v_id": 218,
+  "v_uuid": "f6152e64-c661-4ad8-9e39-1202b28dcc0a",
+  "nightly_from": 2358,
+  "nightly_to": 3143,
+  "rate_rows": 8,
+  "real_bedrooms": 6,
+  "real_bathrooms": 6,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-0913-E",
+   "register_licence": "ETV0913E",
+   "register_places": 10,
+   "register_municipality": "SANT JOAN DE LABRITJA",
+   "register": "habitatges-turistics",
+   "register_name": "CAN MAYANS",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-mayans",
+    1.0
+   ],
+   [
+    "can-puig-lorenzo",
+    1.0
+   ],
+   [
+    "can-aspen",
+    1.5
+   ],
+   [
+    "can-vina",
+    2.0
+   ],
+   [
+    "villa-carrion",
+    2.0
+   ],
+   [
+    "can-melody",
+    2.5
+   ],
+   [
+    "can-noelia",
+    2.5
+   ],
+   [
+    "finca-utopia",
+    2.5
+   ],
+   [
+    "can-kali",
+    3.0
+   ],
+   [
+    "can-mira",
+    3.0
+   ],
+   [
+    "can-octavia",
+    3.0
+   ],
+   [
+    "villa-paradis",
+    3.0
+   ],
+   [
+    "can-nora",
+    3.5
+   ],
+   [
+    "villa-reina",
+    3.5
+   ],
+   [
+    "can-daphne",
+    4.5
+   ],
+   [
+    "villa-can-gertrudis",
+    4.5
+   ],
+   [
+    "villa-parque",
+    4.5
+   ],
+   [
+    "can-cecilia",
+    5.0
+   ],
+   [
+    "villa-amaya",
+    5.0
+   ],
+   [
+    "villa-vinya-morna",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-catalina/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#4b7c8c"
+   },
+   {
+    "base": "villas/can-catalina/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#507a85"
+   },
+   {
+    "base": "villas/can-catalina/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6f9caf"
+   },
+   {
+    "base": "villas/can-catalina/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#849c9f"
+   },
+   {
+    "base": "villas/can-catalina/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#47574c"
+   },
+   {
+    "base": "villas/can-catalina/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#649aa8"
+   }
+  ],
+  "image": "/assets/villas/can-catalina/01-800.webp",
+  "image_large": "/assets/villas/can-catalina/01-1400.webp",
+  "image_colour": "#4b7c8c"
  },
  {
   "slug": "can-chloe",
@@ -32818,6 +33738,10 @@
     4.0
    ],
    [
+    "can-catalina",
+    4.5
+   ],
+   [
     "can-mayans",
     4.5
    ],
@@ -33171,6 +34095,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-escondida",
     5.0
    ],
@@ -33261,7 +34189,7 @@
   "license": "ETV-1947-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": "2026-12-02",
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -33662,6 +34590,10 @@
     0.5
    ],
    [
+    "can-catalina",
+    1.0
+   ],
+   [
     "can-puig-lorenzo",
     1.5
    ],
@@ -33971,6 +34903,10 @@
    [
     "villa-amaya",
     2.5
+   ],
+   [
+    "can-catalina",
+    3.0
    ],
    [
     "villa-espada",
@@ -34379,6 +35315,10 @@
    ],
    [
     "can-melanie",
+    5.0
+   ],
+   [
+    "can-tehani",
     5.0
    ],
    [
@@ -35039,6 +35979,10 @@
    "issues": []
   },
   "near": [
+   [
+    "can-catalina",
+    1.0
+   ],
    [
     "can-mayans",
     1.5
@@ -36357,6 +37301,10 @@
     3.5
    ],
    [
+    "can-tehani",
+    3.5
+   ],
+   [
     "la-flaca",
     3.5
    ],
@@ -37491,6 +38439,10 @@
    [
     "villa-trinity",
     4.0
+   ],
+   [
+    "can-tehani",
+    4.5
    ],
    [
     "es-palauet-apartment",
@@ -40970,6 +41922,10 @@
     4.0
    ],
    [
+    "can-catalina",
+    4.5
+   ],
+   [
     "can-puig-lorenzo",
     4.5
    ],
@@ -41819,7 +42775,7 @@
   "license": "ETV-2349-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-03",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -43297,6 +44253,10 @@
     4.0
    ],
    [
+    "can-tehani",
+    4.0
+   ],
+   [
     "can-vista-cala-jondal",
     4.0
    ],
@@ -43697,6 +44657,10 @@
    ],
    [
     "can-danza",
+    1.5
+   ],
+   [
+    "can-tehani",
     1.5
    ],
    [
@@ -44805,6 +45769,10 @@
     1.5
    ],
    [
+    "can-tehani",
+    2.0
+   ],
+   [
     "villa-can-exotic",
     2.0
    ],
@@ -45247,6 +46215,10 @@
    ],
    [
     "can-sabina",
+    5.0
+   ],
+   [
+    "can-tehani",
     5.0
    ],
    [
@@ -46216,6 +47188,10 @@
    ],
    [
     "can-salvador",
+    3.0
+   ],
+   [
+    "can-tehani",
     3.0
    ],
    [
@@ -47249,6 +48225,10 @@
    ],
    [
     "can-salvador",
+    3.0
+   ],
+   [
+    "can-tehani",
     3.0
    ],
    [
@@ -48543,6 +49523,10 @@
     4.0
    ],
    [
+    "can-tehani",
+    4.0
+   ],
+   [
     "la-perla-escondida",
     4.0
    ],
@@ -48974,6 +49958,10 @@
    ],
    [
     "can-sabina",
+    3.5
+   ],
+   [
+    "can-tehani",
     3.5
    ],
    [
@@ -49428,6 +50416,10 @@
    ],
    [
     "can-sabina",
+    3.5
+   ],
+   [
+    "can-tehani",
     3.5
    ],
    [
@@ -49936,6 +50928,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-cara",
     5.0
    ],
@@ -50172,6 +51168,10 @@
   "near": [
    [
     "can-salvador",
+    1.0
+   ],
+   [
+    "can-tehani",
     1.0
    ],
    [
@@ -51825,6 +52825,10 @@
    [
     "villa-ronda",
     1.0
+   ],
+   [
+    "can-tehani",
+    1.5
    ],
    [
     "villa-andana",
@@ -54403,6 +55407,10 @@
     3.5
    ],
    [
+    "can-tehani",
+    3.5
+   ],
+   [
     "villa-paraiso",
     3.5
    ],
@@ -54877,7 +55885,7 @@
   "license": "ETV-1946-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": "2026-12-02",
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -57575,6 +58583,10 @@
     2.0
    ],
    [
+    "can-catalina",
+    2.5
+   ],
+   [
     "can-puig-lorenzo",
     2.5
    ],
@@ -58246,6 +59258,10 @@
    [
     "villa-trinity",
     4.5
+   ],
+   [
+    "can-tehani",
+    5.0
    ],
    [
     "villa-can-exotic",
@@ -58999,6 +60015,10 @@
    ],
    [
     "can-salvador",
+    4.0
+   ],
+   [
+    "can-tehani",
     4.0
    ],
    [
@@ -60432,6 +61452,10 @@
     4.5
    ],
    [
+    "can-tehani",
+    4.5
+   ],
+   [
     "villa-escondida",
     4.5
    ],
@@ -61433,6 +62457,10 @@
    [
     "villa-centelleo",
     3.5
+   ],
+   [
+    "can-tehani",
+    4.0
    ],
    [
     "villa-escondida",
@@ -63662,7 +64690,7 @@
   "license": "ETV-1486-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-03",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -64178,6 +65206,10 @@
    ],
    [
     "can-josie",
+    2.5
+   ],
+   [
+    "can-tehani",
     2.5
    ],
    [
@@ -66350,6 +67382,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-aurora",
     5.0
    ],
@@ -66690,6 +67726,10 @@
    [
     "finca-utopia",
     1.5
+   ],
+   [
+    "can-catalina",
+    2.0
    ],
    [
     "can-mira",
@@ -67065,6 +68105,10 @@
    ],
    [
     "can-orange",
+    4.5
+   ],
+   [
+    "can-tehani",
     4.5
    ],
    [
@@ -67906,6 +68950,10 @@
    ],
    [
     "can-salvador",
+    4.0
+   ],
+   [
+    "can-tehani",
     4.0
    ],
    [
@@ -69196,6 +70244,10 @@
    ],
    [
     "can-senna",
+    4.5
+   ],
+   [
+    "can-tehani",
     4.5
    ],
    [
@@ -73216,6 +74268,10 @@
     5.0
    ],
    [
+    "can-tehani",
+    5.0
+   ],
+   [
     "villa-can-exotic",
     5.0
    ],
@@ -74386,6 +75442,10 @@
    [
     "villa-ronda",
     1.5
+   ],
+   [
+    "can-tehani",
+    2.0
    ],
    [
     "can-danza",
@@ -78087,6 +79147,10 @@
     3.5
    ],
    [
+    "can-tehani",
+    3.5
+   ],
+   [
     "can-vista-cala-jondal",
     3.5
    ],
@@ -78902,6 +79966,10 @@
    ],
    [
     "can-milna-deluxe",
+    4.0
+   ],
+   [
+    "can-tehani",
     4.0
    ],
    [
@@ -81073,6 +82141,10 @@
     3.0
    ],
    [
+    "can-tehani",
+    3.0
+   ],
+   [
     "can-vista-cala-jondal",
     3.0
    ],
@@ -82378,6 +83450,10 @@
    ],
    [
     "can-melanie",
+    5.0
+   ],
+   [
+    "can-tehani",
     5.0
    ],
    [
@@ -86052,6 +87128,10 @@
     1.0
    ],
    [
+    "can-tehani",
+    1.5
+   ],
+   [
     "villa-jeanette",
     1.5
    ],
@@ -86798,6 +87878,10 @@
   },
   "near": [
    [
+    "can-tehani",
+    1.5
+   ],
+   [
     "villa-centelleo",
     1.5
    ],
@@ -87359,6 +88443,10 @@
    ],
    [
     "can-laurel",
+    3.5
+   ],
+   [
+    "can-tehani",
     3.5
    ],
    [
@@ -88206,6 +89294,10 @@
    ],
    [
     "can-josie",
+    3.0
+   ],
+   [
+    "can-tehani",
     3.0
    ],
    [
@@ -89512,6 +90604,10 @@
    ],
    [
     "can-aspen",
+    5.0
+   ],
+   [
+    "can-catalina",
     5.0
    ],
    [
@@ -90941,6 +92037,10 @@
    ],
    [
     "can-olivander",
+    4.5
+   ],
+   [
+    "can-tehani",
     4.5
    ],
    [
@@ -93639,6 +94739,10 @@
    [
     "villa-ronda",
     1.0
+   ],
+   [
+    "can-tehani",
+    1.5
    ],
    [
     "villa-centelleo",
