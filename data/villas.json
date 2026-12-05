@@ -620,6 +620,10 @@
     3.5
    ],
    [
+    "villa-azhae",
+    4.5
+   ],
+   [
     "cielo-del-norte",
     5.0
    ]
@@ -1549,6 +1553,10 @@
    [
     "villa-serenya",
     4.0
+   ],
+   [
+    "villa-azhae",
+    4.5
    ],
    [
     "can-kali",
@@ -3387,6 +3395,10 @@
     2.5
    ],
    [
+    "can-sahara-grande",
+    2.5
+   ],
+   [
     "can-orange",
     3.0
    ],
@@ -3876,6 +3888,10 @@
     5.0
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "cana-gotas",
     5.0
    ],
@@ -4305,6 +4321,10 @@
    ],
    [
     "can-sahara",
+    2.5
+   ],
+   [
+    "can-sahara-grande",
     2.5
    ],
    [
@@ -6144,6 +6164,10 @@
     3.0
    ],
    [
+    "can-sip",
+    3.5
+   ],
+   [
     "casa-valldaura-1",
     3.5
    ],
@@ -7826,8 +7850,8 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 49999,
-  "price_to": 70000,
+  "price_from": 63000,
+  "price_to": 76500,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -8060,9 +8084,9 @@
   "lng": 1.39545,
   "v_id": 7546,
   "v_uuid": "ac2742bb-ccb9-4873-8a2e-d91fe6d3bc47",
-  "nightly_from": 7143,
-  "nightly_to": 10000,
-  "rate_rows": 5,
+  "nightly_from": 9000,
+  "nightly_to": 10929,
+  "rate_rows": 8,
   "real_bedrooms": 8,
   "real_bathrooms": 7,
   "licence_check": {
@@ -8074,9 +8098,15 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "CASA SAKHARA",
-   "issues": []
+   "issues": [
+    "Can Sahara + Can Sahara - Grande share licence ET0445E: 24 guests shown together, the register allows 12 places"
+   ]
   },
   "near": [
+   [
+    "can-sahara-grande",
+    0.5
+   ],
    [
     "casa-roma",
     1.0
@@ -8254,6 +8284,463 @@
   ],
   "image": "/assets/villas/can-sahara/01-800.webp",
   "image_large": "/assets/villas/can-sahara/01-1400.webp",
+  "image_colour": "#444633"
+ },
+ {
+  "slug": "can-sahara-grande",
+  "name": "Can Sahara - Grande",
+  "tagline": "Grandiose villa exuding Hollywood Hills elegance",
+  "summary": "Perched high on the hill of Sa Carroca, Can Sahara enjoys breathtaking panoramic views over the Salinas Natural Park, the historic skyline of Dalt Vila, and the sparkling Mediterranean stretching toward Formentera.…",
+  "description": [
+   "Perched high on the hill of Sa Carroca, Can Sahara enjoys breathtaking panoramic views over the Salinas Natural Park, the historic skyline of Dalt Vila, and the sparkling Mediterranean stretching toward Formentera. Surrounded by fragrant pine forests, this exceptional villa sits at the very top of the hill, offering total privacy with no overlooking neighbors, yet it remains just a five-minute drive from Ibiza Town and the airport. The location perfectly combines convenience with seclusion in one of the island’s most desirable areas.",
+   "Over the past two years the property has undergone an extensive renovation, with the final stages of this ambitious transformation scheduled for completion in 2026. Every bedroom and en-suite bathroom has been redesigned to the highest standards. A brand-new pool has been created with improved access and expanded terraces, while the spacious sunbathing areas will be finished in elegant travertine stone. The result is a refined and contemporary residence that balances comfort, style, and effortless luxury.",
+   "The main house has been comprehensively upgraded, including a brand-new air-conditioning system, complete electrical rewiring, and the installation of a modern home automation system. Seven beautifully designed bathrooms feature fittings by Agape, Inbani, and Ritmonio. The custom-built iroko kitchen is finished with quartzite countertops and equipped with premium Gaggenau appliances. Throughout the villa, furnishings and decorative pieces from renowned design houses such as Flexform, Baxter, Knoll, Tacchini, Hermès, Ochre, Bocci, Rotganzen, and Vi-Spring create a sophisticated yet welcoming atmosphere.",
+   "The open-plan living area is designed for entertaining, with a pool table and a bespoke fully stocked bar that opens directly onto the pool terrace, framing spectacular sea views. In the garden, a 144-inch retractable outdoor cinema screen adds a striking feature, delivering crystal-clear viewing both in daylight and after dark. Several outdoor lounges, dining areas, and sun terraces, furnished with high-end pieces, invite guests to relax and soak in the Mediterranean setting.",
+   "Fitness and wellbeing are also at the heart of Can Sahara. The villa includes a beautifully designed gym featuring equipment from the exclusive brand Pent, a Technogym Kinesis wall trainer, and additional Technogym machines, along with a dedicated area for boxing and free weights. Further wellness facilities are planned, including a jacuzzi, sauna, cold plunge, and an upgraded gym area with a new air-conditioning system and integrated invisible speakers."
+  ],
+  "area": "Sa Carroca",
+  "area_key": "Sa Carroca",
+  "region": "ibiza",
+  "region_name": "Ibiza",
+  "district": "Ibiza",
+  "country": "Spain",
+  "bedrooms": 6,
+  "bathrooms": 5,
+  "sleeps": 12,
+  "price_from": 90000,
+  "price_to": 110000,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "6 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ET-0445-E",
+  "dcc": true,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Cinema Room",
+   "Fenced",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Fireplace",
+   "Private Parking",
+   "Garage",
+   "Office Space",
+   "Central Heating",
+   "Lawn Area",
+   "Pets Allowed",
+   "Smart TV",
+   "Fully fitted kitchen",
+   "Infinity pool",
+   "House Manager",
+   "Gated",
+   "Terraces",
+   "Outdoor Kitchen",
+   "Wine Cooler",
+   "Breakfast Chef",
+   "Bar",
+   "Outdoor Bar",
+   "Pool/Snooker Table",
+   "Preperation Kitchen",
+   "Underfloor Heating",
+   "CCTV",
+   "Outdoor Music System",
+   "Outdoor Cinema",
+   "DJ Equipment",
+   "Views to Ibiza Old Town",
+   "Cool Room",
+   "Gym/Fitness Equipment"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Lawn Area",
+     "Infinity pool",
+     "Terraces",
+     "Outdoor Kitchen",
+     "Outdoor Bar",
+     "Outdoor Music System"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Cinema Room",
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fireplace",
+     "Office Space",
+     "Central Heating",
+     "Smart TV",
+     "Fully fitted kitchen",
+     "Underfloor Heating",
+     "Gym/Fitness Equipment"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Fenced",
+     "Hire Car Recommended",
+     "Sea View",
+     "House Manager",
+     "Gated",
+     "CCTV"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Garage",
+     "Pets Allowed",
+     "Wine Cooler",
+     "Breakfast Chef",
+     "Bar",
+     "Pool/Snooker Table",
+     "Preperation Kitchen",
+     "Outdoor Cinema",
+     "DJ Equipment",
+     "Views to Ibiza Old Town",
+     "Cool Room"
+    ]
+   }
+  ],
+  "audience": [
+   "Filming",
+   "Private",
+   "Couples",
+   "Families",
+   "Friends",
+   "Events",
+   "Honeymoon"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Hero-Drone-Hilltop-Luxury.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Architecture-Design-Luxury-Outdoor-Furniture-Terraces-Coco-Wolf-Nature.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Mountain-Infinity-Pool-Terrace.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-9.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bar-Brushed-Gold.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bar-Pool-Table-Gold-Light-Rock-Art.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bar-Pool-Table-Living-Room-Fireplace-Gold-Light-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bar-Pool-Table-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-1-Breakfast-Table-Terrace-Natural-Light-Hermes-Vispring-Mattress.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-1-ensuite-Travertine-Marble-Brushed-Gold-Taps-Skylight-Shelving.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-1-ensuite-Travertine-Marble-Brushed-Gold-Taps.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-1-Sliding-Door-Art-Terrace-Natural-Light-Hermes-Vispring-Mattress.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-1-Vintage-Hermes-Artwork-Luxury-Vispring-Mattress.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-2-Artwork-Spacegirl-View-Luxury-Armchair-Luxury-Vispring-Mattress-View.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-2-Designer-Armchair-Formentera-View-Window-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-2-ensuite-Travertine-Marble-Iroko-Glass-Shower.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-2-ensuite-Travertine-Marble-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-2-Spacegirl-Artwork-Luxury-Vispring-Mattress.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-3-3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-3-4-ensuite-Standalone-Bath-Travertine-Marble-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-3-4-ensuite-Standalone-Bath-Travertine-Marble-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-3-4-ensuite-Travertine-Marble-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-3-6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-4-ensuite-Travertine-Marble-Iroko-Hermes.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-4-Hermes-Arrt-Comfort-Vintage-Rug.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-5-Ribbon-Window-View-Private-ensuite.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-6-Vispring-Mattress-ensuite.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-7-Covered-Private-Garden-Iroko-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-7-Floorboards-Texture-Hermes-Vispring-Mattress-Garden-Terrace.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-7-Floorboards-Texture-Hermes-Vispring-Mattress-Headboard.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Bedroom-7-Garden-Staircase-Natural-Stone-Grass-Lawn.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Chill-Out-Luxury-Sofa-View-Infinity-Pool.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Cinema-Room-Luxury-Sofa-Texture-Shape-Colour-Vintage-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Cinema-Room-Luxury-Sofa-Texture-Shape-Colour.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Comfy-Seating-Outdoor-dining-Round-Table-Infinity-Pool.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Ensuite-Italian-Brushed-Gold-Taps-Vintage-Picture-WallTravertine-Marble-Shelving.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Ensuite-Pendant-Lights-Standalone-Bath-Filler-Travertine-Marble-2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Ensuite-Pendant-Lights-Standalone-Bath-Filler-Travertine-Marble-Ibiza-Sea-View.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Evening-View-Formentera.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Facade-Art-Deco-Arrival-Parking.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Facade-Palm-Entrance-Art-Deco.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Facade-Strong-Front-Door.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Formentera-View-Playa-den-Bossa-Ibiza-Sea-view.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Grand-Entrance-Eames-Chair-Natural-Light-Sweeping-Staircase-4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Grand-Entrance-Rotganzen-Crushed-Disco-Ball-Nicolas-Kontaxis-Natural-Light-Sweeping-Staircase.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Grand-Entrance-Rotganzen-Light-Sweeping-Staircase.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Gym-Pent-Bang-Olufson-Speakers-Technogym-Kenisis-Boxing-Bag-Bench.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Gym-Pent-Bang-Olufson-Speakers-Technogym-Kenisis.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Gym-Pent-Dumbell-Rack.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Gym-Wooden-Fuzzball-Table.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Hallway-Bedroom-3-and-4-Art-Shelving.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Hallway-Bedroom-3-and-4-Shelving-Design-Color.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Hero-Drone-Profile.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Hero-Sunlounger-Luxury-Outdoor-Furniture-Terrace-View-Nature-Mountain.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Indoor-Outdoor-Living-Luxury-Outdoor-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Dalt-Villa-Mountain-Evening.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Evening.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Garden-Architecture-Natural-Stone.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Natural-Stone-Architecture-Salinas-Coco-Wolf-Sun-Loungers-2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Terrace-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Infinity-Pool-Views-Palms-Terrace-Outdoor-Sofa-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Iroko-L-Shaped-Design-Sky-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Modern-Design-Gaggenau-Iroko-Bespoke-Cabinetry.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Modern-New-Natural-Light-Gaggenau-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Modern-New-Natural-Light-Iroko-Bespoke.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Modern-New-Natural-Sky-Light-Gaggenau-Iroko-Bespoke.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Kitchen-Modern-New-Natural-SkyLight-Extractor-Island-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Evening-Pool-Table-Terrace.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Evening-Pool-Table.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Fireplace-Natural-Light-Arm-Chair-Formentera-View-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Fireplace-Natural-Light-Pool-View-Luxury-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Fireplace-Natural-Light-View-Pool-Table-Luxury-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Fireplace-Natural-Light-Windows-Luxury-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Mezzanine-Fireplace-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Natural-Light-Bar-Pool-Table-Luxury-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Natural-Light-BarPool-Table-Jukebox-Luxury-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Natural-Light-Monochrome-Rug-Luxury-Sofa-Ibiza.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Living-Room-Window-Sea-View-Formentera-Luxury-Outdoor-Sofa.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Luxury-Outdoor-Furniture-Terrace-View-Nature-Mountain.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Office-Desk-Vintage-Coco-Wolf-Sofa-View.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Office-Desk-Vintage.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Pendant-Lights-Luxurious-Texture-Natural-Light-Vispring-Bed-2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Pendant-Lights-Luxurious-Texture-Natural-Light-Vispring-Bed-Front.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Pendant-Lights-Luxurious-Texture-Natural-Light-Vispring-Bed-Golden-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Pendant-Lights-Luxurious-Texture-Natural-Light-Vispring-Bed-Indoor-Outdoor-Living.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Master-Suite-Pendant-Lights-Luxurious-Texture-Natural-Light-Vispring-Bed-Vintage.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Mezzanine-Eames-Chair-Corner-Vibes-Natural-Light.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Mezzanine-Eames-Chair-Staircase.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Mezzanine-Eames-Chair-Window-Natural-Light-Balance.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Mezzanine-Living-Room-Nicholas-Kontaxis-Staircase.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Chill-Out-Covered-Terrace-Breakfast-Table-Iroko.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20118/villa_images/Can-Sakhara-Outdoor-Cinema-CSEED-8.jpg"
+  ],
+  "lat": 38.91515,
+  "lng": 1.39545,
+  "v_id": 20118,
+  "v_uuid": "bac6ea3c-7d0c-4626-97ee-4e7fbcb82bc7",
+  "nightly_from": 12858,
+  "nightly_to": 15715,
+  "rate_rows": 8,
+  "real_bedrooms": 12,
+  "real_bathrooms": 11,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ET-0445-E",
+   "register_licence": "ET0445E",
+   "register_places": 12,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "CASA SAKHARA",
+   "issues": [
+    "Can Sahara + Can Sahara - Grande share licence ET0445E: 24 guests shown together, the register allows 12 places"
+   ]
+  },
+  "near": [
+   [
+    "can-sahara",
+    0.5
+   ],
+   [
+    "casa-roma",
+    1.0
+   ],
+   [
+    "villa-ceres",
+    1.0
+   ],
+   [
+    "can-nik",
+    1.5
+   ],
+   [
+    "can-captur",
+    2.5
+   ],
+   [
+    "can-danza",
+    2.5
+   ],
+   [
+    "cana-sole",
+    2.5
+   ],
+   [
+    "casa-can-tina",
+    2.5
+   ],
+   [
+    "can-orange",
+    3.5
+   ],
+   [
+    "villa-heidi",
+    3.5
+   ],
+   [
+    "villa-jeanette",
+    3.5
+   ],
+   [
+    "can-pajarito",
+    4.0
+   ],
+   [
+    "es-palauet-apartment",
+    4.0
+   ],
+   [
+    "es-palauet-duplex",
+    4.0
+   ],
+   [
+    "villa-andana",
+    4.0
+   ],
+   [
+    "villa-casita",
+    4.0
+   ],
+   [
+    "villa-fabienne",
+    4.0
+   ],
+   [
+    "villa-loopa",
+    4.0
+   ],
+   [
+    "villa-margo",
+    4.0
+   ],
+   [
+    "villa-meghan",
+    4.0
+   ],
+   [
+    "villa-meghan-deluxe",
+    4.0
+   ],
+   [
+    "villa-meghan-grande",
+    4.0
+   ],
+   [
+    "villa-nadal",
+    4.0
+   ],
+   [
+    "villa-style",
+    4.0
+   ],
+   [
+    "can-salvador",
+    4.5
+   ],
+   [
+    "casa-valldaura-1",
+    4.5
+   ],
+   [
+    "casa-valldaura-2",
+    4.5
+   ],
+   [
+    "villa-can-exotic",
+    4.5
+   ],
+   [
+    "villa-centelleo",
+    4.5
+   ],
+   [
+    "villa-escondida",
+    4.5
+   ],
+   [
+    "villa-trinity",
+    4.5
+   ],
+   [
+    "can-sage",
+    5.0
+   ],
+   [
+    "can-tehani",
+    5.0
+   ],
+   [
+    "villa-larish",
+    5.0
+   ],
+   [
+    "villa-ronda",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-sahara-grande/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#444633"
+   },
+   {
+    "base": "villas/can-sahara-grande/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#898475"
+   },
+   {
+    "base": "villas/can-sahara-grande/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#64756d"
+   },
+   {
+    "base": "villas/can-sahara-grande/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#727971"
+   },
+   {
+    "base": "villas/can-sahara-grande/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#22291e"
+   },
+   {
+    "base": "villas/can-sahara-grande/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#767d6e"
+   }
+  ],
+  "image": "/assets/villas/can-sahara-grande/01-800.webp",
+  "image_large": "/assets/villas/can-sahara-grande/01-1400.webp",
   "image_colour": "#444633"
  },
  {
@@ -8615,6 +9102,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -9995,6 +10486,10 @@
     5.0
    ],
    [
+    "can-sahara-grande",
+    5.0
+   ],
+   [
     "villa-amaris",
     5.0
    ],
@@ -11024,6 +11519,10 @@
     3.0
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "house-of-dreams",
     3.0
    ],
@@ -11254,7 +11753,7 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 4070,
+  "price_from": 4094,
   "price_to": 9680,
   "price_on_request": false,
   "min_nights": 7,
@@ -11983,6 +12482,10 @@
    [
     "villa-fico",
     1.5
+   ],
+   [
+    "can-sip",
+    2.0
    ],
    [
     "cana-serena",
@@ -13032,6 +13535,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "cana-gotas",
     4.0
    ],
@@ -13509,6 +14016,10 @@
    [
     "villa-marti",
     2.0
+   ],
+   [
+    "can-sip",
+    2.5
    ],
    [
     "casa-valldaura-1",
@@ -14423,6 +14934,10 @@
     5.0
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "cana-gotas",
     5.0
    ],
@@ -15251,6 +15766,10 @@
     5.0
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "casa-bayona",
     5.0
    ],
@@ -15334,7 +15853,7 @@
   "license": "ET-1101-E",
   "dcc": true,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-04",
   "amenities": [
    "Views to Formentera",
    "Air Conditioning",
@@ -15671,6 +16190,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -16427,6 +16950,10 @@
    [
     "villa-mini",
     2.5
+   ],
+   [
+    "can-sip",
+    3.0
    ],
    [
     "cana-serena",
@@ -17215,6 +17742,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "can-vista-cala-jondal",
     4.0
    ],
@@ -17749,6 +18280,10 @@
    ],
    [
     "can-krishna",
+    3.5
+   ],
+   [
+    "can-sip",
     3.5
    ],
    [
@@ -18634,6 +19169,10 @@
    ],
    [
     "can-sage",
+    3.0
+   ],
+   [
+    "can-sip",
     3.0
    ],
    [
@@ -19724,6 +20263,10 @@
     4.5
    ],
    [
+    "can-sip",
+    4.5
+   ],
+   [
     "casa-fourteen",
     4.5
    ],
@@ -19757,6 +20300,10 @@
    ],
    [
     "can-sahara",
+    5.0
+   ],
+   [
+    "can-sahara-grande",
     5.0
    ],
    [
@@ -20776,6 +21323,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "villa-paola",
     4.0
    ],
@@ -21246,6 +21797,10 @@
    ],
    [
     "can-sahara",
+    4.0
+   ],
+   [
+    "can-sahara-grande",
     4.0
    ],
    [
@@ -21721,6 +22276,10 @@
    ],
    [
     "can-sahara",
+    4.0
+   ],
+   [
+    "can-sahara-grande",
     4.0
    ],
    [
@@ -22201,6 +22760,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "villa-ceres",
     4.0
    ],
@@ -22522,6 +23085,10 @@
    [
     "villa-de-golf",
     3.5
+   ],
+   [
+    "can-sip",
+    4.0
    ],
    [
     "cana-celeste",
@@ -23770,6 +24337,10 @@
    [
     "cielo-del-norte",
     2.5
+   ],
+   [
+    "villa-azhae",
+    3.5
    ],
    [
     "can-aspen",
@@ -26738,6 +27309,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "casa-fourteen",
     4.0
    ],
@@ -27176,6 +27751,10 @@
    ],
    [
     "can-krishna",
+    3.5
+   ],
+   [
+    "can-sip",
     3.5
    ],
    [
@@ -30250,6 +30829,10 @@
     2.5
    ],
    [
+    "can-sip",
+    2.5
+   ],
+   [
     "house-of-dreams",
     2.5
    ],
@@ -30399,6 +30982,10 @@
    ],
    [
     "can-sahara",
+    5.0
+   ],
+   [
+    "can-sahara-grande",
     5.0
    ],
    [
@@ -30727,6 +31314,10 @@
    ],
    [
     "can-cecilia",
+    4.5
+   ],
+   [
+    "can-sip",
     4.5
    ],
    [
@@ -33722,6 +34313,10 @@
     4.0
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "finca-lucia",
     4.0
    ],
@@ -35423,7 +36018,7 @@
   "price_to": 20166,
   "price_on_request": false,
   "min_nights": 7,
-  "short_stays": true,
+  "short_stays": false,
   "cleaning": "6 Cleanings per week",
   "cleaning_charge": 0,
   "check_in": "16:00",
@@ -35432,7 +36027,7 @@
   "license": "ETV1941E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": "2026-12-02",
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -35723,6 +36318,10 @@
    [
     "villa-infinite",
     3.5
+   ],
+   [
+    "can-sip",
+    4.0
    ],
    [
     "cana-gotas",
@@ -36369,6 +36968,516 @@
   "image": "/assets/villas/can-savasana/01-800.webp",
   "image_large": "/assets/villas/can-savasana/01-1400.webp",
   "image_colour": "#988e75"
+ },
+ {
+  "slug": "can-sip",
+  "name": "Can Sip",
+  "tagline": "Newly renovated property in Can Furnet",
+  "summary": "Can Sip, a fully renovated, high-end villa set in the heart of Can Furnet, one of Ibiza’s most exclusive and secure gated communities. From its elevated position, the property enjoys uninterrupted panoramic views over…",
+  "description": [
+   "Can Sip, a fully renovated, high-end villa set in the heart of Can Furnet, one of Ibiza’s most exclusive and secure gated communities. From its elevated position, the property enjoys uninterrupted panoramic views over the shimmering Mediterranean Sea, the UNESCO-listed Dalt Vila, and as far as the island of Formentera. This is Ibiza living at its most refined.",
+   "Nestled in the tranquil hills of Can Furnet, you are just minutes from the vibrant energy of Ibiza Town, the glamour of Marina Botafoch, and the golden sands of Talamanca Beach. The gated community offers 24-hour security, ensuring total peace of mind while keeping you close to the island’s best dining, nightlife, and shopping.",
+   "The villa features five beautifully appointed bedrooms, each a private sanctuary with its own character and style. Designed with comfort and elegance in mind, every bedroom offers direct access to either a private terrace or the landscaped gardens, allowing guests to enjoy the island’s natural beauty from the moment they wake. The five luxurious bathrooms are finished to spa-like standards, with high-end fixtures, rain showers, and premium stone finishes, offering the perfect retreat after a day in the sun.",
+   "Inside, the home is finished to the highest standards, combining sleek modern architecture with organic textures, natural wood, and warm, earthy tones. Floor-to-ceiling glass walls flood the interiors with natural light and frame the sweeping sea views. The open-plan living spaces flow effortlessly onto expansive terraces, blurring the line between indoors and outdoors.",
+   "A fully equipped private gym makes it easy to stay active, while the villa’s exterior spaces are designed for both relaxation and celebration. The infinity-edge swimming pool reflects the endless blue of the sky, surrounded by shaded lounge areas perfect for lazy afternoons. A panoramic jacuzzi deck offers front-row seats to Ibiza’s legendary sunsets, while a dedicated yoga area invites moments of peace and mindfulness. Manicured Mediterranean gardens envelop the villa, providing beauty and privacy in equal measure.",
+   "Whether hosting unforgettable evenings under the stars or enjoying quiet mornings with coffee and sea breezes, Can Sip offers the ideal setting. Here, design, privacy, and luxury exist in perfect harmony, creating a home that embodies the very best of the island."
+  ],
+  "area": "Can Furnet",
+  "area_key": "Can Furnet",
+  "region": "ibiza",
+  "region_name": "Ibiza",
+  "district": "Ibiza",
+  "country": "Spain",
+  "bedrooms": 5,
+  "bathrooms": 5,
+  "sleeps": 10,
+  "price_from": 6930,
+  "price_to": 46671,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "5 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Strictly Saturday-Saturday",
+  "license": "ETV-1049-E8",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Garden",
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Fenced",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Sunrise View",
+   "Fully fitted kitchen",
+   "Town View",
+   "Gated",
+   "Outdoor Jacuzzi",
+   "Yoga Area",
+   "Views to Ibiza Old Town",
+   "Gym/Fitness Equipment"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Garden",
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Outdoor Jacuzzi"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "TV - Satellite",
+     "Safety Box",
+     "Fully fitted kitchen",
+     "Gym/Fitness Equipment"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Fenced",
+     "Hire Car Recommended",
+     "Sea View",
+     "Town View",
+     "Gated"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Sunrise View",
+     "Yoga Area",
+     "Views to Ibiza Old Town"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends",
+   "Neighbours"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Drone_9.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Pool_Drone_6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Dining_Outside_Moods_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Jacuzzi_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bedroom_Moods_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bungalow_Outside_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Pool_Drone_5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Pool_Drone_10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Dining_Outside_Wide.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Grill_Napoleon.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Balcony_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Guestrooms_Details_5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Guestrooms_Details_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Kitchen_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Kitchen_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Kitchen_7.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Kitchen_6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bungalow_Daytime_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Dining_Inside_Moods_6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Dining_Inside_Moods_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Living_Room_Morning.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Courtyard_wide_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Courtyard_wide_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Guestrooms_Details_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Wardrobe_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bath_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bath_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bathrooms_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bathrooms_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bathrooms_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bathrooms_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Guestrooms_Details_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bath_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_6.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_7.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_8.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_9.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Gustrooms_10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Bungalow_Bath_Sunset_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Livving_Room_Mood_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bedroom_Moods_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bedroom_wide_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Master_Bedroom_wide_2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Fitness_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Facilities_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Fitness_3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Pool_Area_Sunrise.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Views_5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Drone_5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Front_Sunrise_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Moods_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Moods_4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Jacuzzi_1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18809/villa_images/Villa_Drone_8.jpg"
+  ],
+  "lat": 38.95364,
+  "lng": 1.45823,
+  "v_id": 18809,
+  "v_uuid": "2362c75a-ea34-418d-893a-47d6bb33aabc",
+  "nightly_from": 990,
+  "nightly_to": 19800,
+  "rate_rows": 17,
+  "real_bedrooms": 5,
+  "real_bathrooms": 5,
+  "licence_check": {
+   "status": "format_differs",
+   "ok": true,
+   "licence": "ETV-1049-E8",
+   "register_licence": "ETV1049E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA KAMINO",
+   "issues": [
+    "Number 1049 is correct, but IMpulse has 'ETV-1049-E8' and the register has ETV1049E",
+    "Shown for 10 guests; the register allows 8 places"
+   ]
+  },
+  "near": [
+   [
+    "house-of-dreams",
+    0.5
+   ],
+   [
+    "villa-fico",
+    0.5
+   ],
+   [
+    "villa-perla-blanca",
+    0.5
+   ],
+   [
+    "villa-apia",
+    1.0
+   ],
+   [
+    "can-cabrit",
+    1.5
+   ],
+   [
+    "casa-fourteen",
+    1.5
+   ],
+   [
+    "villa-ashley",
+    1.5
+   ],
+   [
+    "villa-jesus",
+    1.5
+   ],
+   [
+    "villa-jesus-for-four",
+    1.5
+   ],
+   [
+    "finca-lucia",
+    2.0
+   ],
+   [
+    "villa-shiva",
+    2.0
+   ],
+   [
+    "can-encore",
+    2.5
+   ],
+   [
+    "can-sage",
+    2.5
+   ],
+   [
+    "can-scarlett",
+    2.5
+   ],
+   [
+    "finca-sabariz",
+    2.5
+   ],
+   [
+    "the-wave-ibiza",
+    2.5
+   ],
+   [
+    "villa-alyssa",
+    2.5
+   ],
+   [
+    "villa-mini",
+    2.5
+   ],
+   [
+    "villa-noel",
+    2.5
+   ],
+   [
+    "villa-serenza",
+    2.5
+   ],
+   [
+    "can-mambo",
+    3.0
+   ],
+   [
+    "cana-serena",
+    3.0
+   ],
+   [
+    "casa-bayona",
+    3.0
+   ],
+   [
+    "casa-monigue",
+    3.0
+   ],
+   [
+    "casa-valldaura-1",
+    3.0
+   ],
+   [
+    "casa-valldaura-2",
+    3.0
+   ],
+   [
+    "villa-dalt-view",
+    3.0
+   ],
+   [
+    "villa-ingrid",
+    3.0
+   ],
+   [
+    "villa-kni",
+    3.0
+   ],
+   [
+    "can-balena",
+    3.5
+   ],
+   [
+    "can-fabulosa",
+    3.5
+   ],
+   [
+    "can-nemo",
+    3.5
+   ],
+   [
+    "cana-safari",
+    3.5
+   ],
+   [
+    "villa-abigail",
+    3.5
+   ],
+   [
+    "villa-capo",
+    3.5
+   ],
+   [
+    "villa-equis",
+    3.5
+   ],
+   [
+    "villa-goia",
+    3.5
+   ],
+   [
+    "villa-vanessa",
+    3.5
+   ],
+   [
+    "can-daphne",
+    4.0
+   ],
+   [
+    "can-nala",
+    4.0
+   ],
+   [
+    "cana-gotas",
+    4.0
+   ],
+   [
+    "casa-clareta",
+    4.0
+   ],
+   [
+    "villa-allison",
+    4.0
+   ],
+   [
+    "villa-azura",
+    4.0
+   ],
+   [
+    "villa-claudette",
+    4.0
+   ],
+   [
+    "villa-de-golf",
+    4.0
+   ],
+   [
+    "villa-hazel",
+    4.0
+   ],
+   [
+    "villa-infinite",
+    4.0
+   ],
+   [
+    "villa-london",
+    4.0
+   ],
+   [
+    "villa-lyla",
+    4.0
+   ],
+   [
+    "villa-mariola",
+    4.0
+   ],
+   [
+    "villa-marti",
+    4.0
+   ],
+   [
+    "villa-nicole",
+    4.0
+   ],
+   [
+    "villa-tuscany",
+    4.0
+   ],
+   [
+    "villa-zola",
+    4.0
+   ],
+   [
+    "can-orange",
+    4.5
+   ],
+   [
+    "villa-auren",
+    4.5
+   ],
+   [
+    "villa-ibiza-bay",
+    4.5
+   ],
+   [
+    "villa-larish",
+    4.5
+   ],
+   [
+    "can-cecilia",
+    5.0
+   ],
+   [
+    "can-krishna",
+    5.0
+   ],
+   [
+    "es-palauet-apartment",
+    5.0
+   ],
+   [
+    "es-palauet-duplex",
+    5.0
+   ],
+   [
+    "villa-amaya",
+    5.0
+   ],
+   [
+    "villa-calm",
+    5.0
+   ],
+   [
+    "villa-can-retiro",
+    5.0
+   ],
+   [
+    "villa-judith",
+    5.0
+   ],
+   [
+    "villa-style",
+    5.0
+   ],
+   [
+    "villa-vinya-morna",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-sip/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6f5e4d"
+   },
+   {
+    "base": "villas/can-sip/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#626354"
+   },
+   {
+    "base": "villas/can-sip/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#66553e"
+   },
+   {
+    "base": "villas/can-sip/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#72695d"
+   },
+   {
+    "base": "villas/can-sip/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#9f958a"
+   },
+   {
+    "base": "villas/can-sip/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#737257"
+   }
+  ],
+  "image": "/assets/villas/can-sip/01-800.webp",
+  "image_large": "/assets/villas/can-sip/01-1400.webp",
+  "image_colour": "#6f5e4d"
  },
  {
   "slug": "can-timo",
@@ -37634,6 +38743,10 @@
     1.0
    ],
    [
+    "can-sip",
+    1.5
+   ],
+   [
     "house-of-dreams",
     1.5
    ],
@@ -38350,6 +39463,10 @@
    ],
    [
     "can-sahara",
+    1.0
+   ],
+   [
+    "can-sahara-grande",
     1.0
    ],
    [
@@ -39138,6 +40255,10 @@
    ]
   },
   "near": [
+   [
+    "can-sip",
+    0.5
+   ],
    [
     "villa-apia",
     0.5
@@ -40037,6 +41158,10 @@
     2.5
    ],
    [
+    "can-sip",
+    2.5
+   ],
+   [
     "casa-fourteen",
     2.5
    ],
@@ -40406,6 +41531,10 @@
    ],
    [
     "can-encore",
+    1.5
+   ],
+   [
+    "can-sip",
     1.5
    ],
    [
@@ -41618,6 +42747,10 @@
     5.0
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "cana-safari",
     5.0
    ],
@@ -42277,6 +43410,10 @@
    [
     "villa-tuscany",
     3.0
+   ],
+   [
+    "can-sip",
+    3.5
    ],
    [
     "cana-serena",
@@ -43643,6 +44780,10 @@
   },
   "near": [
    [
+    "can-sip",
+    0.5
+   ],
+   [
     "house-of-dreams",
     0.5
    ],
@@ -44720,6 +45861,10 @@
     3.5
    ],
    [
+    "can-sahara-grande",
+    3.5
+   ],
+   [
     "villa-ceres",
     3.5
    ],
@@ -45102,6 +46247,10 @@
    [
     "villa-apia",
     4.0
+   ],
+   [
+    "can-sip",
+    4.5
    ],
    [
     "house-of-dreams",
@@ -45818,6 +46967,10 @@
    ],
    [
     "can-sahara",
+    3.5
+   ],
+   [
+    "can-sahara-grande",
     3.5
    ],
    [
@@ -46683,6 +47836,10 @@
    [
     "villa-jesus-for-four",
     3.5
+   ],
+   [
+    "can-sip",
+    4.0
    ],
    [
     "cana-gotas",
@@ -51363,6 +52520,10 @@
     5.0
    ],
    [
+    "can-sahara-grande",
+    5.0
+   ],
+   [
     "la-flaca",
     5.0
    ],
@@ -51690,6 +52851,10 @@
    [
     "villa-marti",
     2.0
+   ],
+   [
+    "can-sip",
+    2.5
    ],
    [
     "casa-valldaura-1",
@@ -52121,6 +53286,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "casa-fourteen",
     4.0
    ],
@@ -52158,6 +53327,10 @@
    ],
    [
     "can-danza",
+    5.0
+   ],
+   [
+    "can-sip",
     5.0
    ],
    [
@@ -52932,6 +54105,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -54038,6 +55215,10 @@
     4.0
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "cana-safari",
     4.0
    ],
@@ -54835,6 +56016,10 @@
    ],
    [
     "can-cecilia",
+    2.5
+   ],
+   [
+    "can-sip",
     2.5
    ],
    [
@@ -56423,6 +57608,10 @@
    [
     "villa-mini",
     3.0
+   ],
+   [
+    "can-sip",
+    3.5
    ],
    [
     "cana-serena",
@@ -58222,6 +59411,10 @@
     2.5
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "cana-serena",
     3.0
    ],
@@ -58930,8 +60123,8 @@
   "bedrooms": 4,
   "bathrooms": 4,
   "sleeps": 8,
-  "price_from": 11000,
-  "price_to": 38500,
+  "price_from": 24200,
+  "price_to": 42350,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -58943,7 +60136,7 @@
   "license": "ET-0479-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": "2026-11-28",
+  "unpublished_on": null,
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -59118,9 +60311,9 @@
   "lng": 1.38648,
   "v_id": 9216,
   "v_uuid": "eaf431e1-a8f3-4fef-8ad1-870edf394672",
-  "nightly_from": 1572,
-  "nightly_to": 5500,
-  "rate_rows": 10,
+  "nightly_from": 3458,
+  "nightly_to": 6050,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -59141,6 +60334,10 @@
    ],
    [
     "can-sahara",
+    1.5
+   ],
+   [
+    "can-sahara-grande",
     1.5
    ],
    [
@@ -59516,6 +60713,10 @@
     3.5
    ],
    [
+    "can-sahara-grande",
+    3.5
+   ],
+   [
     "can-encore",
     4.0
    ],
@@ -59549,6 +60750,10 @@
    ],
    [
     "can-ariel",
+    4.5
+   ],
+   [
+    "can-sip",
     4.5
    ],
    [
@@ -61084,6 +62289,10 @@
     3.0
    ],
    [
+    "can-sip",
+    3.5
+   ],
+   [
     "cana-serena",
     3.5
    ],
@@ -61373,6 +62582,10 @@
    ],
    [
     "can-sahara",
+    2.5
+   ],
+   [
+    "can-sahara-grande",
     2.5
    ],
    [
@@ -62391,6 +63604,10 @@
     2.5
    ],
    [
+    "can-sahara-grande",
+    2.5
+   ],
+   [
     "villa-andana",
     2.5
    ],
@@ -63083,6 +64300,10 @@
     3.5
    ],
    [
+    "villa-azhae",
+    3.5
+   ],
+   [
     "can-kali",
     4.5
    ],
@@ -63650,7 +64871,7 @@
   "v_uuid": "f31b04ae-5b29-45b8-80ab-9b4810d45535",
   "nightly_from": 1786,
   "nightly_to": 2886,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -64127,6 +65348,10 @@
    [
     "villa-tuscany",
     3.0
+   ],
+   [
+    "can-sip",
+    3.5
    ],
    [
     "casa-valldaura-1",
@@ -65265,6 +66490,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "villa-marielle",
     4.0
    ],
@@ -65568,6 +66797,10 @@
    [
     "villa-fico",
     0.5
+   ],
+   [
+    "can-sip",
+    1.0
    ],
    [
     "villa-perla-blanca",
@@ -66257,6 +67490,251 @@
   "image_colour": "#767989"
  },
  {
+  "slug": "villa-azhae",
+  "name": "Villa Azhaé",
+  "tagline": "An Exclusive Experience of Contemporary Design, Ultimate Comfort and Breathtaking View",
+  "summary": "Nestled in the unspoilt natural beauty of Benirrás, in one of Ibiza's most captivating locations, Villa Azhaé is an extraordinary luxury residence where contemporary architecture, elegance and the Mediterranean…",
+  "description": [
+   "Nestled in the unspoilt natural beauty of Benirrás, in one of Ibiza's most captivating locations, Villa Azhaé is an extraordinary luxury residence where contemporary architecture, elegance and the Mediterranean landscape blend in perfect harmony.",
+   "Perched on the hills overlooking the renowned Benirrás cove, the villa boasts spectacular panoramic views of the crystal-clear sea and the iconic rocky islet that defines the bay.",
+   "Expansive floor-to-ceiling windows blur the boundaries between indoor and outdoor living, allowing natural light to flood every room. Minimalist architecture, clean lines and natural materials create an atmosphere of sophistication, warmth and timeless elegance.The magnificent infinity pool appears to stretch towards the horizon, creating a mesmerising connection between water, sky and sea. Panoramic terraces, elegant lounge areas and a Jacuzzi overlooking the sunset invite guests to enjoy moments of pure relaxation and unforgettable evenings beneath Ibiza's star-filled sky.",
+   "The interiors embody a refined vision of contemporary luxury, featuring spacious, light-filled rooms, designer furnishings and finishes of the highest quality. Microcement, natural stone and carefully selected woods bring warmth and harmony to every space.",
+   "The property features four elegant bedrooms, each offering beautiful sea views and thoughtfully designed to ensure tranquillity, privacy and restorative rest. Natural fabrics and sophisticated details complete an exceptional accommodation experience. The contemporary kitchen is equipped with state-of-the-art Miele appliances, an elegant marble island and delightful garden views, providing the perfect setting for memorable dining experiences and gatherings with family and friends. The villa also features a private cinema room, complete with surround sound and comfortable designer seating, ideal for enjoying movie nights in absolute comfort.",
+   "Technology is seamlessly integrated throughout the residence through an advanced home automation system that allows effortless control of lighting, climate and security. Independent climate control in each zone, powered by highly efficient aerothermal technology, together with high-speed Wi-Fi, ensures the utmost comfort and convenience. Villa Azhaé also incorporates sustainable solutions, including photovoltaic solar panels, water recovery systems for irrigation and environmentally conscious materials, combining luxury living with a deep respect for nature.",
+   "Just minutes from the famous Benirrás beach, the property offers a secluded haven of privacy and tranquillity, surrounded by lush Mediterranean vegetation and centuries-old olive trees. The sunsets of Benirrás are among the area's most enchanting attractions. As the sun descends, the bay is bathed in golden, pink and amber hues, creating a truly magical atmosphere. On certain occasions, the rhythms of the traditional beach drums drift up to the villa on the Mediterranean breeze, adding a distinctive and unforgettable touch to the experience.",
+   "More than a luxury residence, Villa Azhaé is a contemporary sanctuary between sky and sea, where design, nature and wellbeing come together to create an unforgettable experience. Designed for those seeking an exclusive holiday in a setting of extraordinary natural beauty, Villa Azhaé is the perfect choice for families and groups of friends who appreciate elegance, privacy and the authentic spirit of Ibiza."
+  ],
+  "area": "Benirras",
+  "area_key": "Benirras",
+  "region": "san-juan",
+  "region_name": "San Juan",
+  "district": "San Juan de Labritja",
+  "country": "Spain",
+  "bedrooms": 4,
+  "bathrooms": 4,
+  "sleeps": 8,
+  "price_from": 12870,
+  "price_to": 34650,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 650,
+  "check_in": "17:00",
+  "check_out": "11:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ETV-2134-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Solar Electricity",
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Cinema Room",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Private Parking",
+   "Central Heating",
+   "Smart TV",
+   "Fully fitted kitchen",
+   "Infinity pool",
+   "Terraces",
+   "Outdoor Jacuzzi",
+   "Sunset View",
+   "DJ Equipment",
+   "Car Usage",
+   "Eco Tax on arrival 2.20€ per day per adult over 15",
+   "Gym/Fitness Equipment"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Infinity pool",
+     "Terraces",
+     "Outdoor Jacuzzi"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Cinema Room",
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Central Heating",
+     "Smart TV",
+     "Fully fitted kitchen",
+     "Gym/Fitness Equipment"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Hire Car Recommended",
+     "Sea View",
+     "Sunset View"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Solar Electricity",
+     "DJ Equipment",
+     "Car Usage",
+     "Eco Tax on arrival 2.20€ per day per adult over 15"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/1.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/3.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/4.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/5.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/6.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/7.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/8.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/10.AZHAEjpg.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/11.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/12.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/14.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/16.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/17.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/18.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/19.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/20.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/21.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/22.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/23.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/24.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/26.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/27.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/29.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/30.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/31.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/32.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/33.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/34.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/36.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/37.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/38.AZHAE.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-7.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-8.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-13.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-14.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-15.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-18.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-19.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-21.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-22.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-28.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-29.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20120/villa_images/AZHAE-77.jpg"
+  ],
+  "lat": 39.09279,
+  "lng": 1.44922,
+  "v_id": 20120,
+  "v_uuid": "3cdf3d1e-05b0-46b9-a4a3-1e97180b77b7",
+  "nightly_from": 1839,
+  "nightly_to": 4950,
+  "rate_rows": 8,
+  "real_bedrooms": 5,
+  "real_bathrooms": 4,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-2134-E",
+   "register_licence": "ETV2134E",
+   "register_places": 8,
+   "register_municipality": "SANT JOAN DE LABRITJA",
+   "register": "habitatges-turistics",
+   "register_name": "CAN MARINA",
+   "issues": []
+  },
+  "near": [
+   [
+    "cielo-del-norte",
+    3.5
+   ],
+   [
+    "villa-parque",
+    3.5
+   ],
+   [
+    "finca-utopia-xarraca",
+    4.5
+   ],
+   [
+    "villa-gina",
+    4.5
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/villa-azhae/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#60a1c3"
+   },
+   {
+    "base": "villas/villa-azhae/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6b99af"
+   },
+   {
+    "base": "villas/villa-azhae/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#558e9e"
+   },
+   {
+    "base": "villas/villa-azhae/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#779da5"
+   },
+   {
+    "base": "villas/villa-azhae/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#899395"
+   },
+   {
+    "base": "villas/villa-azhae/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#acadaa"
+   }
+  ],
+  "image": "/assets/villas/villa-azhae/01-800.webp",
+  "image_large": "/assets/villas/villa-azhae/01-1400.webp",
+  "image_colour": "#60a1c3"
+ },
+ {
   "slug": "villa-azura",
   "name": "Villa Azura",
   "tagline": "Luxury Villa in Cap Martinet, Ibiza",
@@ -66571,6 +68049,10 @@
    [
     "villa-jesus-for-four",
     3.5
+   ],
+   [
+    "can-sip",
+    4.0
    ],
    [
     "casa-clareta",
@@ -68024,6 +69506,10 @@
     1.0
    ],
    [
+    "can-sahara-grande",
+    1.0
+   ],
+   [
     "cana-sole",
     1.5
    ],
@@ -68511,6 +69997,10 @@
    [
     "villa-infinite",
     3.5
+   ],
+   [
+    "can-sip",
+    4.0
    ],
    [
     "cana-gotas",
@@ -69341,6 +70831,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "finca-sabariz",
     4.0
    ],
@@ -69798,6 +71292,10 @@
    [
     "villa-tuscany",
     3.0
+   ],
+   [
+    "can-sip",
+    3.5
    ],
    [
     "cana-serena",
@@ -71171,6 +72669,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "house-of-dreams",
     4.0
    ],
@@ -72343,6 +73845,10 @@
     4.0
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "cana-safari",
     4.0
    ],
@@ -72819,6 +74325,10 @@
     4.5
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "finca-sabariz",
     5.0
    ],
@@ -73217,6 +74727,10 @@
    ],
    [
     "can-sage",
+    3.0
+   ],
+   [
+    "can-sip",
     3.0
    ],
    [
@@ -74547,6 +76061,10 @@
     4.0
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "cana-gotas",
     4.0
    ],
@@ -75512,6 +77030,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "villa-marielle",
     4.0
    ],
@@ -76164,6 +77686,10 @@
    ],
    [
     "can-sage",
+    2.5
+   ],
+   [
+    "can-sip",
     2.5
    ],
    [
@@ -77523,6 +79049,10 @@
    ],
    [
     "can-nemo",
+    2.0
+   ],
+   [
+    "can-sip",
     2.0
    ],
    [
@@ -79164,6 +80694,10 @@
    ],
    [
     "can-sahara",
+    4.0
+   ],
+   [
+    "can-sahara-grande",
     4.0
    ],
    [
@@ -80945,6 +82479,10 @@
     2.0
    ],
    [
+    "can-sip",
+    2.5
+   ],
+   [
     "cana-safari",
     2.5
    ],
@@ -81414,6 +82952,10 @@
     3.5
    ],
    [
+    "can-sip",
+    3.5
+   ],
+   [
     "cana-gotas",
     3.5
    ],
@@ -81869,6 +83411,10 @@
    ],
    [
     "can-floral",
+    5.0
+   ],
+   [
+    "can-sip",
     5.0
    ],
    [
@@ -83839,6 +85385,10 @@
     2.0
    ],
    [
+    "can-sip",
+    2.5
+   ],
+   [
     "casa-valldaura-1",
     2.5
    ],
@@ -84254,6 +85804,10 @@
    ],
    [
     "can-scarlett",
+    4.0
+   ],
+   [
+    "can-sip",
     4.0
    ],
    [
@@ -85077,6 +86631,10 @@
     2.5
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "cana-gotas",
     3.0
    ],
@@ -85478,6 +87036,10 @@
    ],
    [
     "can-scarlett",
+    4.0
+   ],
+   [
+    "can-sip",
     4.0
    ],
    [
@@ -85897,6 +87459,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "casa-bayona",
     4.0
    ],
@@ -85927,6 +87493,10 @@
    [
     "villa-ceres",
     4.5
+   ],
+   [
+    "can-sip",
+    5.0
    ],
    [
     "cana-sole",
@@ -87216,6 +88786,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "villa-marielle",
     4.0
    ],
@@ -87991,6 +89565,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -88922,6 +90500,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "house-of-dreams",
     4.0
    ],
@@ -89330,6 +90912,10 @@
    ],
    [
     "can-sahara",
+    4.0
+   ],
+   [
+    "can-sahara-grande",
     4.0
    ],
    [
@@ -89798,6 +91384,10 @@
     3.5
    ],
    [
+    "can-sip",
+    4.0
+   ],
+   [
     "cana-gotas",
     4.0
    ],
@@ -90091,6 +91681,10 @@
    "issues": []
   },
   "near": [
+   [
+    "can-sip",
+    0.5
+   ],
    [
     "house-of-dreams",
     0.5
@@ -90627,6 +92221,10 @@
     5.0
    ],
    [
+    "can-sip",
+    5.0
+   ],
+   [
     "casa-yolanda-1",
     5.0
    ],
@@ -90927,6 +92525,10 @@
     3.0
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "casa-monigue",
     3.0
    ],
@@ -91024,6 +92626,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -91296,6 +92902,10 @@
     3.0
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "casa-monigue",
     3.0
    ],
@@ -91393,6 +93003,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
@@ -92291,6 +93905,10 @@
     0.5
    ],
    [
+    "can-sip",
+    1.5
+   ],
+   [
     "house-of-dreams",
     1.5
    ],
@@ -92839,6 +94457,10 @@
     2.5
    ],
    [
+    "can-sip",
+    3.0
+   ],
+   [
     "casa-valldaura-1",
     3.0
    ],
@@ -93141,6 +94763,10 @@
    ],
    [
     "can-scarlett",
+    1.5
+   ],
+   [
+    "can-sip",
     1.5
    ],
    [
@@ -93619,6 +95245,10 @@
     2.0
    ],
    [
+    "can-sip",
+    2.5
+   ],
+   [
     "cana-safari",
     2.5
    ],
@@ -93975,6 +95605,10 @@
    ],
    [
     "can-scarlett",
+    1.5
+   ],
+   [
+    "can-sip",
     1.5
    ],
    [
@@ -94462,6 +96096,10 @@
     4.0
    ],
    [
+    "can-sahara-grande",
+    4.0
+   ],
+   [
     "casa-bayona",
     4.0
    ],
@@ -94492,6 +96130,10 @@
    [
     "villa-ceres",
     4.5
+   ],
+   [
+    "can-sip",
+    5.0
    ],
    [
     "cana-sole",
@@ -94846,6 +96488,10 @@
    ],
    [
     "can-sahara",
+    4.5
+   ],
+   [
+    "can-sahara-grande",
     4.5
    ],
    [
