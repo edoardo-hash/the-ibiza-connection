@@ -8724,7 +8724,7 @@
     "base": "villas/can-sahara-grande/04",
     "width": 1400,
     "height": 933,
-    "colour": "#727971"
+    "colour": "#727a71"
    },
    {
     "base": "villas/can-sahara-grande/05",
@@ -37442,7 +37442,7 @@
     "base": "villas/can-sip/01",
     "width": 1400,
     "height": 933,
-    "colour": "#6f5e4d"
+    "colour": "#6e5e4d"
    },
    {
     "base": "villas/can-sip/02",
@@ -37466,7 +37466,7 @@
     "base": "villas/can-sip/05",
     "width": 1400,
     "height": 933,
-    "colour": "#9f958a"
+    "colour": "#9f968a"
    },
    {
     "base": "villas/can-sip/06",
@@ -37477,7 +37477,7 @@
   ],
   "image": "/assets/villas/can-sip/01-800.webp",
   "image_large": "/assets/villas/can-sip/01-1400.webp",
-  "image_colour": "#6f5e4d"
+  "image_colour": "#6e5e4d"
  },
  {
   "slug": "can-timo",
@@ -40090,7 +40090,7 @@
   "license": "ETV-1804-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-06",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -41811,7 +41811,7 @@
  {
   "slug": "villa-brisa",
   "name": "Villa Brisa",
-  "tagline": "Countryside Villa with Infinity Pool and Panoramic Morna Valley Views",
+  "tagline": "Countryside Villa with Infinity Pool and Panoramic Valley Views",
   "summary": "Villa Brisa is a newly built countryside property that combines traditional Ibizan architecture with subtle oriental influences. Designed with a clear focus on comfort, quality, and aesthetic harmony, the villa offers…",
   "description": [
    "Villa Brisa is a newly built countryside property that combines traditional Ibizan architecture with subtle oriental influences. Designed with a clear focus on comfort, quality, and aesthetic harmony, the villa offers five air-conditioned bedrooms, each with its own private bathroom. Natural materials, warm tones, and carefully chosen decorative details create a serene and welcoming atmosphere throughout the home.",
@@ -64404,7 +64404,7 @@
   "license": "ETV2229E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-06",
   "amenities": [
    "Garden",
    "Air Conditioning",
