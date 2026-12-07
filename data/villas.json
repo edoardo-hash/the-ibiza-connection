@@ -3399,6 +3399,10 @@
     2.5
    ],
    [
+    "can-caribe",
+    3.0
+   ],
+   [
     "can-orange",
     3.0
    ],
@@ -4394,6 +4398,10 @@
    [
     "villa-ronda",
     3.0
+   ],
+   [
+    "can-caribe",
+    3.5
    ],
    [
     "can-pajarito",
@@ -8116,6 +8124,10 @@
     1.0
    ],
    [
+    "can-caribe",
+    1.5
+   ],
+   [
     "can-nik",
     1.5
    ],
@@ -8571,6 +8583,10 @@
    [
     "villa-ceres",
     1.0
+   ],
+   [
+    "can-caribe",
+    1.5
    ],
    [
     "can-nik",
@@ -17766,6 +17782,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-sabina",
     5.0
    ],
@@ -19224,6 +19244,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-orange",
     5.0
    ],
@@ -20257,6 +20281,10 @@
    [
     "casa-valldaura-2",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "can-encore",
@@ -21355,6 +21383,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "la-perla-escondida",
     5.0
    ],
@@ -21836,6 +21868,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "la-perla-escondida",
     5.0
    ],
@@ -22313,6 +22349,10 @@
    [
     "villa-frankie",
     4.5
+   ],
+   [
+    "can-caribe",
+    5.0
    ],
    [
     "la-perla-escondida",
@@ -22797,6 +22837,10 @@
    ],
    [
     "alegre-blue",
+    5.0
+   ],
+   [
+    "can-caribe",
     5.0
    ],
    [
@@ -30901,6 +30945,10 @@
     4.0
    ],
    [
+    "can-caribe",
+    4.0
+   ],
+   [
     "cana-safari",
     4.0
    ],
@@ -33279,6 +33327,354 @@
   "image": "/assets/villas/can-brooke/01-800.webp",
   "image_large": "/assets/villas/can-brooke/01-1400.webp",
   "image_colour": "#899ba2"
+ },
+ {
+  "slug": "can-caribe",
+  "name": "Can Caribe",
+  "tagline": "Luxury, comfort and prime location in Ibiza Town",
+  "summary": "Can Caribe combines luxury, comfort, and a prime location to offer you an unforgettable stay. Designed for families and groups of friends, it features spacious, modern, and fully equipped areas to enjoy every moment to…",
+  "description": [
+   "Can Caribe combines luxury, comfort, and a prime location to offer you an unforgettable stay. Designed for families and groups of friends, it features spacious, modern, and fully equipped areas to enjoy every moment to the fullest.",
+   "The Villa\nThe property is divided into two main areas, ensuring privacy and flexibility for all guests:",
+   "Main House\nDiscover the heart of this villa, designed to blend comfort and style:\n- 3 bright and cozy bedrooms:\n- 2 bedrooms with double beds and en-suite bathrooms, ensuring maximum privacy and comfort.\n- 1 bedroom with two single beds, perfect for children or friends.\n- An additional full bathroom, thoughtfully designed for added convenience.\n- A modern and fully equipped kitchen, perfect for preparing anything from quick snacks to gourmet meals.\n- A spacious and inviting living room with a 46” Smart TV, perfect for relaxing with family or friends.",
+   "Independent Apartments\n- Apartment 1: Double bed and private bathroom with shower.\n- Apartment 2: Two single beds and private bathroom with shower.\nBoth apartments are equipped with a private kitchen, refrigerator, and microwave, offering guests complete independence.\nAmenities and Comfort",
+   "This villa offers everything you need for a perfect stay:\n- Air conditioning in all rooms.\n- High-speed WiFi throughout the property.\n- Smart TV and sound system with iPod connection.\n- Barbecue area, perfect for outdoor dining.\n- Alarm system for your peace of mind.\n- Outdoor Spaces: A Private Oasis",
+   "The villa’s exterior is a true paradise:\n- A spectacular private pool, surrounded by sun loungers to enjoy the Ibiza sun.\n- An elegant chill-out area, perfect for unwinding at sunset.\n- Outdoor dining area under a natural pergola, ideal for long meals in good company.\n- Recreational patio with a basketball hoop and ping-pong table, adding fun and active moments to your stay.\n- Unbeatable Location",
+   "Just 5 minutes from Ibiza Town and close to the airport, this villa allows you to enjoy the tranquility of a private setting with easy access to the island’s top attractions. The panoramic views of Dalt Vila and the sea make every day a unique experience.",
+   "Perfect for Families and Groups of Friends. Whether you’re looking to relax in a serene environment or explore the vibrant life of Ibiza, this villa is the perfect choice for any traveler. Here, you’ll find the ideal balance between privacy, fun, and comfort.",
+   "PLEASE TAKE INTO ACCOUNT THAT FOR STAYS SHORTER THAN ONE WEEK, WHEN ALLOWED, DAILY RATES MAY BE INCREASED. FINAL PRICE DEPENDING ON THE SEASON AND EXACT DATES. PRICES SHOWN IN THE PLATFORM ARE AN ESTIMATION. CONTACT YOUR AGENT FOR MORE DETAILS AND FINAL PRICE CALCULATION."
+  ],
+  "area": "Ibiza Town",
+  "area_key": "Ibiza Town",
+  "region": "ibiza",
+  "region_name": "Ibiza",
+  "district": "Ibiza",
+  "country": "Spain",
+  "bedrooms": 5,
+  "bathrooms": 5,
+  "sleeps": 10,
+  "price_from": 3465,
+  "price_to": 13028,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 600,
+  "check_in": "17:00",
+  "check_out": "11:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ETV-1236-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Al Fresco Dining",
+   "BBQ",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Urban View",
+   "Fully fitted kitchen",
+   "Town View",
+   "Air Con - Bedrooms Only",
+   "Eco Tax on arrival 2.20€ per day per adult over 15"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fully fitted kitchen",
+     "Air Con - Bedrooms Only"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Hire Car Recommended",
+     "Sea View",
+     "Town View"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Urban View",
+     "Eco Tax on arrival 2.20€ per day per adult over 15"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends",
+   "Neighbours"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/1.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_01.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/4.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_04.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_06.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_07.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_11.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_12.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_15.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_16.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_17.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_19.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_20 (editado).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_21 (editado).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_22 (editado).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_23.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_24.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_26.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_27.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_28.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_29.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_30.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_31.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_33.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_34.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_35.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_36.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_37.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_38.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_39.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_40.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_41.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_42.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_43.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20121/villa_images/VillaCatalina_44.jpg"
+  ],
+  "lat": 38.90554,
+  "lng": 1.40311,
+  "v_id": 20121,
+  "v_uuid": "aac6c9c9-6489-489e-8799-8b3425422eb1",
+  "nightly_from": 495,
+  "nightly_to": 1862,
+  "rate_rows": 10,
+  "real_bedrooms": 5,
+  "real_bathrooms": 5,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1236-E",
+   "register_licence": "ETV1236E",
+   "register_places": 10,
+   "register_municipality": "EIVISSA",
+   "register": "habitatges-turistics",
+   "register_name": "C´AN CATALINA",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-sahara",
+    1.5
+   ],
+   [
+    "can-sahara-grande",
+    1.5
+   ],
+   [
+    "casa-roma",
+    1.5
+   ],
+   [
+    "can-nik",
+    2.0
+   ],
+   [
+    "villa-ceres",
+    2.0
+   ],
+   [
+    "can-captur",
+    3.0
+   ],
+   [
+    "cana-sole",
+    3.0
+   ],
+   [
+    "es-palauet-apartment",
+    3.0
+   ],
+   [
+    "es-palauet-duplex",
+    3.0
+   ],
+   [
+    "can-danza",
+    3.5
+   ],
+   [
+    "can-orange",
+    3.5
+   ],
+   [
+    "casa-can-tina",
+    3.5
+   ],
+   [
+    "casa-valldaura-1",
+    3.5
+   ],
+   [
+    "casa-valldaura-2",
+    3.5
+   ],
+   [
+    "villa-style",
+    3.5
+   ],
+   [
+    "can-sage",
+    4.0
+   ],
+   [
+    "can-encore",
+    4.5
+   ],
+   [
+    "can-pajarito",
+    4.5
+   ],
+   [
+    "villa-heidi",
+    4.5
+   ],
+   [
+    "villa-ibiza-bay",
+    4.5
+   ],
+   [
+    "villa-jeanette",
+    4.5
+   ],
+   [
+    "villa-larish",
+    4.5
+   ],
+   [
+    "villa-mini",
+    4.5
+   ],
+   [
+    "villa-noel",
+    4.5
+   ],
+   [
+    "villa-andana",
+    5.0
+   ],
+   [
+    "villa-casita",
+    5.0
+   ],
+   [
+    "villa-fabienne",
+    5.0
+   ],
+   [
+    "villa-ingrid",
+    5.0
+   ],
+   [
+    "villa-jesus",
+    5.0
+   ],
+   [
+    "villa-jesus-for-four",
+    5.0
+   ],
+   [
+    "villa-kni",
+    5.0
+   ],
+   [
+    "villa-loopa",
+    5.0
+   ],
+   [
+    "villa-margo",
+    5.0
+   ],
+   [
+    "villa-meghan",
+    5.0
+   ],
+   [
+    "villa-meghan-deluxe",
+    5.0
+   ],
+   [
+    "villa-meghan-grande",
+    5.0
+   ],
+   [
+    "villa-nadal",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-caribe/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#707a6d"
+   },
+   {
+    "base": "villas/can-caribe/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7a8d8a"
+   },
+   {
+    "base": "villas/can-caribe/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#8d8d8a"
+   },
+   {
+    "base": "villas/can-caribe/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#4f504a"
+   },
+   {
+    "base": "villas/can-caribe/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#838985"
+   },
+   {
+    "base": "villas/can-caribe/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#9f9b92"
+   }
+  ],
+  "image": "/assets/villas/can-caribe/01-800.webp",
+  "image_large": "/assets/villas/can-caribe/01-1400.webp",
+  "image_colour": "#707a6d"
  },
  {
   "slug": "can-catalina",
@@ -38571,7 +38967,7 @@
   "bathrooms": 5,
   "sleeps": 10,
   "price_from": 6600,
-  "price_to": 26400,
+  "price_to": 28600,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -38706,7 +39102,7 @@
   "v_id": 7575,
   "v_uuid": "071e8d5f-9ab5-4dbf-8a98-50f7a257e04e",
   "nightly_from": 943,
-  "nightly_to": 3772,
+  "nightly_to": 4086,
   "rate_rows": 10,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
@@ -39468,6 +39864,10 @@
    [
     "can-sahara-grande",
     1.0
+   ],
+   [
+    "can-caribe",
+    1.5
    ],
    [
     "can-nik",
@@ -41362,7 +41762,7 @@
   "bathrooms": 5,
   "sleeps": 10,
   "price_from": 6600,
-  "price_to": 26400,
+  "price_to": 28600,
   "price_on_request": false,
   "min_nights": 5,
   "short_stays": false,
@@ -41501,7 +41901,7 @@
   "v_id": 132,
   "v_uuid": "bf673d5e-8261-4155-ada8-ff2efeb875b1",
   "nightly_from": 943,
-  "nightly_to": 3772,
+  "nightly_to": 4086,
   "rate_rows": 10,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
@@ -45901,6 +46301,10 @@
     4.0
    ],
    [
+    "can-caribe",
+    4.5
+   ],
+   [
     "can-sabina",
     5.0
    ],
@@ -46247,6 +46651,10 @@
    [
     "villa-apia",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "can-sip",
@@ -46984,6 +47392,10 @@
    [
     "can-nuri",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "can-laurel",
@@ -53260,6 +53672,10 @@
    [
     "can-nik",
     3.0
+   ],
+   [
+    "can-caribe",
+    3.5
    ],
    [
     "casa-valldaura-1",
@@ -60341,6 +60757,10 @@
     1.5
    ],
    [
+    "can-caribe",
+    2.0
+   ],
+   [
     "casa-roma",
     2.0
    ],
@@ -60707,6 +61127,10 @@
    [
     "casa-valldaura-2",
     3.0
+   ],
+   [
+    "can-caribe",
+    3.5
    ],
    [
     "can-sahara",
@@ -62593,6 +63017,10 @@
     2.5
    ],
    [
+    "can-caribe",
+    3.0
+   ],
+   [
     "can-danza",
     3.0
    ],
@@ -63658,6 +64086,10 @@
    [
     "villa-trinity",
     3.0
+   ],
+   [
+    "can-caribe",
+    3.5
    ],
    [
     "can-nik",
@@ -66527,6 +66959,10 @@
    ],
    [
     "can-captur",
+    5.0
+   ],
+   [
+    "can-caribe",
     5.0
    ]
   ],
@@ -69512,6 +69948,10 @@
    [
     "cana-sole",
     1.5
+   ],
+   [
+    "can-caribe",
+    2.0
    ],
    [
     "can-nik",
@@ -74790,6 +75230,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-orange",
     5.0
    ],
@@ -77062,6 +77506,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "villa-frankie",
     5.0
    ]
@@ -77755,6 +78203,10 @@
    [
     "villa-tuscany",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "can-orange",
@@ -80705,6 +81157,10 @@
     4.0
    ],
    [
+    "can-caribe",
+    4.5
+   ],
+   [
     "can-nik",
     4.5
    ],
@@ -82589,6 +83045,10 @@
    [
     "villa-style",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "cana-serena",
@@ -87359,6 +87819,10 @@
     2.5
    ],
    [
+    "can-caribe",
+    3.0
+   ],
+   [
     "can-encore",
     3.0
    ],
@@ -88808,6 +89272,10 @@
    [
     "villa-paola",
     4.5
+   ],
+   [
+    "can-caribe",
+    5.0
    ],
    [
     "la-perla-escondida",
@@ -90947,6 +91415,10 @@
     5.0
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-sabina",
     5.0
    ],
@@ -92545,6 +93017,10 @@
     3.5
    ],
    [
+    "can-caribe",
+    3.5
+   ],
+   [
     "can-nala",
     3.5
    ],
@@ -92915,6 +93391,10 @@
    ],
    [
     "can-balena",
+    3.5
+   ],
+   [
+    "can-caribe",
     3.5
    ],
    [
@@ -94958,6 +95438,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-fabulosa",
     5.0
    ],
@@ -95355,6 +95839,10 @@
    [
     "villa-style",
     4.0
+   ],
+   [
+    "can-caribe",
+    4.5
    ],
    [
     "cana-serena",
@@ -95800,6 +96288,10 @@
     4.5
    ],
    [
+    "can-caribe",
+    5.0
+   ],
+   [
     "can-fabulosa",
     5.0
    ],
@@ -95994,6 +96486,10 @@
    [
     "villa-noel",
     2.5
+   ],
+   [
+    "can-caribe",
+    3.0
    ],
    [
     "can-encore",

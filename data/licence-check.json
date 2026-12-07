@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-06",
+ "checked_on": "2026-12-07",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -281,6 +281,19 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "SES CASETES",
+   "issues": []
+  },
+  "aac6c9c9-6489-489e-8799-8b3425422eb1": {
+   "name": "Can Caribe",
+   "slug": "can-caribe",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1236-E",
+   "register_licence": "ETV1236E",
+   "register_places": 10,
+   "register_municipality": "EIVISSA",
+   "register": "habitatges-turistics",
+   "register_name": "C´AN CATALINA",
    "issues": []
   },
   "097a432b-303e-40d1-8576-44b7ff9c9921": {
@@ -3341,7 +3354,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 246
+  "verified": 247
  },
  "hidden": [],
  "flagged": [
