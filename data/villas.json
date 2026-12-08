@@ -1370,7 +1370,7 @@
   "bathrooms": 7,
   "sleeps": 16,
   "price_from": 13794,
-  "price_to": 29480,
+  "price_to": 31900,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -1518,7 +1518,7 @@
   "v_id": 369,
   "v_uuid": "be3fcb08-6dd8-4644-85a9-8b1fc0a95b8c",
   "nightly_from": 1971,
-  "nightly_to": 4212,
+  "nightly_to": 4558,
   "rate_rows": 10,
   "real_bedrooms": 8,
   "real_bathrooms": 7,
@@ -2731,6 +2731,10 @@
    ],
    [
     "can-orange",
+    4.5
+   ],
+   [
+    "finca-auberon",
     4.5
    ],
    [
@@ -6478,6 +6482,10 @@
     2.0
    ],
    [
+    "finca-auberon",
+    2.0
+   ],
+   [
     "can-aspen",
     3.5
    ],
@@ -7484,7 +7492,7 @@
   "license": "ETV-1129E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-08",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -11963,6 +11971,10 @@
     4.0
    ],
    [
+    "finca-auberon",
+    4.5
+   ],
+   [
     "villa-can-gertrudis",
     4.5
    ],
@@ -12238,6 +12250,10 @@
     4.0
    ],
    [
+    "finca-auberon",
+    4.5
+   ],
+   [
     "villa-can-gertrudis",
     4.5
    ],
@@ -12295,6 +12311,313 @@
   "image": "/assets/villas/casa-yolanda-2/01-800.webp",
   "image_large": "/assets/villas/casa-yolanda-2/01-1400.webp",
   "image_colour": "#7d817f"
+ },
+ {
+  "slug": "finca-auberon",
+  "name": "Finca Auberon",
+  "tagline": "Eco Finca designed for an authentic and relaxing stay",
+  "summary": "Surrounded by nature in the heart of the island, Finca Auberon is a sustainable villa designed to offer an authentic and relaxing stay in Ibiza. Located in the peaceful countryside of San Rafael, one of the most central…",
+  "description": [
+   "Surrounded by nature in the heart of the island, Finca Auberon is a sustainable villa designed to offer an authentic and relaxing stay in Ibiza. Located in the peaceful countryside of San Rafael, one of the most central and strategic areas of the island, the finca offers the perfect balance between privacy, nature and easy access to Ibiza’s main attractions.",
+   "The villa is just minutes away from the new iconic nightclub UNVRS, and close to Ibiza Town, the island’s most beautiful beaches, restaurants and beach clubs.\nWith generous spaces and a unique layout, Asteria Eco Finca is ideal for families, groups of friends and shared holidays.",
+   "One of the defining features of Finca Auberon is its commitment to sustainability. The villa is energy self-sufficient thanks to a solar photovoltaic system, which generates clean energy from Ibiza’s abundant sunshine. The property also includes a private water well, contributing to the autonomy of the finca and supporting responsible resource management. Guests are encouraged to use energy and water responsibly, helping maintain the harmony between the villa and the surrounding natural environment.",
+   "Finca Auberon is composed of two houses within the same property, making it perfect for larger groups. With 6 bedrooms, the villa comfortably accommodates groups of up to 12 guests. It is ideal for holidays with friends, family gatherings, multi-generational trips and wellness retreats.",
+   "The interiors are bright and welcoming, combining Mediterranean charm, natural materials and modern comfort. Outdoor living is at the heart of the finca experience. The large Mediterranean garden surrounding the property creates a peaceful oasis immersed in nature. The private swimming pool is perfect for relaxing under the Ibiza sun, while the outdoor lounge areas invite guests to slow down and enjoy the island’s atmosphere. The villa also features a BBQ and outdoor dining area, ideal for dinners under the stars and long summer evenings with friends and family.",
+   "Located in San Rafael, the villa provides easy access to all parts of the island. From Finca Auberon you can quickly reach UNVRS nightclub, Ibiza Town and Marina\nbeaches on both the east and west coasts, Ibiza’s best restaurants and beach clubs.",
+   "Finca Auberon is more than a holiday villa. It is a nature retreat where sustainability, comfort and privacy come together, offering a truly authentic Ibiza experience.",
+   "(As mentioned in the villa description, Finca Auberon is a sustainable, self-sufficient property powered by solar energy and a private water system. We kindly ask guests to use electricity and water responsibly during your stay — thanks to your cooperation, we can preserve the natural environment and keep this special place clean, balanced, and enjoyable for everyone).",
+   "PLEASE TAKE INTO ACCOUNT THAT FOR STAYS SHORTER THAN ONE WEEK, WHEN ALLOWED, DAILY RATES MAY BE INCREASED. FINAL PRICE DEPENDING ON THE SEASON AND EXACT DATES. PRICES SHOWN IN THE PLATFORM ARE AN ESTIMATION. CONTACT YOUR AGENT FOR MORE DETAILS AND FINAL PRICE CALCULATION."
+  ],
+  "area": "San Rafael",
+  "area_key": "San Rafael",
+  "region": "san-antonio",
+  "region_name": "San Antonio",
+  "district": "San Antonio de Portmany",
+  "country": "Spain",
+  "bedrooms": 6,
+  "bathrooms": 4,
+  "sleeps": 12,
+  "price_from": 3257,
+  "price_to": 12197,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 650,
+  "check_in": "17:00",
+  "check_out": "11:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ET-0757-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Own Water",
+   "Solar Electricity",
+   "Garden",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Country View",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Fireplace",
+   "Private Parking",
+   "Fully fitted kitchen",
+   "Air Con - Bedrooms Only",
+   "Eco Tax on arrival 2.20€ per day per adult over 15"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Garden",
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fireplace",
+     "Fully fitted kitchen",
+     "Air Con - Bedrooms Only"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Country View",
+     "Hire Car Recommended"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Own Water",
+     "Solar Electricity",
+     "Eco Tax on arrival 2.20€ per day per adult over 15"
+    ]
+   }
+  ],
+  "audience": [
+   "Private",
+   "Couples",
+   "Families",
+   "Friends",
+   "Retreats"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/37-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/9-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/34-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/12-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/33-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/13-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/2-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/3-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/4-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/5-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/6-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/7-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/8-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/10-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/11-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/14-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/15-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/16-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/17-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/18-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/20-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/21-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/22-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/19-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/23-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/44-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/45-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/25-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/24-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/46-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/47-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/48-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/49-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/27-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/29-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/30-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/32-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/35-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/36-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/38-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/39-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/40-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/41-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/42-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/43-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/28-Estrella.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/20123/villa_images/26-Estrella.jpg"
+  ],
+  "lat": 38.99081,
+  "lng": 1.42042,
+  "v_id": 20123,
+  "v_uuid": "1b0fb42c-5308-42d9-961d-85c21d06dff3",
+  "nightly_from": 466,
+  "nightly_to": 1743,
+  "rate_rows": 10,
+  "real_bedrooms": 6,
+  "real_bathrooms": 4,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ET-0757-E",
+   "register_licence": "ET0757E",
+   "register_places": 12,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CA N´ESTRELLA",
+   "issues": []
+  },
+  "near": [
+   [
+    "villa-vinya-morna",
+    0.5
+   ],
+   [
+    "villa-can-gertrudis",
+    1.0
+   ],
+   [
+    "can-nora",
+    2.0
+   ],
+   [
+    "villa-charo",
+    2.5
+   ],
+   [
+    "villa-mati",
+    2.5
+   ],
+   [
+    "villa-paradis",
+    2.5
+   ],
+   [
+    "can-daphne",
+    3.0
+   ],
+   [
+    "can-melody",
+    3.0
+   ],
+   [
+    "can-ki",
+    3.5
+   ],
+   [
+    "can-ariel",
+    4.5
+   ],
+   [
+    "casa-yolanda-1",
+    4.5
+   ],
+   [
+    "casa-yolanda-2",
+    4.5
+   ],
+   [
+    "finca-sabariz",
+    4.5
+   ],
+   [
+    "villa-larish",
+    4.5
+   ],
+   [
+    "villa-reina",
+    4.5
+   ],
+   [
+    "can-aspen",
+    5.0
+   ],
+   [
+    "can-catalina",
+    5.0
+   ],
+   [
+    "can-mayans",
+    5.0
+   ],
+   [
+    "can-puig-lorenzo",
+    5.0
+   ],
+   [
+    "villa-mariola",
+    5.0
+   ],
+   [
+    "villa-style",
+    5.0
+   ],
+   [
+    "villa-zeus",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/finca-auberon/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#4e7686"
+   },
+   {
+    "base": "villas/finca-auberon/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#748181"
+   },
+   {
+    "base": "villas/finca-auberon/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#5f7784"
+   },
+   {
+    "base": "villas/finca-auberon/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#958e88"
+   },
+   {
+    "base": "villas/finca-auberon/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#858884"
+   },
+   {
+    "base": "villas/finca-auberon/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#797976"
+   }
+  ],
+  "image": "/assets/villas/finca-auberon/01-800.webp",
+  "image_large": "/assets/villas/finca-auberon/01-1400.webp",
+  "image_colour": "#4e7686"
  },
  {
   "slug": "finca-lucia",
@@ -16558,6 +16881,10 @@
     2.5
    ],
    [
+    "finca-auberon",
+    2.5
+   ],
+   [
     "casa-yolanda-1",
     3.0
    ],
@@ -18115,7 +18442,7 @@
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 500,
+  "cleaning_charge": 300,
   "check_in": "16:00",
   "check_out": "12:00",
   "check_in_days": "Strictly Saturday-Saturday",
@@ -18906,10 +19233,10 @@
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 500,
+  "cleaning_charge": 300,
   "check_in": "10:00",
   "check_out": "16:00",
-  "check_in_days": "Strictly Saturday-Saturday",
+  "check_in_days": "Flexible check in days",
   "license": "ETV-2097-E",
   "dcc": false,
   "api_switch_on": false,
@@ -20296,6 +20623,10 @@
    ],
    [
     "casa-fourteen",
+    4.5
+   ],
+   [
+    "finca-auberon",
     4.5
    ],
    [
@@ -24074,6 +24405,10 @@
     2.5
    ],
    [
+    "finca-auberon",
+    2.5
+   ],
+   [
     "villa-vinya-morna",
     2.5
    ],
@@ -25134,6 +25469,10 @@
    [
     "villa-zeus",
     4.0
+   ],
+   [
+    "finca-auberon",
+    4.5
    ],
    [
     "villa-mati",
@@ -32715,6 +33054,10 @@
     5.0
    ],
    [
+    "finca-auberon",
+    5.0
+   ],
+   [
     "villa-vinya-morna",
     5.0
    ]
@@ -33639,7 +33982,7 @@
     "base": "villas/can-caribe/01",
     "width": 1400,
     "height": 933,
-    "colour": "#707a6d"
+    "colour": "#717a6d"
    },
    {
     "base": "villas/can-caribe/02",
@@ -33663,7 +34006,7 @@
     "base": "villas/can-caribe/05",
     "width": 1400,
     "height": 933,
-    "colour": "#838985"
+    "colour": "#838a85"
    },
    {
     "base": "villas/can-caribe/06",
@@ -33674,7 +34017,7 @@
   ],
   "image": "/assets/villas/can-caribe/01-800.webp",
   "image_large": "/assets/villas/can-caribe/01-1400.webp",
-  "image_colour": "#707a6d"
+  "image_colour": "#717a6d"
  },
  {
   "slug": "can-catalina",
@@ -33893,6 +34236,10 @@
    ],
    [
     "can-cecilia",
+    5.0
+   ],
+   [
+    "finca-auberon",
     5.0
    ],
    [
@@ -34674,6 +35021,10 @@
    ],
    [
     "can-melody",
+    3.0
+   ],
+   [
+    "finca-auberon",
     3.0
    ],
    [
@@ -35643,6 +35994,10 @@
    [
     "villa-parque",
     4.5
+   ],
+   [
+    "finca-auberon",
+    5.0
    ],
    [
     "villa-vinya-morna",
@@ -37048,6 +37403,10 @@
    ],
    [
     "can-alivia",
+    5.0
+   ],
+   [
+    "finca-auberon",
     5.0
    ],
    [
@@ -38972,7 +39331,7 @@
   "min_nights": 7,
   "short_stays": false,
   "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 500,
+  "cleaning_charge": 300,
   "check_in": "16:00",
   "check_out": "10:00",
   "check_in_days": "Flexible check in days",
@@ -41767,7 +42126,7 @@
   "min_nights": 5,
   "short_stays": false,
   "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 500,
+  "cleaning_charge": 300,
   "check_in": "16:00",
   "check_out": "10:00",
   "check_in_days": "Strictly Saturday-Saturday",
@@ -43410,6 +43769,10 @@
    "issues": []
   },
   "near": [
+   [
+    "finca-auberon",
+    1.0
+   ],
    [
     "villa-vinya-morna",
     1.0
@@ -49126,6 +49489,10 @@
     2.5
    ],
    [
+    "finca-auberon",
+    2.5
+   ],
+   [
     "villa-can-gertrudis",
     2.5
    ],
@@ -53758,6 +54125,10 @@
     5.0
    ],
    [
+    "finca-auberon",
+    5.0
+   ],
+   [
     "house-of-dreams",
     5.0
    ],
@@ -54146,7 +54517,7 @@
   "bathrooms": 5,
   "sleeps": 10,
   "price_from": 85000,
-  "price_to": 165000,
+  "price_to": 185000,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -54351,8 +54722,8 @@
   "v_id": 150,
   "v_uuid": "1f845359-70eb-4def-830f-03df5b038b3f",
   "nightly_from": 12143,
-  "nightly_to": 23572,
-  "rate_rows": 9,
+  "nightly_to": 26429,
+  "rate_rows": 6,
   "real_bedrooms": 12,
   "real_bathrooms": 12,
   "licence_check": {
@@ -56528,6 +56899,10 @@
    ],
    [
     "can-sage",
+    4.5
+   ],
+   [
+    "finca-auberon",
     4.5
    ],
    [
@@ -59410,6 +59785,10 @@
     3.0
    ],
    [
+    "finca-auberon",
+    3.5
+   ],
+   [
     "villa-vinya-morna",
     3.5
    ],
@@ -60201,6 +60580,10 @@
    ],
    [
     "can-daphne",
+    3.0
+   ],
+   [
+    "finca-auberon",
     3.0
    ],
    [
@@ -68202,7 +68585,7 @@
   "license": "ETV-1696-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-08",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -75321,7 +75704,7 @@
   "license": "ETV-1932-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-08",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -76578,6 +76961,10 @@
    ],
    [
     "casa-fourteen",
+    5.0
+   ],
+   [
+    "finca-auberon",
     5.0
    ],
    [
@@ -80248,6 +80635,10 @@
    [
     "villa-hebe",
     4.5
+   ],
+   [
+    "finca-auberon",
+    5.0
    ]
   ],
   "images": [
@@ -83966,7 +84357,7 @@
   "bathrooms": 2,
   "sleeps": 6,
   "price_from": 3773,
-  "price_to": 5005,
+  "price_to": 5236,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -84066,8 +84457,8 @@
   "v_id": 237,
   "v_uuid": "8c832cc8-2b49-4aea-a112-a0ea91e14040",
   "nightly_from": 473,
-  "nightly_to": 715,
-  "rate_rows": 9,
+  "nightly_to": 748,
+  "rate_rows": 8,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -92621,6 +93012,10 @@
   },
   "near": [
    [
+    "finca-auberon",
+    0.5
+   ],
+   [
     "villa-can-gertrudis",
     1.0
    ],
@@ -93586,9 +93981,72 @@
   "dcc": false,
   "api_switch_on": true,
   "unpublished_on": null,
-  "amenities": [],
-  "amenity_groups": [],
-  "audience": [],
+  "amenities": [
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Country View",
+   "Music System",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Safety Box",
+   "Sunloungers",
+   "Private Parking",
+   "Fully fitted kitchen",
+   "Gated",
+   "Terraces",
+   "Child Play Area",
+   "Air Con - Bedrooms Only",
+   "Tree House"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Terraces"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Music System",
+     "TV - Satellite",
+     "Wifi",
+     "Safety Box",
+     "Fully fitted kitchen",
+     "Air Con - Bedrooms Only"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Country View",
+     "Hire Car Recommended",
+     "Gated"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Child Play Area",
+     "Tree House"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends",
+   "Neighbours"
+  ],
   "photos": [
    "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/17450/villa_images/IMG_7205-scaled.jpg",
    "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/17450/villa_images/al-0001.jpg",
