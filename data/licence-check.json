@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-08",
+ "checked_on": "2026-12-09",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -78,6 +78,19 @@
    "register_municipality": "SANTA EULARIA DES RIU",
    "register": "habitatges-turistics",
    "register_name": "CAN RIBES",
+   "issues": []
+  },
+  "4f976bc3-e520-4789-b94d-1e699cfce86b": {
+   "name": "Can Anna Grande",
+   "slug": "can-anna-grande",
+   "status": "verified",
+   "ok": true,
+   "licence": "AG-0037-EIF",
+   "register_licence": "AG0037EIF",
+   "register_places": 22,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "turisme-rural",
+   "register_name": "CAN SKYE",
    "issues": []
   },
   "06adba92-625f-41d6-90a2-1a9629379fd7": {
@@ -385,19 +398,6 @@
    "register_municipality": "SANTA EULARIA DES RIU",
    "register": "habitatges-turistics",
    "register_name": "CAN BARDA",
-   "issues": []
-  },
-  "98de65de-2fad-4c60-aac6-4e52a40a2fdf": {
-   "name": "Can de Baix",
-   "slug": "can-de-baix",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1626-E",
-   "register_licence": "ETV1626E",
-   "register_places": 6,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "CA N´ANDREUET DE BAIX",
    "issues": []
   },
   "62cdf013-9b7c-44e4-8615-46d72a6c9318": {
@@ -2757,6 +2757,19 @@
    "register_name": "CASA MIAMI",
    "issues": []
   },
+  "82fdf69a-7d83-481f-bbcc-0047c9435739": {
+   "name": "Villa Mila",
+   "slug": "villa-mila",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1284-E",
+   "register_licence": "ETV1284E",
+   "register_places": 8,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "CASA VISTA ALEGRE",
+   "issues": []
+  },
   "4860681e-26f3-41ee-b5c3-b411271a35ae": {
    "name": "Villa Mini",
    "slug": "villa-mini",
@@ -3367,7 +3380,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 248
+  "verified": 249
  },
  "hidden": [],
  "flagged": [
