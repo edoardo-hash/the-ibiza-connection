@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-10",
+ "checked_on": "2026-12-11",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -1613,19 +1613,6 @@
    "register_name": "CASA ACAI",
    "issues": []
   },
-  "c840baf7-78b0-484e-b02a-d056474693c3": {
-   "name": "Villa Amorigen",
-   "slug": "villa-amorigen",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1486-E",
-   "register_licence": "ETV1486E",
-   "register_places": 8,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "CAN FERRAGUT",
-   "issues": []
-  },
   "8c1fba59-753b-41fc-91d0-9969f5e4d952": {
    "name": "Villa Andana",
    "slug": "villa-andana",
@@ -1732,6 +1719,19 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "CASA ATLANTIS",
+   "issues": []
+  },
+  "c0566c88-b29b-48bb-a430-ddee6bddb45e": {
+   "name": "Villa Bless",
+   "slug": "villa-bless",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1372-E",
+   "register_licence": "ETV1372E",
+   "register_places": 8,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA PALIMANAN",
    "issues": []
   },
   "535b80d6-9852-4e14-aec2-aceefc30b03f": {
@@ -1983,19 +1983,6 @@
    "register_name": "AMANECER",
    "issues": []
   },
-  "e771f93c-313a-4ce0-b52a-d02a81fd351f": {
-   "name": "Villa Cubes",
-   "slug": "villa-cubes",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2349-E",
-   "register_licence": "ETV2349E",
-   "register_places": 10,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "CASA GLORY",
-   "issues": []
-  },
   "a0c7ca98-80ef-4510-b556-c92628d15a2e": {
    "name": "Villa Dalt View",
    "slug": "villa-dalt-view",
@@ -2059,19 +2046,6 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "LA FABRICA",
-   "issues": []
-  },
-  "5187cd5e-dc37-41d5-9294-9e72aa4b123c": {
-   "name": "Villa Eliza",
-   "slug": "villa-eliza",
-   "status": "verified",
-   "ok": true,
-   "licence": "ET-1112-E",
-   "register_licence": "ET1112E",
-   "register_places": 14,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "SA CALMA",
    "issues": []
   },
   "ce830fc3-1ea1-4311-920b-1942d8095c2c": {
@@ -3060,6 +3034,19 @@
    "register_name": "CAN PEP PUJOL",
    "issues": []
   },
+  "1ea685a6-382a-4067-926e-5159a35a11d3": {
+   "name": "Villa Savannah",
+   "slug": "villa-savannah",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1877-E",
+   "register_licence": "ETV1877E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CAN CATERINA",
+   "issues": []
+  },
   "e1d9aa73-d553-4192-a915-ec482fde8a12": {
    "name": "Villa Serenity",
    "slug": "villa-serenity",
@@ -3367,7 +3354,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 248
+  "verified": 247
  },
  "hidden": [],
  "flagged": [
