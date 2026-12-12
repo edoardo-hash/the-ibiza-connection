@@ -2561,7 +2561,7 @@
   "v_uuid": "bab4ff1a-a272-4dc2-8f1e-0637d2053bea",
   "nightly_from": 1415,
   "nightly_to": 2633,
-  "rate_rows": 14,
+  "rate_rows": 13,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -2713,7 +2713,7 @@
   "bathrooms": 6,
   "sleeps": 12,
   "price_from": 10450,
-  "price_to": 26636,
+  "price_to": 23650,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -3061,10 +3061,6 @@
     5.0
    ],
    [
-    "villa-centelleo",
-    5.0
-   ],
-   [
     "villa-eliana",
     5.0
    ],
@@ -3363,10 +3359,6 @@
    ],
    [
     "casa-can-tina",
-    4.5
-   ],
-   [
-    "villa-centelleo",
     4.5
    ],
    [
@@ -4228,10 +4220,6 @@
    ],
    [
     "villa-casita",
-    2.5
-   ],
-   [
-    "villa-centelleo",
     2.5
    ],
    [
@@ -5334,10 +5322,6 @@
     2.5
    ],
    [
-    "villa-centelleo",
-    2.5
-   ],
-   [
     "villa-esther-grande",
     2.5
    ],
@@ -5575,7 +5559,7 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 30000,
+  "price_from": 33000,
   "price_to": 99500,
   "price_on_request": false,
   "min_nights": 7,
@@ -6789,10 +6773,6 @@
    ],
    [
     "can-salvador",
-    3.0
-   ],
-   [
-    "villa-centelleo",
     3.0
    ],
    [
@@ -8111,10 +8091,6 @@
     4.5
    ],
    [
-    "villa-centelleo",
-    4.5
-   ],
-   [
     "villa-escondida",
     4.5
    ],
@@ -8572,10 +8548,6 @@
     4.5
    ],
    [
-    "villa-centelleo",
-    4.5
-   ],
-   [
     "villa-escondida",
     4.5
    ],
@@ -8847,10 +8819,6 @@
    "issues": []
   },
   "near": [
-   [
-    "villa-centelleo",
-    0.5
-   ],
    [
     "villa-meghan",
     0.5
@@ -10200,10 +10168,6 @@
    ]
   },
   "near": [
-   [
-    "villa-centelleo",
-    0.5
-   ],
    [
     "can-salvador",
     1.0
@@ -11656,7 +11620,7 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 4094,
+  "price_from": 4235,
   "price_to": 9680,
   "price_on_request": false,
   "min_nights": 7,
@@ -14797,10 +14761,6 @@
    [
     "can-tehani",
     5.0
-   ],
-   [
-    "villa-centelleo",
-    5.0
    ]
   ],
   "images": [
@@ -16037,477 +15997,6 @@
   "image": "/assets/villas/villa-can-retiro/01-800.webp",
   "image_large": "/assets/villas/villa-can-retiro/01-1400.webp",
   "image_colour": "#5c5c4f"
- },
- {
-  "slug": "villa-centelleo",
-  "name": "Villa Centelleo",
-  "tagline": "A supremely stylish villa with fabulous sea views",
-  "summary": "Villa Centelleo is an exceptionally stylish mountain top property, perfectly secluded in the hillsides of San Jose, with spectacular views of the Mediterranean Sea and the exquisite beaches of Salinas, Formentera, Cala…",
-  "description": [
-   "Villa Centelleo is an exceptionally stylish mountain top property, perfectly secluded in the hillsides of San Jose, with spectacular views of the Mediterranean Sea and the exquisite beaches of Salinas, Formentera, Cala Jondal and Porroig.",
-   "This modern home is defined by its opulent furniture and furnishings and comes complete with a spacious and luxurious open plan lounge, formal dining area, a fully equipped kitchen with a breakfast bar and an in-house entertainment system. The excellent attention to details and incredibly well designed interior makes this house truly stand out.",
-   "All of the six bedrooms follow the theme of sublime sophistication, with tasteful and admirable artworks, soft furnishings and decoration. Each offers guests the privacy of an en-suite bathroom and direct terrace access.",
-   "The pristine gardens and surrounding terraces are delightfully lined with several waterfalls and an incredible infinity pool from where you can marvel at the views of the sparkling sea and breathtaking coastline. The elegant sun terrace and swimming pool area is complemented with an array of sun-loungers and chill-out beds as well as an under-covered al fresco dining space and gas barbecue. At night the lights of Ibiza come to life making it the perfect setting for entertaining special guests."
-  ],
-  "area": "San Jose",
-  "area_key": "San Jose",
-  "region": "san-jose",
-  "region_name": "San José",
-  "district": "San Jose de Sa Talaia",
-  "country": "Spain",
-  "bedrooms": 6,
-  "bathrooms": 6,
-  "sleeps": 12,
-  "price_from": 50000,
-  "price_to": 100000,
-  "price_on_request": false,
-  "min_nights": 7,
-  "short_stays": false,
-  "cleaning": "5 Cleanings per week",
-  "cleaning_charge": 0,
-  "check_in": "16:00",
-  "check_out": "10:00",
-  "check_in_days": "Flexible check in days",
-  "license": "ET-1101-E",
-  "dcc": true,
-  "api_switch_on": false,
-  "unpublished_on": "2026-12-04",
-  "amenities": [
-   "Views to Formentera",
-   "Air Conditioning",
-   "Al Fresco Dining",
-   "Alarm",
-   "BBQ",
-   "Country View",
-   "Fenced",
-   "Music System",
-   "Swimming Pool",
-   "TV - Satellite",
-   "Wifi",
-   "Hire Car Recommended",
-   "Safety Box",
-   "Sunloungers",
-   "Sea View",
-   "Fireplace",
-   "Private Parking",
-   "Office Space",
-   "Lawn Area",
-   "Smart TV",
-   "Fully fitted kitchen",
-   "Infinity pool",
-   "House Manager",
-   "Gated",
-   "Wine Cooler",
-   "Staff",
-   "CCTV",
-   "Cool Room",
-   "Heated Pool (additional charges may apply)",
-   "Gym/Fitness Equipment"
-  ],
-  "amenity_groups": [
-   {
-    "title": "Outside",
-    "items": [
-     "Al Fresco Dining",
-     "BBQ",
-     "Swimming Pool",
-     "Sunloungers",
-     "Private Parking",
-     "Lawn Area",
-     "Infinity pool",
-     "Heated Pool (additional charges may apply)"
-    ]
-   },
-   {
-    "title": "Inside",
-    "items": [
-     "Air Conditioning",
-     "Music System",
-     "TV - Satellite",
-     "Wifi",
-     "Safety Box",
-     "Fireplace",
-     "Office Space",
-     "Smart TV",
-     "Fully fitted kitchen",
-     "Gym/Fitness Equipment"
-    ]
-   },
-   {
-    "title": "Setting",
-    "items": [
-     "Alarm",
-     "Country View",
-     "Fenced",
-     "Hire Car Recommended",
-     "Sea View",
-     "House Manager",
-     "Gated",
-     "CCTV"
-    ]
-   },
-   {
-    "title": "Also included",
-    "items": [
-     "Views to Formentera",
-     "Wine Cooler",
-     "Staff",
-     "Cool Room"
-    ]
-   }
-  ],
-  "audience": [
-   "Private",
-   "Couples",
-   "Families",
-   "Friends",
-   "Honeymoon"
-  ],
-  "photos": [
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-4.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-1.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-2.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-3.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-5.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-6.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-7.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-8.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-9.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-10.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-11.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-12.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-13.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-14.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-15.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-16.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-17.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-18.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-19.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-20.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-21.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-22.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-23.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-24.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-25.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-26.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-27.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-28.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-29.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-30.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-31.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-32.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-33.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-34.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-35.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-36.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-37.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-38.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-39.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-40.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-41.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-42.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-43.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-44.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-45.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-46.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-47.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-48.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-49.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-50.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-51.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-52.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-53.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-54.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-55.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-56.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-57.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-58.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-59.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-60.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-61.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-62.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-63.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-64.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-65.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-66.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-67.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-68.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-69.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-70.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-71.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/74/villa_images/WEB RES-72.jpg"
-  ],
-  "lat": 38.90671,
-  "lng": 1.33667,
-  "v_id": 74,
-  "v_uuid": "2dbec9dc-ded5-4e2f-a6ab-eacf4f492d88",
-  "nightly_from": 6429,
-  "nightly_to": 55000,
-  "rate_rows": 9,
-  "real_bedrooms": 7,
-  "real_bathrooms": 7,
-  "licence_check": {
-   "status": "verified",
-   "ok": true,
-   "licence": "ET-1101-E",
-   "register_licence": "ET1101E",
-   "register_places": 12,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA CENTELLEO",
-   "issues": []
-  },
-  "near": [
-   [
-    "can-salvador",
-    0.5
-   ],
-   [
-    "can-tehani",
-    0.5
-   ],
-   [
-    "villa-casita",
-    1.0
-   ],
-   [
-    "villa-fabienne",
-    1.0
-   ],
-   [
-    "villa-margo",
-    1.0
-   ],
-   [
-    "villa-meghan",
-    1.0
-   ],
-   [
-    "villa-meghan-deluxe",
-    1.0
-   ],
-   [
-    "villa-meghan-grande",
-    1.0
-   ],
-   [
-    "villa-ronda",
-    1.0
-   ],
-   [
-    "villa-trinity",
-    1.0
-   ],
-   [
-    "villa-can-exotic",
-    1.5
-   ],
-   [
-    "villa-escondida",
-    1.5
-   ],
-   [
-    "villa-heidi",
-    1.5
-   ],
-   [
-    "villa-jeanette",
-    1.5
-   ],
-   [
-    "villa-nadal",
-    1.5
-   ],
-   [
-    "villa-andana",
-    2.0
-   ],
-   [
-    "can-danza",
-    2.5
-   ],
-   [
-    "can-josie",
-    2.5
-   ],
-   [
-    "villa-loopa",
-    2.5
-   ],
-   [
-    "can-laurel",
-    3.0
-   ],
-   [
-    "can-nuri",
-    3.0
-   ],
-   [
-    "can-pajarito",
-    3.0
-   ],
-   [
-    "villa-jayden",
-    3.0
-   ],
-   [
-    "villa-marielle",
-    3.0
-   ],
-   [
-    "villa-nia",
-    3.0
-   ],
-   [
-    "can-vista-cala-jondal",
-    3.5
-   ],
-   [
-    "casa-can-tina",
-    3.5
-   ],
-   [
-    "villa-paraiso",
-    3.5
-   ],
-   [
-    "villa-paraiso-luxury",
-    3.5
-   ],
-   [
-    "can-sabina",
-    4.0
-   ],
-   [
-    "cana-sole",
-    4.0
-   ],
-   [
-    "villa-dama",
-    4.0
-   ],
-   [
-    "villa-esther-grande",
-    4.0
-   ],
-   [
-    "villa-frankie",
-    4.0
-   ],
-   [
-    "villa-paola",
-    4.0
-   ],
-   [
-    "can-captur",
-    4.5
-   ],
-   [
-    "can-nik",
-    4.5
-   ],
-   [
-    "can-sahara",
-    4.5
-   ],
-   [
-    "can-sahara-grande",
-    4.5
-   ],
-   [
-    "casa-roma",
-    4.5
-   ],
-   [
-    "la-perla-escondida",
-    4.5
-   ],
-   [
-    "villa-ceres",
-    4.5
-   ],
-   [
-    "villa-evelyn",
-    4.5
-   ],
-   [
-    "villa-nizra",
-    4.5
-   ],
-   [
-    "alegre-blue",
-    5.0
-   ],
-   [
-    "can-beso",
-    5.0
-   ],
-   [
-    "villa-amaris",
-    5.0
-   ],
-   [
-    "villa-maia",
-    5.0
-   ],
-   [
-    "villa-mila",
-    5.0
-   ],
-   [
-    "villa-puma",
-    5.0
-   ],
-   [
-    "villa-riley",
-    5.0
-   ],
-   [
-    "villa-serenity",
-    5.0
-   ]
-  ],
-  "images": [
-   {
-    "base": "villas/villa-centelleo/01",
-    "width": 1400,
-    "height": 933,
-    "colour": "#899c9b"
-   },
-   {
-    "base": "villas/villa-centelleo/02",
-    "width": 1400,
-    "height": 933,
-    "colour": "#747d6e"
-   },
-   {
-    "base": "villas/villa-centelleo/03",
-    "width": 1400,
-    "height": 933,
-    "colour": "#8ba2a1"
-   },
-   {
-    "base": "villas/villa-centelleo/04",
-    "width": 1400,
-    "height": 933,
-    "colour": "#97a8a3"
-   },
-   {
-    "base": "villas/villa-centelleo/05",
-    "width": 1400,
-    "height": 933,
-    "colour": "#7b928f"
-   },
-   {
-    "base": "villas/villa-centelleo/06",
-    "width": 1400,
-    "height": 933,
-    "colour": "#748685"
-   }
-  ],
-  "image": "/assets/villas/villa-centelleo/01-800.webp",
-  "image_large": "/assets/villas/villa-centelleo/01-1400.webp",
-  "image_colour": "#899c9b"
  },
  {
   "slug": "villa-charo",
@@ -17865,10 +17354,6 @@
    ],
    [
     "villa-can-exotic",
-    1.0
-   ],
-   [
-    "villa-centelleo",
     1.0
    ],
    [
@@ -21293,7 +20778,7 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 16500,
+  "price_from": 18857,
   "price_to": 22000,
   "price_on_request": false,
   "min_nights": 4,
@@ -21502,10 +20987,6 @@
    ],
    [
     "villa-can-exotic",
-    1.0
-   ],
-   [
-    "villa-centelleo",
     1.0
    ],
    [
@@ -21975,10 +21456,6 @@
    ],
    [
     "villa-can-exotic",
-    1.0
-   ],
-   [
-    "villa-centelleo",
     1.0
    ],
    [
@@ -22461,10 +21938,6 @@
     1.0
    ],
    [
-    "villa-centelleo",
-    1.0
-   ],
-   [
     "villa-heidi",
     1.0
    ],
@@ -22943,10 +22416,6 @@
    ],
    [
     "villa-can-exotic",
-    1.0
-   ],
-   [
-    "villa-centelleo",
     1.0
    ],
    [
@@ -23999,10 +23468,6 @@
     4.5
    ],
    [
-    "villa-centelleo",
-    4.5
-   ],
-   [
     "villa-hailey",
     4.5
    ],
@@ -24471,7 +23936,7 @@
   "bedrooms": 6,
   "bathrooms": 6,
   "sleeps": 12,
-  "price_from": 7334,
+  "price_from": 8250,
   "price_to": 24294,
   "price_on_request": false,
   "min_nights": 7,
@@ -25100,10 +24565,6 @@
    ],
    [
     "villa-cara",
-    5.0
-   ],
-   [
-    "villa-centelleo",
     5.0
    ]
   ],
@@ -26185,10 +25646,6 @@
    ],
    [
     "villa-cara",
-    5.0
-   ],
-   [
-    "villa-centelleo",
     5.0
    ],
    [
@@ -27739,7 +27196,7 @@
   "bedrooms": 6,
   "bathrooms": 5,
   "sleeps": 12,
-  "price_from": 12000,
+  "price_from": 13750,
   "price_to": 31250,
   "price_on_request": false,
   "min_nights": 7,
@@ -33020,7 +32477,7 @@
   "bedrooms": 5,
   "bathrooms": 5,
   "sleeps": 10,
-  "price_from": 6490,
+  "price_from": 7700,
   "price_to": 14762,
   "price_on_request": false,
   "min_nights": 7,
@@ -37547,7 +37004,7 @@
   "bedrooms": 5,
   "bathrooms": 3,
   "sleeps": 10,
-  "price_from": 4400,
+  "price_from": 6050,
   "price_to": 14960,
   "price_on_request": false,
   "min_nights": 5,
@@ -38475,10 +37932,6 @@
    ],
    [
     "villa-casita",
-    3.5
-   ],
-   [
-    "villa-centelleo",
     3.5
    ],
    [
@@ -39615,10 +39068,6 @@
    ],
    [
     "es-palauet-duplex",
-    4.5
-   ],
-   [
-    "villa-centelleo",
     4.5
    ],
    [
@@ -45028,10 +44477,6 @@
     4.0
    ],
    [
-    "villa-centelleo",
-    4.0
-   ],
-   [
     "villa-evelyn",
     4.0
    ],
@@ -45432,10 +44877,6 @@
    ],
    [
     "villa-can-exotic",
-    1.5
-   ],
-   [
-    "villa-centelleo",
     1.5
    ],
    [
@@ -46521,10 +45962,6 @@
    ],
    [
     "villa-casita",
-    1.5
-   ],
-   [
-    "villa-centelleo",
     1.5
    ],
    [
@@ -47994,10 +47431,6 @@
     3.0
    ],
    [
-    "villa-centelleo",
-    3.0
-   ],
-   [
     "villa-magnifique",
     3.0
    ],
@@ -49040,10 +48473,6 @@
    ],
    [
     "villa-andana",
-    3.0
-   ],
-   [
-    "villa-centelleo",
     3.0
    ],
    [
@@ -50322,10 +49751,6 @@
     4.0
    ],
    [
-    "villa-centelleo",
-    4.0
-   ],
-   [
     "villa-margo",
     4.0
    ],
@@ -50749,10 +50174,6 @@
    ],
    [
     "can-tehani",
-    3.5
-   ],
-   [
-    "villa-centelleo",
     3.5
    ],
    [
@@ -51203,10 +50624,6 @@
    ],
    [
     "can-tehani",
-    3.5
-   ],
-   [
-    "villa-centelleo",
     3.5
    ],
    [
@@ -51711,10 +51128,6 @@
     5.0
    ],
    [
-    "villa-centelleo",
-    5.0
-   ],
-   [
     "villa-lucy",
     5.0
    ]
@@ -51951,10 +51364,6 @@
    ],
    [
     "villa-can-exotic",
-    1.0
-   ],
-   [
-    "villa-centelleo",
     1.0
    ],
    [
@@ -53608,10 +53017,6 @@
    [
     "villa-meghan-grande",
     0.5
-   ],
-   [
-    "villa-centelleo",
-    1.0
    ],
    [
     "villa-fabienne",
@@ -56255,10 +55660,6 @@
    ],
    [
     "villa-can-exotic",
-    4.0
-   ],
-   [
-    "villa-centelleo",
     4.0
    ],
    [
@@ -60079,10 +59480,6 @@
     4.5
    ],
    [
-    "villa-centelleo",
-    4.5
-   ],
-   [
     "villa-loopa",
     4.5
    ],
@@ -60878,10 +60275,6 @@
    ],
    [
     "villa-can-exotic",
-    4.0
-   ],
-   [
-    "villa-centelleo",
     4.0
    ],
    [
@@ -62303,10 +61696,6 @@
     4.0
    ],
    [
-    "villa-centelleo",
-    4.0
-   ],
-   [
     "can-captur",
     4.5
    ],
@@ -63311,10 +62700,6 @@
    ],
    [
     "can-salvador",
-    3.5
-   ],
-   [
-    "villa-centelleo",
     3.5
    ],
    [
@@ -65727,10 +65112,6 @@
     2.0
    ],
    [
-    "villa-centelleo",
-    2.0
-   ],
-   [
     "villa-ronda",
     2.0
    ],
@@ -67915,7 +67296,7 @@
   "bedrooms": 4,
   "bathrooms": 3,
   "sleeps": 8,
-  "price_from": 12499,
+  "price_from": 12500,
   "price_to": 12500,
   "price_on_request": false,
   "min_nights": 7,
@@ -68201,7 +67582,7 @@
     "base": "villas/villa-bless/05",
     "width": 1400,
     "height": 933,
-    "colour": "#6b7782"
+    "colour": "#6b7882"
    },
    {
     "base": "villas/villa-bless/06",
@@ -68234,7 +67615,7 @@
   "bedrooms": 4,
   "bathrooms": 4,
   "sleeps": 8,
-  "price_from": 3465,
+  "price_from": 5205,
   "price_to": 17325,
   "price_on_request": false,
   "min_nights": 5,
@@ -69528,10 +68909,6 @@
     4.5
    ],
    [
-    "villa-centelleo",
-    4.5
-   ],
-   [
     "villa-escondida",
     4.5
    ],
@@ -70366,10 +69743,6 @@
    ],
    [
     "villa-can-exotic",
-    4.0
-   ],
-   [
-    "villa-centelleo",
     4.0
    ],
    [
@@ -71664,10 +71037,6 @@
    ],
    [
     "villa-andana",
-    4.5
-   ],
-   [
-    "villa-centelleo",
     4.5
    ],
    [
@@ -75676,10 +75045,6 @@
     5.0
    ],
    [
-    "villa-centelleo",
-    5.0
-   ],
-   [
     "villa-claire",
     5.0
    ],
@@ -76940,10 +76305,6 @@
     5.0
    ],
    [
-    "villa-centelleo",
-    5.0
-   ],
-   [
     "villa-lucy",
     5.0
    ]
@@ -77277,10 +76638,6 @@
    ],
    [
     "can-pajarito",
-    1.5
-   ],
-   [
-    "villa-centelleo",
     1.5
    ],
    [
@@ -79294,7 +78651,7 @@
     "base": "villas/villa-savannah/02",
     "width": 1400,
     "height": 933,
-    "colour": "#6c8395"
+    "colour": "#6c8495"
    },
    {
     "base": "villas/villa-savannah/03",
@@ -79312,7 +78669,7 @@
     "base": "villas/villa-savannah/05",
     "width": 1400,
     "height": 933,
-    "colour": "#c6c7c7"
+    "colour": "#c7c7c7"
    },
    {
     "base": "villas/villa-savannah/06",
@@ -81194,7 +80551,7 @@
   "bedrooms": 4,
   "bathrooms": 4,
   "sleeps": 7,
-  "price_from": 13200,
+  "price_from": 13640,
   "price_to": 34100,
   "price_on_request": false,
   "min_nights": 7,
@@ -81412,10 +80769,6 @@
    [
     "villa-ronda",
     2.5
-   ],
-   [
-    "villa-centelleo",
-    3.0
    ],
    [
     "villa-ceres",
@@ -82297,10 +81650,6 @@
    ],
    [
     "el-sueno-marino",
-    4.5
-   ],
-   [
-    "villa-centelleo",
     4.5
    ],
    [
@@ -84209,10 +83558,6 @@
    ],
    [
     "villa-amazonia",
-    3.0
-   ],
-   [
-    "villa-centelleo",
     3.0
    ],
    [
@@ -87726,7 +87071,7 @@
   "bedrooms": 2,
   "bathrooms": 2,
   "sleeps": 6,
-  "price_from": 2683,
+  "price_from": 2819,
   "price_to": 11220,
   "price_on_request": false,
   "min_nights": 7,
@@ -89183,10 +88528,6 @@
     1.0
    ],
    [
-    "villa-centelleo",
-    1.0
-   ],
-   [
     "villa-heidi",
     1.0
    ],
@@ -89949,10 +89290,6 @@
     1.5
    ],
    [
-    "villa-centelleo",
-    1.5
-   ],
-   [
     "villa-jeanette",
     1.5
    ],
@@ -90474,10 +89811,6 @@
    ],
    [
     "villa-casita",
-    3.0
-   ],
-   [
-    "villa-centelleo",
     3.0
    ],
    [
@@ -91337,10 +90670,6 @@
    ],
    [
     "cana-sole",
-    2.5
-   ],
-   [
-    "villa-centelleo",
     2.5
    ],
    [
@@ -94270,10 +93599,6 @@
     5.0
    ],
    [
-    "villa-centelleo",
-    5.0
-   ],
-   [
     "villa-meghan-grande",
     5.0
    ],
@@ -96972,10 +96297,6 @@
    ],
    [
     "can-tehani",
-    1.5
-   ],
-   [
-    "villa-centelleo",
     1.5
    ],
    [
