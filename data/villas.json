@@ -3787,10 +3787,6 @@
     5.0
    ],
    [
-    "house-of-dreams",
-    5.0
-   ],
-   [
     "villa-apia",
     5.0
    ],
@@ -6052,10 +6048,6 @@
    ],
    [
     "es-palauet-duplex",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -10672,7 +10664,7 @@
   "v_uuid": "2e5becff-5985-45c8-8038-93e932375aa6",
   "nightly_from": 2768,
   "nightly_to": 5715,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -11391,10 +11383,6 @@
    ],
    [
     "can-sip",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -12654,10 +12642,6 @@
     0.5
    ],
    [
-    "house-of-dreams",
-    1.5
-   ],
-   [
     "villa-apia",
     1.5
    ],
@@ -13737,10 +13721,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -14209,10 +14189,6 @@
    ],
    [
     "casa-valldaura-2",
-    2.5
-   ],
-   [
-    "house-of-dreams",
     2.5
    ],
    [
@@ -15120,10 +15096,6 @@
     5.0
    ],
    [
-    "house-of-dreams",
-    5.0
-   ],
-   [
     "villa-apia",
     5.0
    ],
@@ -15912,10 +15884,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.5
-   ],
-   [
     "the-wave-ibiza",
     4.5
    ],
@@ -16676,10 +16644,6 @@
    ],
    [
     "casa-valldaura-1",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -18018,10 +17982,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-apia",
     3.5
    ],
@@ -18896,10 +18856,6 @@
    ],
    [
     "can-sip",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -20055,10 +20011,6 @@
    ],
    [
     "can-sahara-grande",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [
@@ -22867,10 +22819,6 @@
    ],
    [
     "casa-clareta",
-    4.0
-   ],
-   [
-    "house-of-dreams",
     4.0
    ],
    [
@@ -27024,10 +26972,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-alyssa",
     3.5
    ],
@@ -27514,10 +27458,6 @@
    ],
    [
     "casa-clareta",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -30572,10 +30512,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-noel",
     2.5
    ],
@@ -31065,10 +31001,6 @@
    ],
    [
     "casa-alhena",
-    4.5
-   ],
-   [
-    "house-of-dreams",
     4.5
    ],
    [
@@ -33822,10 +33754,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -35801,10 +35729,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-apia",
     3.5
    ],
@@ -36661,10 +36585,6 @@
    ]
   },
   "near": [
-   [
-    "house-of-dreams",
-    0.5
-   ],
    [
     "villa-fico",
     0.5
@@ -38244,10 +38164,6 @@
     1.5
    ],
    [
-    "house-of-dreams",
-    1.5
-   ],
-   [
     "villa-apia",
     1.5
    ],
@@ -39541,537 +39457,6 @@
   "image_colour": "#758688"
  },
  {
-  "slug": "house-of-dreams",
-  "name": "House of Dreams",
-  "tagline": "Dalt Vila views, Formentera horizons, all-day Ibizan sun.A dream comes true.",
-  "summary": "Welcome to House of Dreams Panorama , a lavish 460m² ocean-view sanctuary perched on a hillside in Can Furnet. \nRecently renovated to the highest standards, this villa offers some of the island’s most breathtaking…",
-  "description": [
-   "Welcome to House of Dreams Panorama , a lavish 460m² ocean-view sanctuary perched on a hillside in Can Furnet. \nRecently renovated to the highest standards, this villa offers some of the island’s most breathtaking views, from the iconic Dalt Vila and Ibiza Castle to the serene shores of Formentera.",
-   "Inside, you'll find a bright, airy ambiance with crisp white walls and natural light streaming in. Lush greenery and vibrant flowers surround the property, giving it a true Ibizan feel. Positioned at the end of a quiet street, the villa is a private haven that faces south-west, ensuring you’ll enjoy stunning sunsets and sun all day long.",
-   "House of Dreams now features six beautifully appointed bedrooms. \nThree of these are en-suite, each offering a king-size bed and a private bathroom, while the other three bedrooms share three elegant bathrooms. In total, the villa comfortably accommodates up to ten guests.",
-   "The spacious living area, with its double-height ceilings and large sliding doors, opens directly onto a generous terrace and a heated 10m swimming pool. Whether you're lounging on the sofa or dining alfresco, you'll be treated to panoramic ocean views and the twinkling lights of Ibiza Town in the distance. Upstairs, a terrace connected to the two master bedrooms offers an even more secluded spot to soak in the scenery.",
-   "For a special treat, head up to the private roof deck where a gorgeous jacuzzi awaits, or unwind in the brand-new hammam bath after a day of island adventures. The villa is fully equipped with all modern amenities: fast Wi-Fi, a Bose sound system, a BBQ area, and on-site parking for three cars.",
-   "Our villa features a charming casita by the entrance, next to the garage, where the dedicated house manager resides. Slightly elevated from the main house, this ensures on-site support for any technical needs and security . For guests, optional daily breakfast and cleaning services can be arranged, providing a tailored experience while still ensuring your privacy and comfort.”",
-   "Fully licensed for tourist rentals, it’s a place where you can truly follow your dreams.",
-   "For a glimpse of this paradise, check out our video tour:",
-   "https://youtu.be/Y1MH0koh-5M",
-   "Driving times:",
-   "Ibiza Town, Marina Botofogo & Pasha: 8min",
-   "Golf course: 10min",
-   "Playa d’en Bossa, Ushuaia: 12min",
-   "Airport: 13min"
-  ],
-  "area": "Can Furnet",
-  "area_key": "Can Furnet",
-  "region": "ibiza",
-  "region_name": "Ibiza",
-  "district": "Ibiza",
-  "country": "Spain",
-  "bedrooms": 6,
-  "bathrooms": 6,
-  "sleeps": 10,
-  "price_from": 13200,
-  "price_to": 19800,
-  "price_on_request": false,
-  "min_nights": 7,
-  "short_stays": false,
-  "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 350,
-  "check_in": "16:00",
-  "check_out": "10:00",
-  "check_in_days": "Flexible check in days",
-  "license": "ETV-1804-E",
-  "dcc": false,
-  "api_switch_on": false,
-  "unpublished_on": "2026-12-06",
-  "amenities": [
-   "Air Conditioning",
-   "Al Fresco Dining",
-   "Alarm",
-   "BBQ",
-   "Fenced",
-   "Swimming Pool",
-   "Wifi",
-   "Safety Box",
-   "Sunloungers",
-   "Sea View",
-   "Gated Community",
-   "Sunrise View",
-   "Fireplace",
-   "Private Parking",
-   "Pets Allowed",
-   "Smart TV",
-   "Fully fitted kitchen",
-   "House Manager",
-   "Roof Terrace",
-   "Terraces",
-   "Sauna/Steam Room",
-   "Outdoor Jacuzzi",
-   "Hammam",
-   "Sunset View",
-   "Views to Ibiza Old Town",
-   "Gym/Fitness Equipment"
-  ],
-  "amenity_groups": [
-   {
-    "title": "Outside",
-    "items": [
-     "Al Fresco Dining",
-     "BBQ",
-     "Swimming Pool",
-     "Sunloungers",
-     "Private Parking",
-     "Roof Terrace",
-     "Terraces",
-     "Outdoor Jacuzzi"
-    ]
-   },
-   {
-    "title": "Inside",
-    "items": [
-     "Air Conditioning",
-     "Wifi",
-     "Safety Box",
-     "Fireplace",
-     "Smart TV",
-     "Fully fitted kitchen",
-     "Gym/Fitness Equipment"
-    ]
-   },
-   {
-    "title": "Setting",
-    "items": [
-     "Alarm",
-     "Fenced",
-     "Sea View",
-     "House Manager",
-     "Sunset View"
-    ]
-   },
-   {
-    "title": "Also included",
-    "items": [
-     "Gated Community",
-     "Sunrise View",
-     "Pets Allowed",
-     "Sauna/Steam Room",
-     "Hammam",
-     "Views to Ibiza Old Town"
-    ]
-   }
-  ],
-  "audience": [
-   "Filming",
-   "Couples",
-   "Families",
-   "Friends",
-   "Events",
-   "Honeymoon",
-   "Neighbours"
-  ],
-  "photos": [
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/P4v0pestR3KkGabNSRgm_9e86fa2c-8360-4a30-9c17-1579d896f31f.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Front Main (1).jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/yHYfhUOWQ4CZ44BzRzKu_87de9bea-ca40-47e9-9481-076e9c98c75d.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Front Main.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/QktjGmqkRbGyZeCQ06yk_5e95ac8d-fbe3-441e-d9e2-81fe071d3856.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/DSCF7821.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/O2wxzCpSQgK2MtQVMMhA_44933860-aa2e-4ae0-8598-dd9b2e0094c1.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 07.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 08.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/k8I8xDnuRtad2S0SVAZ1_76660f5f-5111-4ce1-c8de-2a6608043e21.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 12.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 10.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/iQQB69e1TEOJ7hK5VpBq_88bc44ae-b177-4645-e05e-0bfcc230f1a3.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 16.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/IMG_1362.JPEG",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 15.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/AAdTYi7ISyO7od2aFJ1g_83c54823-ce00-4695-8e1d-a7a5573e06a1.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 18.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 21.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 14.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/House of Dreams by _Ali.Framil.Photography - 22.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/OtYWwhAqQaSf0fYJ4bRO_3523bf00-66aa-4464-f57b-496c2f63f001.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/LPJDEB1rQeuDpt85DEMA_c84d6d77-3d49-4d65-bd1e-a07d0abb158f.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/5fxUUT2iRbGHSAiQ1MdQ_c94eed3a-a73b-4ac4-e09d-b9bde25e8f71.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/2ChmfegQ3KrPEme69TKg_e2feb682-20e9-4bd5-8451-0225cc93e648.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/hammam2.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/0fH7keWQmeyeyzPbVqQ6_bfde0ca7-d298-49cf-ed61-5053a9e7ad73.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/gbH9i9R0SqSGxkB9A6cv_af7f281f-d78a-4aa2-c6af-2c8f36855613.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/EIZDh5mKQPCXWWOiImnK_b2b2832c-bf4e-462f-a454-4a030edfdda9.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/DA7Smh2QSy2XvdVtxuYg_4cdae8d9-2b6a-46b0-b465-fa79a3fa8813.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/oZAxcDNzTnaBHd0uIf7Q_fa7137f1-9931-433b-ad1e-c2a795a55562.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/3damTfwRRKF6KNVE5dsQ_070d3787-2635-453c-bc63-2d43d45570fa.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/cNJTAsSRm7IoHkYEZTgC_a7b57e63-0ad5-4e2e-e770-4730ce8c973a.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/G2nQdHRQSOSjNQo7dB8A_45680cd9-bfe1-4ea4-ec08-be42917eddb4.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/roof deck.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/deyk9NybTaCElnzE8Cqa_a6272bb6-d512-4534-d051-b3b03ccb402a.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/PiPyc0K1Qympxn8xfPSg_edd8085d-8570-4263-a614-681a79d4645f.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/8OFjNKWR1SEXCK67C7sJ_f6763e56-f334-491c-d29e-74a7f4ab7f7f.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/tHms1kd7SXuUcseJLlDF_0abcc4fe-2399-402c-fbfd-d170812b0915.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/Tv27seSsRa2UcGJTsl0t_092f8441-bc71-4974-a8bc-21826c23e186.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/IMG_1369.JPEG",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/IMG_1372.JPEG",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/IMG_1394.JPEG",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/IMG_7812.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/Wmz8jfiMT0aRYWk8gpGY_738037b9-d0a5-4fd3-ca17-e9dee835b101.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/LluvrCwlRvOy2dZIo0Tu_e8ade9b0-8463-4a3d-906f-a74ea523f4a1.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_NEW Garden (1).png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_NEW Garden2.png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Terrace 3.png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Terrace a.png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Side.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Terrace 3 (1).png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Bath6 (NEW).png",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/13657/villa_images/resized_Floor Plan 1.png"
-  ],
-  "lat": 38.95068,
-  "lng": 1.46314,
-  "v_id": 13657,
-  "v_uuid": "b584ac22-f2e8-4a8b-a15e-fccc852c5a9c",
-  "nightly_from": 1886,
-  "nightly_to": 2829,
-  "rate_rows": 8,
-  "real_bedrooms": 6,
-  "real_bathrooms": 6,
-  "licence_check": {
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1804-E",
-   "register_licence": "ETV1804E",
-   "register_places": 6,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA CAN FURNET",
-   "issues": [
-    "Shown for 10 guests; the register allows 6 places"
-   ]
-  },
-  "near": [
-   [
-    "can-sip",
-    0.5
-   ],
-   [
-    "villa-apia",
-    0.5
-   ],
-   [
-    "villa-fico",
-    0.5
-   ],
-   [
-    "villa-perla-blanca",
-    0.5
-   ],
-   [
-    "can-cabrit",
-    1.5
-   ],
-   [
-    "casa-fourteen",
-    1.5
-   ],
-   [
-    "finca-lucia",
-    1.5
-   ],
-   [
-    "villa-ashley",
-    1.5
-   ],
-   [
-    "villa-jesus",
-    2.0
-   ],
-   [
-    "villa-jesus-for-four",
-    2.0
-   ],
-   [
-    "villa-shiva",
-    2.0
-   ],
-   [
-    "can-encore",
-    2.5
-   ],
-   [
-    "can-mambo",
-    2.5
-   ],
-   [
-    "can-sage",
-    2.5
-   ],
-   [
-    "can-scarlett",
-    2.5
-   ],
-   [
-    "casa-bayona",
-    2.5
-   ],
-   [
-    "finca-sabariz",
-    2.5
-   ],
-   [
-    "the-wave-ibiza",
-    2.5
-   ],
-   [
-    "villa-alyssa",
-    2.5
-   ],
-   [
-    "villa-mini",
-    2.5
-   ],
-   [
-    "villa-noel",
-    2.5
-   ],
-   [
-    "villa-serenza",
-    2.5
-   ],
-   [
-    "cana-serena",
-    3.0
-   ],
-   [
-    "casa-monigue",
-    3.0
-   ],
-   [
-    "casa-valldaura-1",
-    3.0
-   ],
-   [
-    "casa-valldaura-2",
-    3.0
-   ],
-   [
-    "villa-dalt-view",
-    3.0
-   ],
-   [
-    "villa-ingrid",
-    3.0
-   ],
-   [
-    "villa-kni",
-    3.0
-   ],
-   [
-    "can-balena",
-    3.5
-   ],
-   [
-    "can-fabulosa",
-    3.5
-   ],
-   [
-    "can-nala",
-    3.5
-   ],
-   [
-    "can-nemo",
-    3.5
-   ],
-   [
-    "cana-gotas",
-    3.5
-   ],
-   [
-    "cana-safari",
-    3.5
-   ],
-   [
-    "casa-clareta",
-    3.5
-   ],
-   [
-    "villa-abigail",
-    3.5
-   ],
-   [
-    "villa-capo",
-    3.5
-   ],
-   [
-    "villa-equis",
-    3.5
-   ],
-   [
-    "villa-goia",
-    3.5
-   ],
-   [
-    "villa-mariola",
-    3.5
-   ],
-   [
-    "villa-tuscany",
-    3.5
-   ],
-   [
-    "villa-vanessa",
-    3.5
-   ],
-   [
-    "villa-zola",
-    3.5
-   ],
-   [
-    "can-daphne",
-    4.0
-   ],
-   [
-    "villa-allison",
-    4.0
-   ],
-   [
-    "villa-azura",
-    4.0
-   ],
-   [
-    "villa-claudette",
-    4.0
-   ],
-   [
-    "villa-de-golf",
-    4.0
-   ],
-   [
-    "villa-hazel",
-    4.0
-   ],
-   [
-    "villa-infinite",
-    4.0
-   ],
-   [
-    "villa-london",
-    4.0
-   ],
-   [
-    "villa-lyla",
-    4.0
-   ],
-   [
-    "villa-marti",
-    4.0
-   ],
-   [
-    "villa-nicole",
-    4.0
-   ],
-   [
-    "villa-auren",
-    4.5
-   ],
-   [
-    "villa-calm",
-    4.5
-   ],
-   [
-    "villa-can-retiro",
-    4.5
-   ],
-   [
-    "villa-ibiza-bay",
-    4.5
-   ],
-   [
-    "villa-judith",
-    4.5
-   ],
-   [
-    "villa-savannah",
-    4.5
-   ],
-   [
-    "can-cecilia",
-    5.0
-   ],
-   [
-    "can-krishna",
-    5.0
-   ],
-   [
-    "can-orange",
-    5.0
-   ],
-   [
-    "es-palauet-apartment",
-    5.0
-   ],
-   [
-    "es-palauet-duplex",
-    5.0
-   ],
-   [
-    "villa-amaya",
-    5.0
-   ],
-   [
-    "villa-larish",
-    5.0
-   ],
-   [
-    "villa-style",
-    5.0
-   ],
-   [
-    "villa-vinya-morna",
-    5.0
-   ]
-  ],
-  "images": [
-   {
-    "base": "villas/house-of-dreams/01",
-    "width": 1400,
-    "height": 933,
-    "colour": "#9da39d"
-   },
-   {
-    "base": "villas/house-of-dreams/02",
-    "width": 1400,
-    "height": 933,
-    "colour": "#91a1aa"
-   },
-   {
-    "base": "villas/house-of-dreams/03",
-    "width": 1400,
-    "height": 933,
-    "colour": "#a0a3a3"
-   },
-   {
-    "base": "villas/house-of-dreams/04",
-    "width": 1400,
-    "height": 933,
-    "colour": "#91a1aa"
-   },
-   {
-    "base": "villas/house-of-dreams/05",
-    "width": 1400,
-    "height": 933,
-    "colour": "#aaaa9f"
-   },
-   {
-    "base": "villas/house-of-dreams/06",
-    "width": 1400,
-    "height": 933,
-    "colour": "#5e7487"
-   }
-  ],
-  "image": "/assets/villas/house-of-dreams/01-800.webp",
-  "image_large": "/assets/villas/house-of-dreams/01-1400.webp",
-  "image_colour": "#9da39d"
- },
- {
   "slug": "puesta-del-sol",
   "name": "Puesta del Sol",
   "tagline": "Stylish 5 bedrooms chalet with a spectacular sea view on the West cost",
@@ -40667,10 +40052,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-ashley",
     2.5
    ],
@@ -41032,10 +40413,6 @@
    ],
    [
     "can-sip",
-    1.5
-   ],
-   [
-    "house-of-dreams",
     1.5
    ],
    [
@@ -42184,10 +41561,6 @@
     4.5
    ],
    [
-    "house-of-dreams",
-    4.5
-   ],
-   [
     "villa-abigail",
     4.5
    ],
@@ -42930,10 +42303,6 @@
    ],
    [
     "es-palauet-duplex",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -43852,10 +43221,6 @@
   "near": [
    [
     "can-sip",
-    0.5
-   ],
-   [
-    "house-of-dreams",
     0.5
    ],
    [
@@ -45321,10 +44686,6 @@
    ],
    [
     "can-sip",
-    4.5
-   ],
-   [
-    "house-of-dreams",
     4.5
    ],
    [
@@ -46930,10 +46291,6 @@
    ],
    [
     "casa-valldaura-2",
-    4.0
-   ],
-   [
-    "house-of-dreams",
     4.0
    ],
    [
@@ -51888,10 +51245,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-apia",
     2.5
    ],
@@ -52370,10 +51723,6 @@
    ],
    [
     "finca-auberon",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [
@@ -54214,10 +53563,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-apia",
     3.5
    ],
@@ -55055,10 +54400,6 @@
    ],
    [
     "can-sip",
-    2.5
-   ],
-   [
-    "house-of-dreams",
     2.5
    ],
    [
@@ -56661,10 +56002,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-apia",
     3.5
    ],
@@ -56909,7 +56246,7 @@
   "v_uuid": "c62be673-a4ef-465b-9426-6bc68d51ffbc",
   "nightly_from": 943,
   "nightly_to": 1886,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -58446,10 +57783,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-apia",
     2.5
    ],
@@ -59829,10 +59162,6 @@
    ],
    [
     "can-scarlett",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [
@@ -61345,10 +60674,6 @@
    ],
    [
     "es-palauet-duplex",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -64401,10 +63726,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-fico",
     3.5
    ],
@@ -65480,10 +64801,6 @@
    ]
   },
   "near": [
-   [
-    "house-of-dreams",
-    0.5
-   ],
    [
     "villa-fico",
     0.5
@@ -66758,10 +66075,6 @@
    ],
    [
     "casa-valldaura-2",
-    4.0
-   ],
-   [
-    "house-of-dreams",
     4.0
    ],
    [
@@ -69314,10 +68627,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -70126,10 +69435,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -70602,10 +69907,6 @@
    ],
    [
     "es-palauet-duplex",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -71948,10 +71249,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-can-retiro",
     4.0
    ],
@@ -73120,10 +72417,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-alyssa",
     4.0
    ],
@@ -73525,10 +72818,6 @@
    ],
    [
     "casa-monigue",
-    4.5
-   ],
-   [
-    "house-of-dreams",
     4.5
    ],
    [
@@ -73990,10 +73279,6 @@
    ],
    [
     "can-sip",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -75293,10 +74578,6 @@
    ],
    [
     "can-mira",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -77392,10 +76673,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-allison",
     2.5
    ],
@@ -78608,10 +77885,6 @@
     4.5
    ],
    [
-    "house-of-dreams",
-    4.5
-   ],
-   [
     "villa-apia",
     4.5
    ],
@@ -79167,10 +78440,6 @@
    ],
    [
     "cana-safari",
-    2.0
-   ],
-   [
-    "house-of-dreams",
     2.0
    ],
    [
@@ -82349,10 +81618,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "the-wave-ibiza",
     2.5
    ],
@@ -82830,10 +82095,6 @@
     3.5
    ],
    [
-    "house-of-dreams",
-    3.5
-   ],
-   [
     "villa-apia",
     3.5
    ],
@@ -83273,10 +82534,6 @@
    ],
    [
     "casa-bayona",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [
@@ -85235,10 +84492,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-fico",
     2.5
    ],
@@ -85602,10 +84855,6 @@
    ],
    [
     "can-fabulosa",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -86433,10 +85682,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "villa-apia",
     2.5
    ],
@@ -86838,10 +86083,6 @@
    ],
    [
     "can-fabulosa",
-    3.5
-   ],
-   [
-    "house-of-dreams",
     3.5
    ],
    [
@@ -87342,10 +86583,6 @@
    ],
    [
     "cana-sole",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [
@@ -90326,10 +89563,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -91222,10 +90455,6 @@
     4.0
    ],
    [
-    "house-of-dreams",
-    4.0
-   ],
-   [
     "villa-fico",
     4.0
    ],
@@ -91501,10 +90730,6 @@
   "near": [
    [
     "can-sip",
-    0.5
-   ],
-   [
-    "house-of-dreams",
     0.5
    ],
    [
@@ -92059,10 +91284,6 @@
     5.0
    ],
    [
-    "house-of-dreams",
-    5.0
-   ],
-   [
     "villa-fico",
     5.0
    ],
@@ -92356,10 +91577,6 @@
    ],
    [
     "casa-monigue",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -92737,10 +91954,6 @@
    ],
    [
     "casa-monigue",
-    3.0
-   ],
-   [
-    "house-of-dreams",
     3.0
    ],
    [
@@ -93806,10 +93019,6 @@
     1.5
    ],
    [
-    "house-of-dreams",
-    1.5
-   ],
-   [
     "villa-apia",
     1.5
    ],
@@ -94366,10 +93575,6 @@
     3.0
    ],
    [
-    "house-of-dreams",
-    3.0
-   ],
-   [
     "villa-apia",
     3.0
    ],
@@ -94700,10 +93905,6 @@
    ],
    [
     "casa-valldaura-2",
-    2.0
-   ],
-   [
-    "house-of-dreams",
     2.0
    ],
    [
@@ -95162,10 +94363,6 @@
     2.5
    ],
    [
-    "house-of-dreams",
-    2.5
-   ],
-   [
     "the-wave-ibiza",
     2.5
    ],
@@ -95550,10 +94747,6 @@
    ],
    [
     "casa-valldaura-2",
-    2.0
-   ],
-   [
-    "house-of-dreams",
     2.0
    ],
    [
@@ -96050,10 +95243,6 @@
    ],
    [
     "cana-sole",
-    5.0
-   ],
-   [
-    "house-of-dreams",
     5.0
    ],
    [

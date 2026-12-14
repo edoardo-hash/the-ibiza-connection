@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-13",
+ "checked_on": "2026-12-14",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -1395,21 +1395,6 @@
    "register_name": "CASA COVA",
    "issues": [
     "Shown for 20 guests; the register allows 6 places"
-   ]
-  },
-  "b584ac22-f2e8-4a8b-a15e-fccc852c5a9c": {
-   "name": "House of Dreams",
-   "slug": "house-of-dreams",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1804-E",
-   "register_licence": "ETV1804E",
-   "register_places": 6,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA CAN FURNET",
-   "issues": [
-    "Shown for 10 guests; the register allows 6 places"
    ]
   },
   "5e0d0f87-cb58-4491-a185-1e3837f0114c": {
@@ -3341,7 +3326,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 246
+  "verified": 245
  },
  "hidden": [],
  "flagged": [
@@ -3366,7 +3351,6 @@
   "Es Palauet Apartment",
   "Es Palauet Duplex",
   "Finca Utopia Xarraca",
-  "House of Dreams",
   "La Flaca",
   "Villa Amaris",
   "Villa Apia",
