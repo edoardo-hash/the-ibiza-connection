@@ -248,6 +248,10 @@
    [
     "villa-lumara",
     4.5
+   ],
+   [
+    "can-suki",
+    5.0
    ]
   ],
   "images": [
@@ -2638,6 +2642,10 @@
    ],
    [
     "can-cenote",
+    5.0
+   ],
+   [
+    "can-suki",
     5.0
    ],
    [
@@ -7630,6 +7638,10 @@
     5.0
    ],
    [
+    "can-suki",
+    5.0
+   ],
+   [
     "cana-susanna",
     5.0
    ],
@@ -9416,6 +9428,10 @@
    ],
    [
     "can-chloe",
+    5.0
+   ],
+   [
+    "can-suki",
     5.0
    ],
    [
@@ -16961,6 +16977,10 @@
    [
     "can-elsa",
     1.5
+   ],
+   [
+    "can-suki",
+    2.0
    ],
    [
     "can-verde",
@@ -26154,6 +26174,10 @@
     3.0
    ],
    [
+    "can-suki",
+    3.0
+   ],
+   [
     "villa-lumara",
     3.0
    ],
@@ -29252,6 +29276,10 @@
     4.0
    ],
    [
+    "can-suki",
+    4.0
+   ],
+   [
     "can-agustin",
     5.0
    ],
@@ -31967,6 +31995,10 @@
     1.5
    ],
    [
+    "can-suki",
+    2.0
+   ],
+   [
     "can-verde",
     2.0
    ],
@@ -33338,8 +33370,8 @@
   "bedrooms": 5,
   "bathrooms": 5,
   "sleeps": 10,
-  "price_from": 13200,
-  "price_to": 22721,
+  "price_from": 16500,
+  "price_to": 25245,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -33620,9 +33652,9 @@
   "lng": 1.4452,
   "v_id": 816,
   "v_uuid": "8f090aca-ab07-4e48-b81b-af92d89bac4d",
-  "nightly_from": 1886,
-  "nightly_to": 3246,
-  "rate_rows": 9,
+  "nightly_from": 2358,
+  "nightly_to": 3607,
+  "rate_rows": 4,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -34037,6 +34069,10 @@
    [
     "villa-brielle",
     3.0
+   ],
+   [
+    "can-suki",
+    3.5
    ],
    [
     "la-perla-escondida",
@@ -35279,6 +35315,10 @@
    ],
    [
     "can-senna",
+    4.5
+   ],
+   [
+    "can-suki",
     4.5
    ],
    [
@@ -37087,6 +37127,10 @@
     4.0
    ],
    [
+    "can-suki",
+    4.0
+   ],
+   [
     "villa-charo",
     4.0
    ],
@@ -37404,6 +37448,10 @@
    ],
    [
     "can-sandra",
+    3.5
+   ],
+   [
+    "can-suki",
     3.5
    ],
    [
@@ -38611,6 +38659,10 @@
     4.0
    ],
    [
+    "can-suki",
+    4.0
+   ],
+   [
     "villa-charo",
     4.0
    ],
@@ -39635,6 +39687,10 @@
    [
     "villa-hebe",
     4.5
+   ],
+   [
+    "can-suki",
+    5.0
    ]
   ],
   "images": [
@@ -41082,6 +41138,10 @@
    [
     "villa-solvista",
     1.5
+   ],
+   [
+    "can-suki",
+    2.0
    ],
    [
     "can-verde",
@@ -44969,6 +45029,10 @@
    ],
    [
     "can-chloe",
+    4.5
+   ],
+   [
+    "can-suki",
     4.5
    ],
    [
@@ -66953,6 +67017,10 @@
     5.0
    ],
    [
+    "can-suki",
+    5.0
+   ],
+   [
     "can-tehani",
     5.0
    ],
@@ -71023,6 +71091,10 @@
     2.0
    ],
    [
+    "can-suki",
+    2.5
+   ],
+   [
     "can-ariel",
     3.0
    ],
@@ -73285,6 +73357,10 @@
    ],
    [
     "can-agustin",
+    2.5
+   ],
+   [
+    "can-suki",
     2.5
    ],
    [
@@ -78960,8 +79036,8 @@
   "bedrooms": 5,
   "bathrooms": 4,
   "sleeps": 7,
-  "price_from": 3300,
-  "price_to": 8800,
+  "price_from": 3190,
+  "price_to": 7920,
   "price_on_request": false,
   "min_nights": 3,
   "short_stays": true,
@@ -79066,8 +79142,8 @@
   "lng": 1.30788,
   "v_id": 1364,
   "v_uuid": "097a432b-303e-40d1-8576-44b7ff9c9921",
-  "nightly_from": 472,
-  "nightly_to": 5380,
+  "nightly_from": 456,
+  "nightly_to": 1132,
   "rate_rows": 10,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
@@ -79086,6 +79162,10 @@
    [
     "villa-lumara",
     0.5
+   ],
+   [
+    "can-suki",
+    2.0
    ],
    [
     "can-agustin",
@@ -80753,6 +80833,10 @@
    ],
    [
     "can-ellie",
+    3.5
+   ],
+   [
+    "can-suki",
     3.5
    ],
    [
@@ -83511,6 +83595,10 @@
     4.5
    ],
    [
+    "can-suki",
+    4.5
+   ],
+   [
     "villa-esther-grande",
     4.5
    ],
@@ -84050,6 +84138,263 @@
   "image": "/assets/villas/can-scarlett/01-800.webp",
   "image_large": "/assets/villas/can-scarlett/01-1400.webp",
   "image_colour": "#919eac"
+ },
+ {
+  "slug": "can-suki",
+  "name": "Can Suki",
+  "tagline": "Quiet Campo surroundings",
+  "summary": "Welcome to Can Suki, an extraordinary villa strategically located near the captivating attractions of San Antonio and the stunning Bay. Nestled within 6000 square meters of private land, this villa offers a delightful…",
+  "description": [
+   "Welcome to Can Suki, an extraordinary villa strategically located near the captivating attractions of San Antonio and the stunning Bay. Nestled within 6000 square meters of private land, this villa offers a delightful combination of inviting outdoor spaces and tastefully designed interiors, making it the perfect sanctuary for families and groups alike. With amenities such as WiFi, air conditioning in the bedrooms, a private pool, a BBQ area, a well-equipped kitchen, and a spacious lounge, Villa Susan exceeds expectations, providing everything you need and more for an unforgettable stay here in Ibiza.",
+   "To ensure affordability in renting this remarkable villa, a small supplement is requested for the use of air conditioning.",
+   "As you step inside the villa, you'll be greeted by the grandeur of the open plan living room and dining area, boasting ample seating and a flat-screen TV with UK channels—ideal for retreating from the midday sun and indulging in relaxation. Two generously sized bedrooms are accessible from a small hallway, offering plenty of wardrobe space. Between these rooms, you'll find a modern shower room with a toilet and sink. The expansive master suite, accessed through a separate entrance, features an en-suite bathroom complete with a bath, shower, toilet, and sink, along with abundant storage options. Lastly, the dining area seamlessly connects to the kitchen, which is fully equipped with a fridge/freezer, microwave, kettle, toaster, and all the essentials for a comfortable stay.",
+   "Moving to the outside area, the villa is embraced by 6000 square meters of private land, ensuring utmost privacy without any neighbouring properties overlooking your retreat. A marvellous paved terrace leads to the inviting pool, where sun worshippers can bask in the sun's rays throughout the day. The pool itself is generously sized to accommodate all guests, while providing captivating views of San Antonio and the enchanting sunset coast. An exceptional outdoor dining area, complemented by a BBQ area, is conveniently located by the poolside, encouraging delightful al fresco experiences. Ample parking is available for those who wish to rent mopeds or cars, making exploration and transportation hassle-free.",
+   "Experience the sheer splendour of Can Suki, a remarkable villa that harmonizes comfort, style, and an ideal location to make your stay in Ibiza truly unforgettable."
+  ],
+  "area": "San Antonio",
+  "area_key": "San Antonio",
+  "region": "san-antonio",
+  "region_name": "San Antonio",
+  "district": "San Antonio de Portmany",
+  "country": "Spain",
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sleeps": 6,
+  "price_from": 1980,
+  "price_to": 5390,
+  "price_on_request": false,
+  "min_nights": 3,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 200,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ET0621E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Air Conditioning",
+   "BBQ",
+   "Country View",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Sunloungers",
+   "Eco Tax on arrival 2.20€ per day per adult over 15"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "TV - Satellite",
+     "Wifi"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Country View",
+     "Hire Car Recommended"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Eco Tax on arrival 2.20€ per day per adult over 15"
+    ]
+   }
+  ],
+  "audience": [
+   "Families",
+   "Friends",
+   "Honeymoon"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Exterior  (1).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/1-extra-0-Villa Susan Ibiza (22).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/4-extra-3-Villa Susan Ibiza (4).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/9-extra-8-Villa Susan Ibiza (9).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/10-extra-9-Villa Susan Ibiza (10).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/11-extra-10-Villa Susan Ibiza (11).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/12-extra-11-Villa Susan Ibiza (12).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/16-extra-15-Villa Susan Ibiza (17).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/17-extra-16-Villa Susan Ibiza (18).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/18-extra-17-Villa Susan Ibiza (19).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Exterior  (2).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Exterior  (3).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Exterior  (4).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Exterior  (5).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (1).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (2).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (3).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (5).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (6).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (7).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/1368/villa_images/Villa Susan Ibiza  (8).jpg"
+  ],
+  "lat": 38.96063,
+  "lng": 1.32058,
+  "v_id": 1368,
+  "v_uuid": "4d95ee96-38e2-46d9-a469-23fc9ff6c3f9",
+  "nightly_from": 283,
+  "nightly_to": 770,
+  "rate_rows": 14,
+  "real_bedrooms": 3,
+  "real_bathrooms": 2,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ET0621E",
+   "register_licence": "ET0621E",
+   "register_places": 6,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA SUSAN",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-agustin",
+    2.0
+   ],
+   [
+    "can-carva",
+    2.0
+   ],
+   [
+    "villa-buena-ibiza",
+    2.0
+   ],
+   [
+    "villa-eliana",
+    2.0
+   ],
+   [
+    "villa-hebe",
+    2.5
+   ],
+   [
+    "villa-lumara",
+    2.5
+   ],
+   [
+    "villa-solvista",
+    3.0
+   ],
+   [
+    "can-cenote",
+    3.5
+   ],
+   [
+    "can-elsa",
+    3.5
+   ],
+   [
+    "can-verde",
+    3.5
+   ],
+   [
+    "can-harley",
+    4.0
+   ],
+   [
+    "can-timo",
+    4.0
+   ],
+   [
+    "casa-maxi",
+    4.0
+   ],
+   [
+    "can-mistique",
+    4.5
+   ],
+   [
+    "can-olivander",
+    4.5
+   ],
+   [
+    "villa-jaja",
+    4.5
+   ],
+   [
+    "can-ariel",
+    5.0
+   ],
+   [
+    "can-arte",
+    5.0
+   ],
+   [
+    "can-paloma",
+    5.0
+   ],
+   [
+    "can-sandra",
+    5.0
+   ],
+   [
+    "puesta-del-sol",
+    5.0
+   ],
+   [
+    "villa-cara",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-suki/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6f8987"
+   },
+   {
+    "base": "villas/can-suki/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#828588"
+   },
+   {
+    "base": "villas/can-suki/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7f8a85"
+   },
+   {
+    "base": "villas/can-suki/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#cbc6c4"
+   },
+   {
+    "base": "villas/can-suki/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#baa7a8"
+   },
+   {
+    "base": "villas/can-suki/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#a1958f"
+   }
+  ],
+  "image": "/assets/villas/can-suki/01-800.webp",
+  "image_large": "/assets/villas/can-suki/01-1400.webp",
+  "image_colour": "#6f8987"
  },
  {
   "slug": "cana-gotas",
@@ -88808,7 +89153,7 @@
   "v_uuid": "dead4e39-fd34-4cf4-86f8-205004678193",
   "nightly_from": 2200,
   "nightly_to": 3080,
-  "rate_rows": 9,
+  "rate_rows": 7,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {

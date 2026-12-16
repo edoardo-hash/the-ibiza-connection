@@ -993,6 +993,19 @@
     "Shown for 10 guests; the register allows 8 places"
    ]
   },
+  "4d95ee96-38e2-46d9-a469-23fc9ff6c3f9": {
+   "name": "Can Suki",
+   "slug": "can-suki",
+   "status": "verified",
+   "ok": true,
+   "licence": "ET0621E",
+   "register_licence": "ET0621E",
+   "register_places": 6,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA SUSAN",
+   "issues": []
+  },
   "e9de14fc-9c93-46ca-a7e5-6584885bb149": {
    "name": "Can Tehani",
    "slug": "can-tehani",
@@ -3313,7 +3326,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 244
+  "verified": 245
  },
  "hidden": [],
  "flagged": [
