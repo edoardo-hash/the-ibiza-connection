@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-16",
+ "checked_on": "2026-12-17",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -78,19 +78,6 @@
    "register_municipality": "SANTA EULARIA DES RIU",
    "register": "habitatges-turistics",
    "register_name": "CAN RIBES",
-   "issues": []
-  },
-  "4f976bc3-e520-4789-b94d-1e699cfce86b": {
-   "name": "Can Anna Grande",
-   "slug": "can-anna-grande",
-   "status": "verified",
-   "ok": true,
-   "licence": "AG-0037-EIF",
-   "register_licence": "AG0037EIF",
-   "register_places": 22,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "turisme-rural",
-   "register_name": "CAN SKYE",
    "issues": []
   },
   "06adba92-625f-41d6-90a2-1a9629379fd7": {
@@ -228,6 +215,19 @@
    "issues": [
     "Shown for 12 guests; the register allows 10 places"
    ]
+  },
+  "9293ab5e-220d-4eb2-85d1-64046b0e8acd": {
+   "name": "Can Best",
+   "slug": "can-best",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV1571E",
+   "register_licence": "ETV1571E",
+   "register_places": 11,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA BESO",
+   "issues": []
   },
   "c62be673-a4ef-465b-9426-6bc68d51ffbc": {
    "name": "Can Beth",
@@ -854,6 +854,19 @@
     "Shown for 8 guests; the register allows 6 places"
    ]
   },
+  "f938f4e5-7119-45d5-9d91-fb77504205eb": {
+   "name": "Can Sa Fai",
+   "slug": "can-sa-fai",
+   "status": "verified",
+   "ok": true,
+   "licence": "ET 0315E",
+   "register_licence": "ET0315E",
+   "register_places": 7,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA SOFIA",
+   "issues": []
+  },
   "a83f428c-54b1-4b95-aaa0-2f9479142a69": {
    "name": "Can Sage",
    "slug": "can-sage",
@@ -991,6 +1004,21 @@
    "issues": [
     "Number 1049 is correct, but IMpulse has 'ETV-1049-E8' and the register has ETV1049E",
     "Shown for 10 guests; the register allows 8 places"
+   ]
+  },
+  "d6f43588-4260-43b5-a899-1e4dbf9f74d0": {
+   "name": "Can Sol",
+   "slug": "can-sol",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV2121E",
+   "register_licence": "ETV2121E",
+   "register_places": 9,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA SUNSET",
+   "issues": [
+    "Shown for 10 guests; the register allows 9 places"
    ]
   },
   "4d95ee96-38e2-46d9-a469-23fc9ff6c3f9": {
@@ -1204,6 +1232,21 @@
    "register": "habitatges-turistics",
    "register_name": "CASA MONIQUE",
    "issues": []
+  },
+  "20706600-89ed-4f17-8430-fcb883be2e23": {
+   "name": "Casa Pine",
+   "slug": "casa-pine",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV 1591 E",
+   "register_licence": "ETV1591E",
+   "register_places": 8,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA EVIE",
+   "issues": [
+    "Shown for 9 guests; the register allows 8 places"
+   ]
   },
   "c04544dd-cd56-4f1f-a015-b79a72891d1f": {
    "name": "Casa Roma",
@@ -1706,6 +1749,19 @@
    "register_name": "CASA ATLANTIS",
    "issues": []
   },
+  "ce5f15c7-82cf-4b4c-8eae-ef92bcff2823": {
+   "name": "Villa Bellamina",
+   "slug": "villa-bellamina",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV1780E",
+   "register_licence": "ETV1780E",
+   "register_places": 8,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "CAN FONT",
+   "issues": []
+  },
   "c0566c88-b29b-48bb-a430-ddee6bddb45e": {
    "name": "Villa Bless",
    "slug": "villa-bless",
@@ -2005,6 +2061,19 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "CAN PARADISO",
+   "issues": []
+  },
+  "2c7a3c5c-3f09-45b4-97c0-87fdf480f840": {
+   "name": "Villa Douglas",
+   "slug": "villa-douglas",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV1572E",
+   "register_licence": "ETV1572E",
+   "register_places": 4,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "SA BARDA",
    "issues": []
   },
   "7af4b734-c7c6-419b-9cb8-2989475f7f08": {
@@ -2446,6 +2515,19 @@
    "register_municipality": "SANTA EULARIA DES RIU",
    "register": "habitatges-turistics",
    "register_name": "CA NA MESTRA",
+   "issues": []
+  },
+  "fed5a5a2-40c8-4d1e-8b22-07e94d483588": {
+   "name": "Villa Livia",
+   "slug": "villa-livia",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1221-E",
+   "register_licence": "ETV1221E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA JULIETA",
    "issues": []
   },
   "dead4e39-fd34-4cf4-86f8-205004678193": {
@@ -2915,6 +2997,19 @@
    "register_name": "CAN ALEXA",
    "issues": []
   },
+  "2f684bf7-b21b-435f-8ab2-e993c703b143": {
+   "name": "Villa Pins",
+   "slug": "villa-pins",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1345-E",
+   "register_licence": "ETV1345E",
+   "register_places": 10,
+   "register_municipality": "SANT ANTONI DE PORTMANY",
+   "register": "habitatges-turistics",
+   "register_name": "LA CABAÑA",
+   "issues": []
+  },
   "1c83427b-86c4-47e9-ae65-b7cdcf729bfd": {
    "name": "Villa Porroig Relax",
    "slug": "villa-porroig-relax",
@@ -3004,6 +3099,19 @@
    "register_municipality": "SANTA EULARIA DES RIU",
    "register": "habitatges-turistics",
    "register_name": "CAN PEP PUJOL",
+   "issues": []
+  },
+  "ac557f11-77d4-456c-9ee7-98b3f96e0fc4": {
+   "name": "Villa Samy",
+   "slug": "villa-samy",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1222-E",
+   "register_licence": "ETV1222E",
+   "register_places": 10,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA ROMEO",
    "issues": []
   },
   "1ea685a6-382a-4067-926e-5159a35a11d3": {
@@ -3326,7 +3434,7 @@
  "counts": {
   "format_differs": 3,
   "not_in_register": 1,
-  "verified": 245
+  "verified": 253
  },
  "hidden": [],
  "flagged": [
@@ -3344,8 +3452,10 @@
   "Can Sahara - Grande",
   "Can Senna",
   "Can Sip",
+  "Can Sol",
   "Can Tehani",
   "Casa Maxi",
+  "Casa Pine",
   "Casa Yolanda 1",
   "Casa Yolanda 2",
   "Es Palauet Apartment",
