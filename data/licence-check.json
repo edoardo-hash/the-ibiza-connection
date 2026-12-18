@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-17",
+ "checked_on": "2026-12-18",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -1612,22 +1612,6 @@
    "register_name": "CANA VENTURA",
    "issues": []
   },
-  "1650ab84-7b7c-4b88-88c6-b7ac2cc77a16": {
-   "name": "Villa Amaris",
-   "slug": "villa-amaris",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1793-E",
-   "register_licence": "ETV1793E",
-   "register_places": 8,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA INFINITY",
-   "issues": [
-    "Shown for 12 guests; the register allows 8 places",
-    "Villa Amaris + Villa Hailey share licence ETV1793E: 20 guests shown together, the register allows 8 places"
-   ]
-  },
   "eca65e40-b221-432e-85f7-6a331bd0d962": {
    "name": "Villa Amaya",
    "slug": "villa-amaya",
@@ -2245,9 +2229,7 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "VILLA INFINITY",
-   "issues": [
-    "Villa Amaris + Villa Hailey share licence ETV1793E: 20 guests shown together, the register allows 8 places"
-   ]
+   "issues": []
   },
   "baef5895-0bbc-4685-af11-b9db2c0fe74c": {
    "name": "Villa Haisley",
@@ -2568,21 +2550,6 @@
    "register": "habitatges-turistics",
    "register_name": "CASA OMNIA",
    "issues": []
-  },
-  "d42d2d6a-0eaa-4973-ae94-728100b0f149": {
-   "name": "Villa Lumara",
-   "slug": "villa-lumara",
-   "status": "format_differs",
-   "ok": true,
-   "licence": "ET-0471-E4",
-   "register_licence": "ET0471E",
-   "register_places": 8,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "AVILA 20",
-   "issues": [
-    "Number 0471 is correct, but IMpulse has 'ET-0471-E4' and the register has ET0471E"
-   ]
   },
   "df6dcd0a-ac42-4a28-abe9-36e45f169c5e": {
    "name": "Villa Lydia",
@@ -3432,9 +3399,9 @@
   }
  },
  "counts": {
-  "format_differs": 3,
+  "format_differs": 2,
   "not_in_register": 1,
-  "verified": 253
+  "verified": 252
  },
  "hidden": [],
  "flagged": [
@@ -3462,17 +3429,14 @@
   "Es Palauet Duplex",
   "Finca Utopia Xarraca",
   "La Flaca",
-  "Villa Amaris",
   "Villa Apia",
   "Villa Auren",
   "Villa Buena Ibiza",
   "Villa Fico",
-  "Villa Hailey",
   "Villa Ingrid",
   "Villa Jesus",
   "Villa Jesus for-four",
   "Villa Larish",
-  "Villa Lumara",
   "Villa Meghan",
   "Villa Meghan Deluxe",
   "Villa Meghan Grande",
