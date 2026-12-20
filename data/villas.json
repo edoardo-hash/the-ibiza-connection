@@ -3862,7 +3862,7 @@
   "v_uuid": "a1166e7b-39f2-4d88-afb7-a54883b91e41",
   "nightly_from": 2483,
   "nightly_to": 4950,
-  "rate_rows": 14,
+  "rate_rows": 13,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -4823,8 +4823,8 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ET-0819-E",
   "dcc": false,
-  "api_switch_on": true,
-  "unpublished_on": null,
+  "api_switch_on": false,
+  "unpublished_on": "2026-12-20",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -7910,7 +7910,7 @@
   "license": "ET-0445-E",
   "dcc": true,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-19",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -17690,7 +17690,7 @@
   "v_uuid": "baef5895-0bbc-4685-af11-b9db2c0fe74c",
   "nightly_from": 1100,
   "nightly_to": 2602,
-  "rate_rows": 20,
+  "rate_rows": 19,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -20528,7 +20528,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1353-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Views to Formentera",
@@ -28846,7 +28846,7 @@
   "v_uuid": "a9504ecd-6331-4a28-ad7d-d594a0cdb48d",
   "nightly_from": 1100,
   "nightly_to": 1980,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -32223,9 +32223,9 @@
   "lng": 1.59203,
   "v_id": 195,
   "v_uuid": "58bcde38-3683-46a6-a729-dc35d11b356c",
-  "nightly_from": 928,
+  "nightly_from": 1100,
   "nightly_to": 2109,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -33926,7 +33926,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1947-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -35173,8 +35173,8 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV1941E",
   "dcc": false,
-  "api_switch_on": false,
-  "unpublished_on": "2026-12-19",
+  "api_switch_on": true,
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -36301,7 +36301,7 @@
   "v_uuid": "2362c75a-ea34-418d-893a-47d6bb33aabc",
   "nightly_from": 990,
   "nightly_to": 19800,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -45723,7 +45723,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-2306-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -46125,7 +46125,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1660-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -51211,7 +51211,7 @@
   "v_uuid": "234fca47-4bbf-48cf-93a7-1b3a4af4c6b3",
   "nightly_from": 3572,
   "nightly_to": 45000,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -52889,7 +52889,7 @@
   "v_uuid": "82984d73-e0a5-40aa-8a0d-1d21b42adc98",
   "nightly_from": 1981,
   "nightly_to": 5186,
-  "rate_rows": 25,
+  "rate_rows": 24,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -56653,7 +56653,7 @@
   "check_in_days": "Strictly Saturday-Saturday",
   "license": "ETV-1946-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
@@ -67776,7 +67776,7 @@
   "check_in_days": "Flexible check in days",
   "license": "ETV-1372-E",
   "dcc": false,
-  "api_switch_on": false,
+  "api_switch_on": true,
   "unpublished_on": null,
   "amenities": [
    "Garden",
@@ -76277,7 +76277,7 @@
   "v_uuid": "76459e7c-6003-4286-9da2-0dff87c98258",
   "nightly_from": 1346,
   "nightly_to": 4416,
-  "rate_rows": 22,
+  "rate_rows": 21,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -81249,9 +81249,9 @@
   "lng": 1.36974,
   "v_id": 436,
   "v_uuid": "f41d4fa1-8184-4029-b2eb-707c32d446fc",
-  "nightly_from": 1886,
+  "nightly_from": 1949,
   "nightly_to": 4872,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 10,
   "real_bathrooms": 9,
   "licence_check": {
@@ -96405,9 +96405,9 @@
   "lng": 1.44331,
   "v_id": 1206,
   "v_uuid": "4860681e-26f3-41ee-b5c3-b411271a35ae",
-  "nightly_from": 311,
+  "nightly_from": 315,
   "nightly_to": 715,
-  "rate_rows": 15,
+  "rate_rows": 14,
   "real_bedrooms": 2,
   "real_bathrooms": 2,
   "licence_check": {
