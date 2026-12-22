@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-21",
+ "checked_on": "2026-12-22",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -1412,6 +1412,19 @@
    "register_name": "CAN BUFI",
    "issues": []
   },
+  "d318173f-e5f0-40bc-8bf0-9cf84d0fdb61": {
+   "name": "Finca Milena",
+   "slug": "finca-milena",
+   "status": "verified",
+   "ok": true,
+   "licence": "ET-0573-E",
+   "register_licence": "ET0573E",
+   "register_places": 4,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CAN FONT",
+   "issues": []
+  },
   "f5526abb-9f3c-4275-aed6-5ebfe57056e4": {
    "name": "Finca Sabariz",
    "slug": "finca-sabariz",
@@ -1928,6 +1941,19 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "CAN VICENT DE SA MATA",
+   "issues": []
+  },
+  "2dbec9dc-ded5-4e2f-a6ab-eacf4f492d88": {
+   "name": "Villa Centelleo",
+   "slug": "villa-centelleo",
+   "status": "verified",
+   "ok": true,
+   "licence": "ET-1101-E",
+   "register_licence": "ET1101E",
+   "register_places": 12,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA CENTELLEO",
    "issues": []
   },
   "5fc23eb8-abeb-402d-b658-8502d2604f39": {
@@ -3174,6 +3200,19 @@
     "Shown for 10 guests; the register allows 8 places"
    ]
   },
+  "5a8d555c-42b6-4b05-b182-98d7ca5e3d42": {
+   "name": "Villa Sway",
+   "slug": "villa-sway",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1163-E",
+   "register_licence": "ETV-1163-E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CASA REYET",
+   "issues": []
+  },
   "05cbe639-a6e3-457d-abef-e4fa515f6541": {
    "name": "Villa Sylvia",
    "slug": "villa-sylvia",
@@ -3401,7 +3440,7 @@
  "counts": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 252
+  "verified": 255
  },
  "hidden": [],
  "flagged": [
