@@ -3009,10 +3009,6 @@
     3.0
    ],
    [
-    "villa-ceres",
-    3.0
-   ],
-   [
     "villa-jeanette",
     3.0
    ],
@@ -3946,10 +3942,6 @@
     2.5
    ],
    [
-    "villa-ceres",
-    2.5
-   ],
-   [
     "villa-margo",
     2.5
    ],
@@ -4723,6 +4715,10 @@
    [
     "villa-trevi",
     3.0
+   ],
+   [
+    "can-susa",
+    3.5
    ],
    [
     "cana-celeste",
@@ -5686,6 +5682,10 @@
     1.0
    ],
    [
+    "villa-azura",
+    1.0
+   ],
+   [
     "villa-dalt-view",
     1.0
    ],
@@ -6635,10 +6635,6 @@
     5.0
    ],
    [
-    "villa-ceres",
-    5.0
-   ],
-   [
     "villa-charlotte",
     5.0
    ],
@@ -7405,6 +7401,10 @@
     5.0
    ],
    [
+    "can-zen",
+    5.0
+   ],
+   [
     "cana-susanna",
     5.0
    ],
@@ -7743,10 +7743,6 @@
    ],
    [
     "casa-roma",
-    1.0
-   ],
-   [
-    "villa-ceres",
     1.0
    ],
    [
@@ -8204,10 +8200,6 @@
    ],
    [
     "casa-roma",
-    1.0
-   ],
-   [
-    "villa-ceres",
     1.0
    ],
    [
@@ -8719,10 +8711,6 @@
     4.0
    ],
    [
-    "villa-ceres",
-    4.0
-   ],
-   [
     "villa-dama",
     4.0
    ],
@@ -9127,6 +9115,10 @@
    ],
    [
     "can-verde",
+    3.5
+   ],
+   [
+    "can-zen",
     3.5
    ],
    [
@@ -10116,10 +10108,6 @@
     4.5
    ],
    [
-    "villa-ceres",
-    4.5
-   ],
-   [
     "villa-evelyn",
     4.5
    ],
@@ -10891,6 +10879,336 @@
   "image_colour": "#738c84"
  },
  {
+  "slug": "can-zen",
+  "name": "Can Zen",
+  "tagline": "Stunning villa in a gated community",
+  "summary": "Situated in one of Ibiza’s most sought-after locations near Cala Conta, Can Zen is an exceptional contemporary villa that effortlessly combines sophisticated design with the island’s natural beauty. Boasting…",
+  "description": [
+   "Situated in one of Ibiza’s most sought-after locations near Cala Conta, Can Zen is an exceptional contemporary villa that effortlessly combines sophisticated design with the island’s natural beauty. Boasting breathtaking panoramic sea views and spectacular sunsets, this exclusive retreat offers the perfect balance of luxury, privacy and tranquillity.",
+   "Beautifully designed interiors feature elegant furnishings, refined finishes and light-filled living spaces that seamlessly connect with the outdoors. Expansive terraces, a stunning infinity pool and beautifully landscaped gardens create an idyllic setting for relaxing in the Mediterranean sunshine, entertaining friends or enjoying alfresco dining as the sun sets over the sea.",
+   "Set within an exclusive gated community with 24-hour security, Can Zen offers complete privacy and peace of mind. Guests also benefit from exclusive access to the community’s private wellness centre, available 24 hours a day.",
+   "Perfect for families and groups of friends seeking an elevated Ibiza experience, Can Zen is a sophisticated sanctuary where contemporary elegance meets effortless Mediterranean living."
+  ],
+  "area": "Cala Conta",
+  "area_key": "Cala Conta",
+  "region": "san-jose",
+  "region_name": "San José",
+  "district": "San Jose de Sa Talaia",
+  "country": "Spain",
+  "bedrooms": 6,
+  "bathrooms": 6,
+  "sleeps": 12,
+  "price_from": 11000,
+  "price_to": 26400,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "4 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ETV-2619-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Al Fresco Dining",
+   "BBQ",
+   "Cinema Room",
+   "Music System",
+   "Wifi",
+   "Safety Box",
+   "Sunloungers",
+   "Sea View",
+   "Gated Community",
+   "Central Heating",
+   "Lawn Area",
+   "Fully fitted kitchen",
+   "Infinity pool",
+   "Indoor Jacuzzi",
+   "Sunset View",
+   "Live in Staff",
+   "CCTV",
+   "Football Pitch",
+   "Elevator"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Sunloungers",
+     "Lawn Area",
+     "Infinity pool"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Cinema Room",
+     "Music System",
+     "Wifi",
+     "Safety Box",
+     "Central Heating",
+     "Fully fitted kitchen"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Sea View",
+     "Sunset View",
+     "CCTV"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Gated Community",
+     "Indoor Jacuzzi",
+     "Live in Staff",
+     "Football Pitch",
+     "Elevator"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_004.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_007.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_005.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_069.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_059.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_006.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_015.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_016.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_001 (1).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_012.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_013.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_014.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_060.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_017.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_018.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_019.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_020.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_021.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_023.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_025.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_026.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_027.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_028.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_029.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_030.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_031.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_032.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_033.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_034.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_046.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_043.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_050.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_056.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_057.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_058.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_052.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_035.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_047.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_048.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_049.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_040.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_054.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_041.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_042.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_038.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_037.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_036.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_051.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_039.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_053.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_055.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_061.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_062.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_063.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_064.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_065.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_066.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_067.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/18358/villa_images/Casa Zela_011.jpg"
+  ],
+  "lat": 38.96562,
+  "lng": 1.23149,
+  "v_id": 18358,
+  "v_uuid": "f8d0ba6f-2a73-4014-a6ec-eb58288f3c23",
+  "nightly_from": 1572,
+  "nightly_to": 3772,
+  "rate_rows": 10,
+  "real_bedrooms": 6,
+  "real_bathrooms": 6,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-2619-E",
+   "register_licence": "ETV2619E",
+   "register_places": 12,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA ZELA",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-elyza",
+    0.5
+   ],
+   [
+    "los-pinos",
+    0.5
+   ],
+   [
+    "villa-cala-blu",
+    0.5
+   ],
+   [
+    "villa-terra",
+    0.5
+   ],
+   [
+    "vista-conta",
+    0.5
+   ],
+   [
+    "serene-sanctuary",
+    1.0
+   ],
+   [
+    "villa-bless",
+    1.5
+   ],
+   [
+    "villa-marita",
+    1.5
+   ],
+   [
+    "villa-vivian",
+    1.5
+   ],
+   [
+    "can-melanie",
+    2.0
+   ],
+   [
+    "villa-lydia",
+    2.0
+   ],
+   [
+    "villa-riviera",
+    2.0
+   ],
+   [
+    "villa-monica",
+    2.5
+   ],
+   [
+    "villa-violetta",
+    2.5
+   ],
+   [
+    "can-sandra",
+    3.5
+   ],
+   [
+    "villa-cala-tarida-pueblo",
+    3.5
+   ],
+   [
+    "can-chloe",
+    4.0
+   ],
+   [
+    "villa-haisley",
+    4.0
+   ],
+   [
+    "villa-ivy",
+    4.0
+   ],
+   [
+    "villa-sylvia",
+    4.0
+   ],
+   [
+    "can-beth",
+    4.5
+   ],
+   [
+    "can-sol",
+    4.5
+   ],
+   [
+    "villa-brielle",
+    4.5
+   ],
+   [
+    "can-paloma",
+    5.0
+   ],
+   [
+    "cana-susanna",
+    5.0
+   ],
+   [
+    "villa-katherine",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-zen/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#627b75"
+   },
+   {
+    "base": "villas/can-zen/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#6a848c"
+   },
+   {
+    "base": "villas/can-zen/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#727879"
+   },
+   {
+    "base": "villas/can-zen/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#9e6e44"
+   },
+   {
+    "base": "villas/can-zen/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#687359"
+   },
+   {
+    "base": "villas/can-zen/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#536970"
+   }
+  ],
+  "image": "/assets/villas/can-zen/01-800.webp",
+  "image_large": "/assets/villas/can-zen/01-1400.webp",
+  "image_colour": "#627b75"
+ },
+ {
   "slug": "cana-serena",
   "name": "Cana Serena",
   "tagline": "Comfortable home in a private urbanisation",
@@ -11246,6 +11564,10 @@
    ],
    [
     "villa-ashley",
+    3.5
+   ],
+   [
+    "villa-azura",
     3.5
    ],
    [
@@ -12713,6 +13035,10 @@
     4.5
    ],
    [
+    "villa-azura",
+    4.5
+   ],
+   [
     "villa-claudette",
     4.5
    ],
@@ -13404,6 +13730,10 @@
     0.5
    ],
    [
+    "villa-azura",
+    0.5
+   ],
+   [
     "villa-capo",
     0.5
    ],
@@ -14023,6 +14353,10 @@
     2.0
    ],
    [
+    "villa-azura",
+    2.0
+   ],
+   [
     "villa-ibiza-bay",
     2.0
    ],
@@ -14328,7 +14662,7 @@
   "v_uuid": "eca65e40-b221-432e-85f7-6a331bd0d962",
   "nightly_from": 1586,
   "nightly_to": 3496,
-  "rate_rows": 11,
+  "rate_rows": 13,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -14851,6 +15185,10 @@
     4.5
    ],
    [
+    "can-zen",
+    4.5
+   ],
+   [
     "villa-bless",
     4.5
    ],
@@ -14975,7 +15313,7 @@
   "license": "ETV-1791-E",
   "dcc": true,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-23",
   "amenities": [
    "Garden",
    "Air Conditioning",
@@ -15755,10 +16093,6 @@
     4.5
    ],
    [
-    "villa-ceres",
-    4.5
-   ],
-   [
     "villa-evelyn",
     4.5
    ],
@@ -16443,6 +16777,10 @@
    ],
    [
     "villa-alyssa",
+    1.0
+   ],
+   [
+    "villa-azura",
     1.0
    ],
    [
@@ -17289,10 +17627,6 @@
    ],
    [
     "casa-roma",
-    3.5
-   ],
-   [
-    "villa-ceres",
     3.5
    ],
    [
@@ -18377,6 +18711,10 @@
     4.0
    ],
    [
+    "can-zen",
+    4.0
+   ],
+   [
     "lovella",
     4.0
    ],
@@ -18767,6 +19105,10 @@
    ],
    [
     "villa-ashley",
+    2.0
+   ],
+   [
+    "villa-azura",
     2.0
    ],
    [
@@ -19252,6 +19594,10 @@
     4.0
    ],
    [
+    "can-zen",
+    4.0
+   ],
+   [
     "villa-diso",
     4.0
    ],
@@ -19619,6 +19965,10 @@
    ],
    [
     "can-senna",
+    5.0
+   ],
+   [
+    "can-zen",
     5.0
    ],
    [
@@ -20293,6 +20643,10 @@
     4.0
    ],
    [
+    "can-susa",
+    4.5
+   ],
+   [
     "casa-alhena",
     4.5
    ],
@@ -20531,6 +20885,10 @@
    ],
    [
     "can-elyza",
+    2.0
+   ],
+   [
+    "can-zen",
     2.0
    ],
    [
@@ -20849,7 +21207,7 @@
   "v_uuid": "0e185320-b09f-4a24-abcc-fea8694eaa62",
   "nightly_from": 2358,
   "nightly_to": 4950,
-  "rate_rows": 17,
+  "rate_rows": 16,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -20978,10 +21336,6 @@
    ],
    [
     "casa-roma",
-    3.5
-   ],
-   [
-    "villa-ceres",
     3.5
    ],
    [
@@ -21482,10 +21836,6 @@
     4.0
    ],
    [
-    "villa-ceres",
-    4.0
-   ],
-   [
     "villa-paola",
     4.0
    ],
@@ -21962,10 +22312,6 @@
    ],
    [
     "can-sahara-grande",
-    4.0
-   ],
-   [
-    "villa-ceres",
     4.0
    ],
    [
@@ -22447,10 +22793,6 @@
    ],
    [
     "can-sahara-grande",
-    4.0
-   ],
-   [
-    "villa-ceres",
     4.0
    ],
    [
@@ -25021,6 +25363,10 @@
     2.0
    ],
    [
+    "can-zen",
+    2.0
+   ],
+   [
     "los-pinos",
     2.0
    ],
@@ -25861,6 +26207,10 @@
     4.0
    ],
    [
+    "can-susa",
+    4.5
+   ],
+   [
     "cielo-del-norte",
     4.5
    ],
@@ -26551,6 +26901,10 @@
     4.0
    ],
    [
+    "can-zen",
+    4.0
+   ],
+   [
     "villa-terra",
     4.0
    ],
@@ -26940,6 +27294,10 @@
    ],
    [
     "villa-allison",
+    3.0
+   ],
+   [
+    "villa-azura",
     3.0
    ],
    [
@@ -28176,6 +28534,10 @@
     1.5
    ],
    [
+    "can-zen",
+    1.5
+   ],
+   [
     "serene-sanctuary",
     1.5
    ],
@@ -28923,6 +29285,10 @@
    ],
    [
     "can-octavia",
+    4.0
+   ],
+   [
+    "can-susa",
     4.0
    ],
    [
@@ -29816,6 +30182,10 @@
     1.5
    ],
    [
+    "can-zen",
+    2.0
+   ],
+   [
     "los-pinos",
     2.0
    ],
@@ -30203,7 +30573,7 @@
   "v_uuid": "70a22162-ced1-4e7e-ad3e-7bab2ca75401",
   "nightly_from": 1415,
   "nightly_to": 12353,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -30736,6 +31106,10 @@
    ],
    [
     "can-sahara-grande",
+    5.0
+   ],
+   [
+    "villa-azura",
     5.0
    ],
    [
@@ -31423,6 +31797,10 @@
     1.5
    ],
    [
+    "can-zen",
+    1.5
+   ],
+   [
     "villa-bless",
     1.5
    ],
@@ -31817,6 +32195,10 @@
    ],
    [
     "can-octavia",
+    4.0
+   ],
+   [
+    "can-susa",
     4.0
    ],
    [
@@ -32926,6 +33308,10 @@
     4.0
    ],
    [
+    "can-susa",
+    4.0
+   ],
+   [
     "villa-niu-blau",
     4.5
    ],
@@ -33147,10 +33533,6 @@
    ],
    [
     "can-nik",
-    2.0
-   ],
-   [
-    "villa-ceres",
     2.0
    ],
    [
@@ -33623,6 +34005,10 @@
    ],
    [
     "can-paloma",
+    4.0
+   ],
+   [
+    "can-zen",
     4.0
    ],
    [
@@ -35994,6 +36380,10 @@
     0.5
    ],
    [
+    "villa-azura",
+    0.5
+   ],
+   [
     "villa-capo",
     0.5
    ],
@@ -37179,6 +37569,10 @@
     4.0
    ],
    [
+    "villa-azura",
+    4.0
+   ],
+   [
     "villa-claudette",
     4.0
    ],
@@ -37583,6 +37977,10 @@
    ],
    [
     "can-paloma",
+    4.5
+   ],
+   [
+    "can-zen",
     4.5
    ],
    [
@@ -39096,6 +39494,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-claudette",
     3.5
    ],
@@ -39702,10 +40104,6 @@
    "issues": []
   },
   "near": [
-   [
-    "villa-ceres",
-    0.5
-   ],
    [
     "can-sahara",
     1.0
@@ -40860,6 +41258,10 @@
     2.0
    ],
    [
+    "villa-azura",
+    2.0
+   ],
+   [
     "villa-claudette",
     2.0
    ],
@@ -41412,6 +41814,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-capo",
     3.5
    ],
@@ -41752,6 +42158,10 @@
    ],
    [
     "can-kali",
+    3.5
+   ],
+   [
+    "can-susa",
     3.5
    ],
    [
@@ -42521,6 +42931,10 @@
     5.0
    ],
    [
+    "villa-azura",
+    5.0
+   ],
+   [
     "villa-fico",
     5.0
    ],
@@ -43071,6 +43485,10 @@
    ],
    [
     "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
     0.5
    ],
    [
@@ -44312,6 +44730,10 @@
     4.0
    ],
    [
+    "villa-azura",
+    4.0
+   ],
+   [
     "villa-claudette",
     4.0
    ],
@@ -45209,10 +45631,6 @@
     3.5
    ],
    [
-    "villa-ceres",
-    3.5
-   ],
-   [
     "villa-jayden",
     3.5
    ],
@@ -45510,6 +45928,10 @@
    ],
    [
     "villa-alyssa",
+    2.0
+   ],
+   [
+    "villa-azura",
     2.0
    ],
    [
@@ -46326,10 +46748,6 @@
     3.0
    ],
    [
-    "villa-ceres",
-    3.0
-   ],
-   [
     "villa-loopa",
     3.0
    ],
@@ -47075,6 +47493,10 @@
    ],
    [
     "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
     0.5
    ],
    [
@@ -48383,6 +48805,10 @@
    [
     "villa-riviera",
     2.0
+   ],
+   [
+    "can-zen",
+    2.5
    ],
    [
     "los-pinos",
@@ -52158,10 +52584,6 @@
     4.5
    ],
    [
-    "villa-ceres",
-    4.5
-   ],
-   [
     "villa-maia",
     4.5
    ],
@@ -52547,6 +52969,10 @@
    ],
    [
     "villa-ashley",
+    2.0
+   ],
+   [
+    "villa-azura",
     2.0
    ],
    [
@@ -52936,6 +53362,10 @@
    ],
    [
     "villa-ashley",
+    2.0
+   ],
+   [
+    "villa-azura",
     2.0
    ],
    [
@@ -53416,10 +53846,6 @@
     4.5
    ],
    [
-    "villa-ceres",
-    4.5
-   ],
-   [
     "villa-charo",
     4.5
    ],
@@ -53693,6 +54119,10 @@
   "near": [
    [
     "can-elyza",
+    0.5
+   ],
+   [
+    "can-zen",
     0.5
    ],
    [
@@ -54206,10 +54636,6 @@
     4.0
    ],
    [
-    "villa-ceres",
-    4.0
-   ],
-   [
     "villa-dama",
     4.0
    ],
@@ -54504,6 +54930,10 @@
    ],
    [
     "can-elyza",
+    2.5
+   ],
+   [
+    "can-zen",
     2.5
    ],
    [
@@ -55426,6 +55856,10 @@
    ],
    [
     "villa-ashley",
+    4.5
+   ],
+   [
+    "villa-azura",
     4.5
    ],
    [
@@ -57363,6 +57797,10 @@
     4.0
    ],
    [
+    "can-susa",
+    4.5
+   ],
+   [
     "casa-alhena",
     4.5
    ],
@@ -57882,6 +58320,10 @@
    ],
    [
     "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
     0.5
    ],
    [
@@ -58421,6 +58863,10 @@
     4.5
    ],
    [
+    "can-zen",
+    4.5
+   ],
+   [
     "villa-bless",
     4.5
    ],
@@ -58719,6 +59165,10 @@
    "issues": []
   },
   "near": [
+   [
+    "can-zen",
+    0.5
+   ],
    [
     "villa-terra",
     0.5
@@ -59802,6 +60252,10 @@
     2.0
    ],
    [
+    "villa-azura",
+    2.0
+   ],
+   [
     "villa-ibiza-bay",
     2.0
    ],
@@ -60784,10 +61238,6 @@
     2.0
    ],
    [
-    "villa-ceres",
-    2.0
-   ],
-   [
     "can-danza",
     2.5
    ],
@@ -61209,10 +61659,6 @@
    ],
    [
     "es-palauet-duplex",
-    4.5
-   ],
-   [
-    "villa-ceres",
     4.5
    ],
    [
@@ -61987,6 +62433,10 @@
     3.5
    ],
    [
+    "can-susa",
+    4.0
+   ],
+   [
     "the-beach-house-cala-llenya",
     4.0
    ]
@@ -62640,6 +63090,10 @@
     1.0
    ],
    [
+    "villa-azura",
+    1.0
+   ],
+   [
     "villa-dalt-view",
     1.0
    ],
@@ -63006,10 +63460,6 @@
    [
     "casa-can-tina",
     1.0
-   ],
-   [
-    "villa-ceres",
-    1.5
    ],
    [
     "can-pajarito",
@@ -64016,10 +64466,6 @@
    ],
    [
     "casa-roma",
-    2.0
-   ],
-   [
-    "villa-ceres",
     2.0
    ],
    [
@@ -65330,6 +65776,10 @@
   },
   "near": [
    [
+    "can-zen",
+    0.5
+   ],
+   [
     "serene-sanctuary",
     0.5
    ],
@@ -65710,6 +66160,10 @@
    ],
    [
     "villa-allison",
+    1.0
+   ],
+   [
+    "villa-azura",
     1.0
    ],
    [
@@ -66596,10 +67050,6 @@
     3.5
    ],
    [
-    "villa-ceres",
-    3.5
-   ],
-   [
     "can-sahara",
     4.0
    ],
@@ -67122,6 +67572,10 @@
    ],
    [
     "villa-auren",
+    4.0
+   ],
+   [
+    "villa-azura",
     4.0
    ],
    [
@@ -67859,6 +68313,437 @@
   "image": "/assets/villas/villa-azhae/01-800.webp",
   "image_large": "/assets/villas/villa-azhae/01-1400.webp",
   "image_colour": "#60a1c3"
+ },
+ {
+  "slug": "villa-azura",
+  "name": "Villa Azura",
+  "tagline": "Luxury Villa in Cap Martinet, Ibiza",
+  "summary": "Villa Azura is situated in the exclusive area of Cap Martinet near Talamanca, this contemporary luxury villa enjoys breathtaking panoramic views over the Mediterranean Sea and the island of Formentera. Set within a…",
+  "description": [
+   "Villa Azura is situated in the exclusive area of Cap Martinet near Talamanca, this contemporary luxury villa enjoys breathtaking panoramic views over the Mediterranean Sea and the island of Formentera. Set within a peaceful private resort and just 50 meters from a secluded bay, the property offers exceptional privacy while remaining only a short drive from Ibiza Town, Marina Botafoch, and Talamanca Beach.",
+   "Designed for seamless indoor–outdoor living, the villa features spacious terraces, a swimming pool with sun loungers, and a stylish outdoor lounge ideal for relaxing or entertaining. The interiors are modern and elegantly furnished, with a bright living and dining area opening onto the terrace through large sliding glass doors, alongside a fully equipped contemporary kitchen.",
+   "With air conditioning throughout, a Sonos sound system, alarm security, electric carport, laundry room, and ample storage, this exceptional villa combines comfort, design, and one of Ibiza’s most sought-after locations, offering the perfect balance between tranquility and vibrant island living."
+  ],
+  "area": "Cap Martinet",
+  "area_key": "Cap Martinet",
+  "region": "ibiza",
+  "region_name": "Ibiza",
+  "district": "Ibiza",
+  "country": "Spain",
+  "bedrooms": 4,
+  "bathrooms": 4,
+  "sleeps": 8,
+  "price_from": 13860,
+  "price_to": 39600,
+  "price_on_request": false,
+  "min_nights": 7,
+  "short_stays": false,
+  "cleaning": "5 Cleanings per week",
+  "cleaning_charge": 0,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ETV-1696-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "Music System",
+   "Swimming Pool",
+   "Wifi",
+   "Sunloungers",
+   "Sea View",
+   "Lawn Area",
+   "Smart TV",
+   "Fully fitted kitchen"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "Swimming Pool",
+     "Sunloungers",
+     "Lawn Area"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "Music System",
+     "Wifi",
+     "Smart TV",
+     "Fully fitted kitchen"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Sea View"
+    ]
+   }
+  ],
+  "audience": [
+   "Couples",
+   "Families",
+   "Friends"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1479.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1441.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1283.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1188.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3059.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1223.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1084.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3009.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1099.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1164.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1209.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1365.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1214.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1233.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1226.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1248.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1250.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1269.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2217.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1326.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1428.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1434.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1544.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1549.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1554.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1569.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1684.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1574.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1589.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1619.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1629.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2892.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2912.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2902.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2937.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2947.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2672.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2667.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2625.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2687.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1789.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1799.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1809.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1814.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1824.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1839.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2635.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2647.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2742.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2757.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2782.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2792.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2797.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2802.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2817.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2872.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2957.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3002.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3032.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3056.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3074.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3089.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A3095.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2212 (1).jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A1338.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/19429/villa_images/1V9A2235.jpg"
+  ],
+  "lat": 38.92136,
+  "lng": 1.47395,
+  "v_id": 19429,
+  "v_uuid": "ab8343c2-36dd-44d6-9015-6432914c2629",
+  "nightly_from": 1980,
+  "nightly_to": 5658,
+  "rate_rows": 13,
+  "real_bedrooms": 5,
+  "real_bathrooms": 5,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1696-E",
+   "register_licence": "ETV1696E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA WAVE",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-balena",
+    0.5
+   ],
+   [
+    "can-nala",
+    0.5
+   ],
+   [
+    "villa-allison",
+    0.5
+   ],
+   [
+    "villa-capo",
+    0.5
+   ],
+   [
+    "villa-claudette",
+    0.5
+   ],
+   [
+    "villa-lyla",
+    0.5
+   ],
+   [
+    "villa-marti",
+    0.5
+   ],
+   [
+    "can-nemo",
+    1.0
+   ],
+   [
+    "cana-safari",
+    1.0
+   ],
+   [
+    "villa-abigail",
+    1.0
+   ],
+   [
+    "villa-dalt-view",
+    1.0
+   ],
+   [
+    "villa-equis",
+    1.0
+   ],
+   [
+    "casa-monigue",
+    1.5
+   ],
+   [
+    "can-mambo",
+    2.0
+   ],
+   [
+    "can-scarlett",
+    2.0
+   ],
+   [
+    "casa-bayona",
+    2.0
+   ],
+   [
+    "the-wave-ibiza",
+    2.0
+   ],
+   [
+    "villa-alyssa",
+    2.0
+   ],
+   [
+    "villa-ibiza-bay",
+    2.0
+   ],
+   [
+    "villa-ingrid",
+    2.0
+   ],
+   [
+    "villa-kni",
+    2.0
+   ],
+   [
+    "villa-livia",
+    2.0
+   ],
+   [
+    "villa-samy",
+    2.0
+   ],
+   [
+    "villa-serenza",
+    2.0
+   ],
+   [
+    "villa-noel",
+    2.5
+   ],
+   [
+    "villa-shiva",
+    2.5
+   ],
+   [
+    "villa-hazel",
+    3.0
+   ],
+   [
+    "villa-london",
+    3.0
+   ],
+   [
+    "villa-mini",
+    3.0
+   ],
+   [
+    "villa-sway",
+    3.0
+   ],
+   [
+    "villa-tuscany",
+    3.0
+   ],
+   [
+    "can-encore",
+    3.5
+   ],
+   [
+    "cana-serena",
+    3.5
+   ],
+   [
+    "casa-fourteen",
+    3.5
+   ],
+   [
+    "es-palauet-apartment",
+    3.5
+   ],
+   [
+    "es-palauet-duplex",
+    3.5
+   ],
+   [
+    "villa-ashley",
+    3.5
+   ],
+   [
+    "villa-infinite",
+    3.5
+   ],
+   [
+    "villa-jesus",
+    3.5
+   ],
+   [
+    "villa-jesus-for-four",
+    3.5
+   ],
+   [
+    "can-sip",
+    4.0
+   ],
+   [
+    "casa-clareta",
+    4.0
+   ],
+   [
+    "casa-valldaura-1",
+    4.0
+   ],
+   [
+    "casa-valldaura-2",
+    4.0
+   ],
+   [
+    "villa-apia",
+    4.0
+   ],
+   [
+    "villa-fico",
+    4.0
+   ],
+   [
+    "cana-gotas",
+    4.5
+   ],
+   [
+    "finca-lucia",
+    4.5
+   ],
+   [
+    "villa-judith",
+    4.5
+   ],
+   [
+    "villa-perla-blanca",
+    4.5
+   ],
+   [
+    "villa-zola",
+    4.5
+   ],
+   [
+    "can-cabrit",
+    5.0
+   ],
+   [
+    "can-sage",
+    5.0
+   ],
+   [
+    "villa-calm",
+    5.0
+   ],
+   [
+    "villa-de-golf",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/villa-azura/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7c939e"
+   },
+   {
+    "base": "villas/villa-azura/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7493a1"
+   },
+   {
+    "base": "villas/villa-azura/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#989ea0"
+   },
+   {
+    "base": "villas/villa-azura/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#7c97a5"
+   },
+   {
+    "base": "villas/villa-azura/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#899eaa"
+   },
+   {
+    "base": "villas/villa-azura/06",
+    "width": 1400,
+    "height": 933,
+    "colour": "#8da9b5"
+   }
+  ],
+  "image": "/assets/villas/villa-azura/01-800.webp",
+  "image_large": "/assets/villas/villa-azura/01-1400.webp",
+  "image_colour": "#7c939e"
  },
  {
   "slug": "villa-bailey",
@@ -68808,6 +69693,10 @@
     1.0
    ],
    [
+    "can-zen",
+    1.5
+   ],
+   [
     "serene-sanctuary",
     1.5
    ],
@@ -69078,6 +69967,10 @@
    "issues": []
   },
   "near": [
+   [
+    "can-zen",
+    0.5
+   ],
    [
     "los-pinos",
     0.5
@@ -69987,354 +70880,6 @@
   "image_colour": "#83827b"
  },
  {
-  "slug": "villa-ceres",
-  "name": "Villa Ceres",
-  "tagline": "A contemporary, chic villa close to Ibiza Town and Playa den Bossa",
-  "summary": "Villa Ceres is a contemporary villa set in the peaceful residential area of Sa Carroca, conveniently located just 10 minutes from Ibiza Town and the airport. Designed with clean architectural lines and bright open…",
-  "description": [
-   "Villa Ceres is a contemporary villa set in the peaceful residential area of Sa Carroca, conveniently located just 10 minutes from Ibiza Town and the airport. Designed with clean architectural lines and bright open spaces, the villa embraces Ibiza’s natural light and relaxed lifestyle.",
-   "Spanning 300 sqm, the property features a spacious living area with impressive high ceilings and large openings overlooking the pool and gardens. The outdoor spaces include generous lounge and dining areas, ideal for long summer afternoons and evenings with family and friends.",
-   "The villa offers four bedrooms distributed across two levels. On the upper floor, there are two master bedrooms, both with en-suite bathrooms and private outdoor terraces. On the ground floor, there are two additional bedrooms sharing a bathroom with shower located in the hallway. All bedrooms feature double beds, although one of the ground-floor bedrooms has a smaller double bed.",
-   "The kitchen has been designed with a sleek and practical layout and comes fully equipped with all essential appliances and amenities.",
-   "For entertainment, Villa Ceres includes a separate vintage billiard room, Bluetooth-compatible Bose sound systems both indoors and outdoors, and a large-screen television with Netflix access in the living room.",
-   "The garden offers a calm and private atmosphere surrounded by palm trees and Mediterranean greenery. The swimming pool measures 10m x 4m, providing the perfect place to relax during warm Ibiza days. Pool and garden maintenance are carried out weekly.",
-   "A dedicated laundry area is located at the rear of the villa, offering ample space for washing, ironing, and drying clothes.",
-   "Villa Ceres is fully fenced and equipped with an automatic gate and alarm system, ensuring both privacy and security. The property also offers ample parking. Just one minute away by car, guests will find a large shopping area, while the nearby Country Club offers paddle and tennis courts.",
-   "Combining modern comfort with an excellent location, Villa Ceres is an ideal choice for guests looking for a peaceful stay within easy reach of Ibiza’s most sought-after areas, including Playa d’en Bossa, Las Salinas, and Es Cavallet.",
-   "ROOM DISTRIBUTION",
-   "Top Floor\n• Master Bedroom – Bed 200 x 200, private outdoor terrace, en-suite bathroom\n• Second Master Bedroom – Bed 200 x 180, private outdoor terrace, en-suite bathroom",
-   "Ground Floor\n• Bedroom – Bed 200 x 160\n• Bedroom – Bed 200 x 140\n• Shared bathroom with shower"
-  ],
-  "area": "Sa Carroca",
-  "area_key": "Sa Carroca",
-  "region": "ibiza",
-  "region_name": "Ibiza",
-  "district": "Ibiza",
-  "country": "Spain",
-  "bedrooms": 4,
-  "bathrooms": 3,
-  "sleeps": 8,
-  "price_from": 5940,
-  "price_to": 14300,
-  "price_on_request": false,
-  "min_nights": 7,
-  "short_stays": false,
-  "cleaning": "1 Cleaning per week",
-  "cleaning_charge": 500,
-  "check_in": "16:00",
-  "check_out": "10:00",
-  "check_in_days": "Strictly Saturday-Saturday",
-  "license": "ETV-1796-E",
-  "dcc": false,
-  "api_switch_on": false,
-  "unpublished_on": "2026-12-15",
-  "amenities": [
-   "Air Conditioning",
-   "Al Fresco Dining",
-   "Alarm",
-   "BBQ",
-   "Fenced",
-   "Music System",
-   "Swimming Pool",
-   "TV - Satellite",
-   "Wifi",
-   "Hire Car Recommended",
-   "Safety Box",
-   "Sunloungers",
-   "Private Parking",
-   "Central Heating",
-   "Lawn Area",
-   "Smart TV",
-   "Urban View",
-   "Fully fitted kitchen",
-   "Terraces",
-   "Pool/Snooker Table",
-   "Underfloor Heating",
-   "Outdoor Music System"
-  ],
-  "amenity_groups": [
-   {
-    "title": "Outside",
-    "items": [
-     "Al Fresco Dining",
-     "BBQ",
-     "Swimming Pool",
-     "Sunloungers",
-     "Private Parking",
-     "Lawn Area",
-     "Terraces",
-     "Outdoor Music System"
-    ]
-   },
-   {
-    "title": "Inside",
-    "items": [
-     "Air Conditioning",
-     "Music System",
-     "TV - Satellite",
-     "Wifi",
-     "Safety Box",
-     "Central Heating",
-     "Smart TV",
-     "Fully fitted kitchen",
-     "Underfloor Heating"
-    ]
-   },
-   {
-    "title": "Setting",
-    "items": [
-     "Alarm",
-     "Fenced",
-     "Hire Car Recommended"
-    ]
-   },
-   {
-    "title": "Also included",
-    "items": [
-     "Urban View",
-     "Pool/Snooker Table"
-    ]
-   }
-  ],
-  "audience": [
-   "Private",
-   "Couples",
-   "Families",
-   "Friends",
-   "Honeymoon"
-  ],
-  "photos": [
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/01.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/03.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-20.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-5.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2023-04-17 at 10..jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/09.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/08.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/07.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/06.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-13.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/05.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-14.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/12.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-10.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-12.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-11.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-8.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/11.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/10.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-6.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-17.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-21.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13.-22.jpg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/14.jpeg",
-   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/206/villa_images/WhatsApp Image 2022-10-03 at 13..jpg"
-  ],
-  "lat": 38.90993,
-  "lng": 1.39513,
-  "v_id": 206,
-  "v_uuid": "5fc23eb8-abeb-402d-b658-8502d2604f39",
-  "nightly_from": 849,
-  "nightly_to": 2043,
-  "rate_rows": 12,
-  "real_bedrooms": 4,
-  "real_bathrooms": 3,
-  "licence_check": {
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1796-E",
-   "register_licence": "ETV1796E",
-   "register_places": 8,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "CAN COOL",
-   "issues": []
-  },
-  "near": [
-   [
-    "casa-roma",
-    0.5
-   ],
-   [
-    "can-sahara",
-    1.0
-   ],
-   [
-    "can-sahara-grande",
-    1.0
-   ],
-   [
-    "cana-sole",
-    1.5
-   ],
-   [
-    "can-caribe",
-    2.0
-   ],
-   [
-    "can-nik",
-    2.0
-   ],
-   [
-    "casa-can-tina",
-    2.0
-   ],
-   [
-    "can-danza",
-    2.5
-   ],
-   [
-    "can-captur",
-    3.0
-   ],
-   [
-    "can-pajarito",
-    3.0
-   ],
-   [
-    "villa-jeanette",
-    3.0
-   ],
-   [
-    "villa-andana",
-    3.5
-   ],
-   [
-    "villa-casita",
-    3.5
-   ],
-   [
-    "villa-fabienne",
-    3.5
-   ],
-   [
-    "villa-heidi",
-    3.5
-   ],
-   [
-    "villa-loopa",
-    3.5
-   ],
-   [
-    "villa-margo",
-    3.5
-   ],
-   [
-    "villa-nadal",
-    3.5
-   ],
-   [
-    "can-salvador",
-    4.0
-   ],
-   [
-    "villa-can-exotic",
-    4.0
-   ],
-   [
-    "villa-meghan",
-    4.0
-   ],
-   [
-    "villa-meghan-deluxe",
-    4.0
-   ],
-   [
-    "villa-meghan-grande",
-    4.0
-   ],
-   [
-    "villa-trinity",
-    4.0
-   ],
-   [
-    "can-orange",
-    4.5
-   ],
-   [
-    "can-tehani",
-    4.5
-   ],
-   [
-    "es-palauet-apartment",
-    4.5
-   ],
-   [
-    "es-palauet-duplex",
-    4.5
-   ],
-   [
-    "villa-centelleo",
-    4.5
-   ],
-   [
-    "villa-escondida",
-    4.5
-   ],
-   [
-    "villa-ronda",
-    4.5
-   ],
-   [
-    "villa-style",
-    4.5
-   ],
-   [
-    "can-nuri",
-    5.0
-   ],
-   [
-    "casa-valldaura-1",
-    5.0
-   ],
-   [
-    "casa-valldaura-2",
-    5.0
-   ]
-  ],
-  "images": [
-   {
-    "base": "villas/villa-ceres/01",
-    "width": 1400,
-    "height": 933,
-    "colour": "#7a8885"
-   },
-   {
-    "base": "villas/villa-ceres/02",
-    "width": 1400,
-    "height": 933,
-    "colour": "#687c85"
-   },
-   {
-    "base": "villas/villa-ceres/03",
-    "width": 1400,
-    "height": 933,
-    "colour": "#575347"
-   },
-   {
-    "base": "villas/villa-ceres/04",
-    "width": 1400,
-    "height": 933,
-    "colour": "#5f7358"
-   },
-   {
-    "base": "villas/villa-ceres/05",
-    "width": 1400,
-    "height": 933,
-    "colour": "#9e9083"
-   },
-   {
-    "base": "villas/villa-ceres/06",
-    "width": 1400,
-    "height": 933,
-    "colour": "#a8a49a"
-   }
-  ],
-  "image": "/assets/villas/villa-ceres/01-800.webp",
-  "image_large": "/assets/villas/villa-ceres/01-1400.webp",
-  "image_colour": "#7a8885"
- },
- {
   "slug": "villa-claudette",
   "name": "Villa Claudette",
   "tagline": "Luxury home with sensational sea views located in Cap Martinet",
@@ -70522,6 +71067,10 @@
    ],
    [
     "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
     0.5
    ],
    [
@@ -71605,6 +72154,10 @@
     5.0
    ],
    [
+    "villa-azura",
+    5.0
+   ],
+   [
     "villa-jesus",
     5.0
    ],
@@ -71865,6 +72418,10 @@
    ],
    [
     "can-mambo",
+    1.0
+   ],
+   [
+    "villa-azura",
     1.0
    ],
    [
@@ -72538,7 +73095,7 @@
   "bathrooms": 4,
   "sleeps": 8,
   "price_from": 50000,
-  "price_to": 267143,
+  "price_to": 150000,
   "price_on_request": false,
   "min_nights": 7,
   "short_stays": false,
@@ -72807,8 +73364,8 @@
   "v_id": 155,
   "v_uuid": "a6e7b687-be58-47d4-86c6-d7afcd5f7dc4",
   "nightly_from": 7143,
-  "nightly_to": 70000,
-  "rate_rows": 14,
+  "nightly_to": 21429,
+  "rate_rows": 10,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -73241,6 +73798,10 @@
     3.0
    ],
    [
+    "villa-azura",
+    3.0
+   ],
+   [
     "villa-capo",
     3.0
    ],
@@ -73606,7 +74167,7 @@
   "v_uuid": "487e2406-ddd3-4241-b2f1-5f1d5b4facc2",
   "nightly_from": 550,
   "nightly_to": 2122,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -74465,6 +75026,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-capo",
     3.5
    ],
@@ -74933,6 +75498,10 @@
     4.5
    ],
    [
+    "villa-azura",
+    4.5
+   ],
+   [
     "villa-capo",
     4.5
    ],
@@ -75342,6 +75911,10 @@
     2.0
    ],
    [
+    "villa-azura",
+    2.0
+   ],
+   [
     "villa-jesus",
     2.0
    ],
@@ -75729,6 +76302,10 @@
     4.5
    ],
    [
+    "can-susa",
+    5.0
+   ],
+   [
     "villa-mia",
     5.0
    ],
@@ -76042,6 +76619,10 @@
    ],
    [
     "villa-ashley",
+    2.0
+   ],
+   [
+    "villa-azura",
     2.0
    ],
    [
@@ -77428,7 +78009,7 @@
   "license": "ETV-1284-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-23",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -78192,10 +78773,6 @@
     3.5
    ],
    [
-    "villa-ceres",
-    3.5
-   ],
-   [
     "villa-nia",
     3.5
    ],
@@ -78896,6 +79473,10 @@
    ],
    [
     "villa-apia",
+    2.5
+   ],
+   [
+    "villa-azura",
     2.5
    ],
    [
@@ -79669,6 +80250,10 @@
    ],
    [
     "can-octavia",
+    4.5
+   ],
+   [
+    "can-susa",
     4.5
    ],
    [
@@ -80701,6 +81286,10 @@
     2.5
    ],
    [
+    "villa-azura",
+    2.5
+   ],
+   [
     "villa-ibiza-bay",
     2.5
    ],
@@ -81200,6 +81789,10 @@
     3.0
    ],
    [
+    "villa-azura",
+    3.0
+   ],
+   [
     "villa-ibiza-bay",
     3.0
    ],
@@ -81323,13 +81916,13 @@
     "base": "villas/villa-sway/04",
     "width": 1400,
     "height": 933,
-    "colour": "#9dafc0"
+    "colour": "#9db0c0"
    },
    {
     "base": "villas/villa-sway/05",
     "width": 1400,
     "height": 933,
-    "colour": "#737e78"
+    "colour": "#737f78"
    },
    {
     "base": "villas/villa-sway/06",
@@ -81577,6 +82170,10 @@
    [
     "villa-sadie",
     3.5
+   ],
+   [
+    "can-susa",
+    4.0
    ],
    [
     "villa-hilltopview",
@@ -82080,6 +82677,10 @@
   "near": [
    [
     "can-elyza",
+    0.5
+   ],
+   [
+    "can-zen",
     0.5
    ],
    [
@@ -82786,10 +83387,6 @@
    ],
    [
     "villa-centelleo",
-    3.0
-   ],
-   [
-    "villa-ceres",
     3.0
    ],
    [
@@ -84723,6 +85320,10 @@
    ],
    [
     "finca-lucia",
+    3.5
+   ],
+   [
+    "villa-azura",
     3.5
    ],
    [
@@ -87504,6 +88105,10 @@
     2.0
    ],
    [
+    "villa-azura",
+    2.0
+   ],
+   [
     "villa-claudette",
     2.0
    ],
@@ -87936,6 +88541,254 @@
   "image_colour": "#6f8987"
  },
  {
+  "slug": "can-susa",
+  "name": "Can Susa",
+  "tagline": "Beautiful family finca in San Carlos",
+  "summary": "Nestled in the enchanting village of San Carlos, a place rich in spiritual energy and natural beauty, Can de Baix is a stunning Ibicenco-style finca that offers the perfect retreat. Surrounded by breathtaking…",
+  "description": [
+   "Nestled in the enchanting village of San Carlos, a place rich in spiritual energy and natural beauty, Can de Baix is a stunning Ibicenco-style finca that offers the perfect retreat. Surrounded by breathtaking countryside, this peaceful oasis is ideal for families and those seeking relaxation and wonder.",
+   "The home features a cozy living room, a well-equipped kitchen, and 3 inviting bedrooms (two with twin beds), along with 2 bathrooms. Thoughtfully designed for comfort, the villa includes Wi-Fi, air conditioning in the bedrooms, an alarm system, and satellite TV.",
+   "Step outside to discover beautifully landscaped gardens, sun-soaked terraces, and a refreshing swimming pool. An outdoor kitchen with a large dining area beneath a wooden pergola creates the perfect setting for al fresco meals. Unwind on a sun lounger, take in the fragrance of the citrus orchard, and immerse yourself in the serene magic of San Carlos."
+  ],
+  "area": "San Carlos",
+  "area_key": "San Carlos",
+  "region": "santa-eulalia",
+  "region_name": "Santa Eulalia",
+  "district": "Santa Eulalia del Rio",
+  "country": "Spain",
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sleeps": 6,
+  "price_from": 3850,
+  "price_to": 4720,
+  "price_on_request": false,
+  "min_nights": 5,
+  "short_stays": false,
+  "cleaning": "0 - Final Cleaning",
+  "cleaning_charge": 500,
+  "check_in": "16:00",
+  "check_out": "10:00",
+  "check_in_days": "Flexible check in days",
+  "license": "ETV-1626-E",
+  "dcc": false,
+  "api_switch_on": false,
+  "unpublished_on": null,
+  "amenities": [
+   "Air Conditioning",
+   "Al Fresco Dining",
+   "Alarm",
+   "BBQ",
+   "Country View",
+   "Fenced",
+   "Swimming Pool",
+   "TV - Satellite",
+   "Wifi",
+   "Hire Car Recommended",
+   "Sunloungers",
+   "Fireplace",
+   "Private Parking",
+   "Fully fitted kitchen",
+   "Terraces",
+   "Outdoor Kitchen",
+   "Eco Tax on arrival 2.20€ per day per adult over 15"
+  ],
+  "amenity_groups": [
+   {
+    "title": "Outside",
+    "items": [
+     "Al Fresco Dining",
+     "BBQ",
+     "Swimming Pool",
+     "Sunloungers",
+     "Private Parking",
+     "Terraces",
+     "Outdoor Kitchen"
+    ]
+   },
+   {
+    "title": "Inside",
+    "items": [
+     "Air Conditioning",
+     "TV - Satellite",
+     "Wifi",
+     "Fireplace",
+     "Fully fitted kitchen"
+    ]
+   },
+   {
+    "title": "Setting",
+    "items": [
+     "Alarm",
+     "Country View",
+     "Fenced",
+     "Hire Car Recommended"
+    ]
+   },
+   {
+    "title": "Also included",
+    "items": [
+     "Eco Tax on arrival 2.20€ per day per adult over 15"
+    ]
+   }
+  ],
+  "audience": [
+   "Private",
+   "Couples",
+   "Families"
+  ],
+  "photos": [
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-73.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-55.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-44.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-63.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-2.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-100.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-34.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-82.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-36.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-3.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-11.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-5.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-10.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-25.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-27.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-23.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-17.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-21.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-14.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-12.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-54.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-59.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-61.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-72.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-68.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-70.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-71.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-64.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-57.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-77.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-81.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-84.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22.jpg",
+   "https://plstaticserviceaccount-lvs-wcp-euwe-g8bceahmfxd3gdaa.z01.azurefd.net/customappcontent/Client/INVENIO/bp/8317/villa_images/Can Andreuet.byjd.22-75.jpg"
+  ],
+  "lat": 39.04376,
+  "lng": 1.54886,
+  "v_id": 8317,
+  "v_uuid": "98de65de-2fad-4c60-aac6-4e52a40a2fdf",
+  "nightly_from": 550,
+  "nightly_to": 675,
+  "rate_rows": 6,
+  "real_bedrooms": 3,
+  "real_bathrooms": 2,
+  "licence_check": {
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1626-E",
+   "register_licence": "ETV1626E",
+   "register_places": 6,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CA N´ANDREUET DE BAIX",
+   "issues": []
+  },
+  "near": [
+   [
+    "can-gabriel",
+    3.5
+   ],
+   [
+    "villa-brisa",
+    3.5
+   ],
+   [
+    "can-brooke",
+    4.0
+   ],
+   [
+    "can-sef",
+    4.0
+   ],
+   [
+    "cana-calma",
+    4.0
+   ],
+   [
+    "the-beach-house-cala-llenya",
+    4.0
+   ],
+   [
+    "villa-trevi",
+    4.0
+   ],
+   [
+    "villa-xantara",
+    4.0
+   ],
+   [
+    "can-alivia",
+    4.5
+   ],
+   [
+    "villa-lino",
+    4.5
+   ],
+   [
+    "villa-sadie",
+    4.5
+   ],
+   [
+    "villa-serenya",
+    4.5
+   ],
+   [
+    "villa-libelula",
+    5.0
+   ]
+  ],
+  "images": [
+   {
+    "base": "villas/can-susa/01",
+    "width": 1400,
+    "height": 933,
+    "colour": "#a2a7a3"
+   },
+   {
+    "base": "villas/can-susa/02",
+    "width": 1400,
+    "height": 933,
+    "colour": "#82887b"
+   },
+   {
+    "base": "villas/can-susa/03",
+    "width": 1400,
+    "height": 933,
+    "colour": "#969f9a"
+   },
+   {
+    "base": "villas/can-susa/04",
+    "width": 1400,
+    "height": 933,
+    "colour": "#9a836d"
+   },
+   {
+    "base": "villas/can-susa/05",
+    "width": 1400,
+    "height": 933,
+    "colour": "#9ea794"
+   },
+   {
+    "base": "villas/can-susa/06",
+    "width": 1400,
+    "height": 2100,
+    "colour": "#959e93"
+   }
+  ],
+  "image": "/assets/villas/can-susa/01-800.webp",
+  "image_large": "/assets/villas/can-susa/01-1400.webp",
+  "image_colour": "#a2a7a3"
+ },
+ {
   "slug": "cana-gotas",
   "name": "Cana Gotas",
   "tagline": "Five Terraces, Fruit Gardens, and Rooftop Sunsets in Roca Llisa",
@@ -88299,6 +89152,10 @@
     4.5
    ],
    [
+    "villa-azura",
+    4.5
+   ],
+   [
     "villa-jesus",
     4.5
    ],
@@ -88631,6 +89488,10 @@
    ],
    [
     "can-senna",
+    5.0
+   ],
+   [
+    "can-zen",
     5.0
    ],
    [
@@ -88981,6 +89842,10 @@
    [
     "villa-shiva",
     1.5
+   ],
+   [
+    "villa-azura",
+    2.0
    ],
    [
     "villa-ingrid",
@@ -89483,6 +90348,10 @@
     4.0
    ],
    [
+    "villa-azura",
+    4.0
+   ],
+   [
     "villa-capo",
     4.0
    ],
@@ -89847,6 +90716,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-capo",
     3.5
    ],
@@ -89920,10 +90793,6 @@
    ],
    [
     "the-wave-ibiza",
-    4.5
-   ],
-   [
-    "villa-ceres",
     4.5
    ],
    [
@@ -90546,6 +91415,10 @@
     1.0
    ],
    [
+    "can-zen",
+    1.0
+   ],
+   [
     "villa-marita",
     1.0
    ],
@@ -90859,6 +91732,10 @@
    ],
    [
     "can-sef",
+    4.0
+   ],
+   [
+    "can-susa",
     4.0
    ],
    [
@@ -91187,10 +92064,6 @@
    ],
    [
     "casa-roma",
-    3.5
-   ],
-   [
-    "villa-ceres",
     3.5
    ],
    [
@@ -92009,10 +92882,6 @@
    ],
    [
     "villa-buena-ibiza",
-    4.5
-   ],
-   [
-    "villa-ceres",
     4.5
    ],
    [
@@ -92844,6 +93713,10 @@
     3.0
    ],
    [
+    "villa-azura",
+    3.0
+   ],
+   [
     "villa-capo",
     3.0
    ],
@@ -93319,10 +94192,6 @@
     3.5
    ],
    [
-    "villa-ceres",
-    3.5
-   ],
-   [
     "villa-escondida",
     3.5
    ],
@@ -93636,7 +94505,7 @@
   "v_uuid": "1b74d93d-189b-4c62-8aef-4707e10705c4",
   "nightly_from": 935,
   "nightly_to": 2358,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -93669,6 +94538,10 @@
    ],
    [
     "villa-allison",
+    0.5
+   ],
+   [
+    "villa-azura",
     0.5
    ],
    [
@@ -94335,6 +95208,10 @@
    ],
    [
     "villa-auren",
+    4.5
+   ],
+   [
+    "villa-azura",
     4.5
    ],
    [
@@ -95057,6 +95934,10 @@
     4.0
    ],
    [
+    "villa-azura",
+    4.0
+   ],
+   [
     "villa-larish",
     4.0
    ],
@@ -95094,10 +95975,6 @@
    ],
    [
     "casa-roma",
-    5.0
-   ],
-   [
-    "villa-ceres",
     5.0
    ]
   ],
@@ -95438,6 +96315,10 @@
     4.0
    ],
    [
+    "villa-azura",
+    4.0
+   ],
+   [
     "villa-claudette",
     4.0
    ],
@@ -95479,10 +96360,6 @@
    ],
    [
     "casa-roma",
-    5.0
-   ],
-   [
-    "villa-ceres",
     5.0
    ]
   ],
@@ -95754,6 +96631,10 @@
     3.5
    ],
    [
+    "can-zen",
+    3.5
+   ],
+   [
     "los-pinos",
     3.5
    ],
@@ -95926,7 +96807,7 @@
   "license": "ETV-2573–E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": null,
+  "unpublished_on": "2026-12-23",
   "amenities": [
    "Air Conditioning",
    "Al Fresco Dining",
@@ -96694,6 +97575,10 @@
    [
     "villa-vidal",
     4.5
+   ],
+   [
+    "villa-azura",
+    5.0
    ]
   ],
   "images": [
@@ -96949,6 +97834,10 @@
    ],
    [
     "the-wave-ibiza",
+    1.5
+   ],
+   [
+    "villa-azura",
     1.5
    ],
    [
@@ -97433,13 +98322,13 @@
     "base": "villas/finca-milena/01",
     "width": 1400,
     "height": 933,
-    "colour": "#7a7e70"
+    "colour": "#7a7f70"
    },
    {
     "base": "villas/finca-milena/02",
     "width": 1400,
     "height": 933,
-    "colour": "#6d7464"
+    "colour": "#6d7463"
    },
    {
     "base": "villas/finca-milena/03",
@@ -97457,7 +98346,7 @@
     "base": "villas/finca-milena/05",
     "width": 1400,
     "height": 933,
-    "colour": "#a18e7b"
+    "colour": "#a18f7b"
    },
    {
     "base": "villas/finca-milena/06",
@@ -97468,7 +98357,7 @@
   ],
   "image": "/assets/villas/finca-milena/01-800.webp",
   "image_large": "/assets/villas/finca-milena/01-1400.webp",
-  "image_colour": "#7a7e70"
+  "image_colour": "#7a7f70"
  },
  {
   "slug": "villa-douglas",
@@ -98026,6 +98915,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-lyla",
     3.5
    ],
@@ -98289,7 +99182,7 @@
   "v_uuid": "4860681e-26f3-41ee-b5c3-b411271a35ae",
   "nightly_from": 315,
   "nightly_to": 715,
-  "rate_rows": 14,
+  "rate_rows": 13,
   "real_bedrooms": 2,
   "real_bathrooms": 2,
   "licence_check": {
@@ -98450,6 +99343,10 @@
    ],
    [
     "villa-allison",
+    3.0
+   ],
+   [
+    "villa-azura",
     3.0
    ],
    [
@@ -98884,6 +99781,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-lyla",
     3.5
    ],
@@ -99204,6 +100105,10 @@
     3.5
    ],
    [
+    "villa-azura",
+    3.5
+   ],
+   [
     "villa-capo",
     3.5
    ],
@@ -99277,10 +100182,6 @@
    ],
    [
     "the-wave-ibiza",
-    4.5
-   ],
-   [
-    "villa-ceres",
     4.5
    ],
    [
@@ -99616,10 +100517,6 @@
    ],
    [
     "casa-roma",
-    4.0
-   ],
-   [
-    "villa-ceres",
     4.0
    ],
    [

@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-22",
+ "checked_on": "2026-12-23",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -1034,6 +1034,19 @@
    "register_name": "VILLA SUSAN",
    "issues": []
   },
+  "98de65de-2fad-4c60-aac6-4e52a40a2fdf": {
+   "name": "Can Susa",
+   "slug": "can-susa",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1626-E",
+   "register_licence": "ETV1626E",
+   "register_places": 6,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "CA N´ANDREUET DE BAIX",
+   "issues": []
+  },
   "e9de14fc-9c93-46ca-a7e5-6584885bb149": {
    "name": "Can Tehani",
    "slug": "can-tehani",
@@ -1112,6 +1125,19 @@
    "register_municipality": "SANT JOAN DE LABRITJA",
    "register": "habitatges-turistics",
    "register_name": "CASA LA VISTA",
+   "issues": []
+  },
+  "f8d0ba6f-2a73-4014-a6ec-eb58288f3c23": {
+   "name": "Can Zen",
+   "slug": "can-zen",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-2619-E",
+   "register_licence": "ETV2619E",
+   "register_places": 12,
+   "register_municipality": "SANT JOSEP DE SA TALAIA",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA ZELA",
    "issues": []
   },
   "a1f34a77-76f6-47bc-a844-30fbbf1011d5": {
@@ -1733,6 +1759,19 @@
    "register_name": "CAN MARINA",
    "issues": []
   },
+  "ab8343c2-36dd-44d6-9015-6432914c2629": {
+   "name": "Villa Azura",
+   "slug": "villa-azura",
+   "status": "verified",
+   "ok": true,
+   "licence": "ETV-1696-E",
+   "register_licence": "ETV1696E",
+   "register_places": 8,
+   "register_municipality": "SANTA EULARIA DES RIU",
+   "register": "habitatges-turistics",
+   "register_name": "VILLA WAVE",
+   "issues": []
+  },
   "f998cd45-6388-4e7a-994e-862560e9491d": {
    "name": "Villa Bailey",
    "slug": "villa-bailey",
@@ -1954,19 +1993,6 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "VILLA CENTELLEO",
-   "issues": []
-  },
-  "5fc23eb8-abeb-402d-b658-8502d2604f39": {
-   "name": "Villa Ceres",
-   "slug": "villa-ceres",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1796-E",
-   "register_licence": "ETV1796E",
-   "register_places": 8,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "CAN COOL",
    "issues": []
   },
   "eee6e598-ee82-4075-9b20-1f7f9aa36550": {
@@ -3440,7 +3466,7 @@
  "counts": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 255
+  "verified": 257
  },
  "hidden": [],
  "flagged": [
