@@ -1,6 +1,6 @@
 {
  "register_as_of": "2026-11-03",
- "checked_on": "2026-12-24",
+ "checked_on": "2026-12-25",
  "villas": {
   "2be55f4f-1103-4c38-ad6d-e3c0f5ba069c": {
    "name": "Alegre Blue",
@@ -200,21 +200,6 @@
    "register": "habitatges-turistics",
    "register_name": "CAN PEP MAÑA",
    "issues": []
-  },
-  "5df336ed-657f-4269-9e22-138b305f242e": {
-   "name": "Can Beso",
-   "slug": "can-beso",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1191-E",
-   "register_licence": "ETV1191E",
-   "register_places": 10,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "CAN TUMAS",
-   "issues": [
-    "Shown for 12 guests; the register allows 10 places"
-   ]
   },
   "9293ab5e-220d-4eb2-85d1-64046b0e8acd": {
    "name": "Can Best",
@@ -1356,19 +1341,6 @@
    "register_name": "BOHEMIAN PEARL",
    "issues": []
   },
-  "dba98a71-47e0-4cf1-92ce-71f9598005f9": {
-   "name": "El Sueno Marino",
-   "slug": "el-sueno-marino",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-0933-E",
-   "register_licence": "ETV0933E",
-   "register_places": 10,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "CASA LINEA",
-   "issues": []
-  },
   "ad6e3c4e-1fcf-47d0-9def-71afa337e6b2": {
    "name": "Es Palauet Apartment",
    "slug": "es-palauet-apartment",
@@ -1717,21 +1689,6 @@
    "register": "habitatges-turistics",
    "register_name": "ES MAIOLS A",
    "issues": []
-  },
-  "57b16833-7b4d-46e1-8250-cff16e473153": {
-   "name": "Villa Auren",
-   "slug": "villa-auren",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-1483-E",
-   "register_licence": "ETV1483E",
-   "register_places": 8,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "CASA OASIS",
-   "issues": [
-    "Shown for 11 guests; the register allows 8 places"
-   ]
   },
   "073df9c8-8aff-4d78-a38b-b216c7684ebe": {
    "name": "Villa Aurora",
@@ -2415,19 +2372,6 @@
    "register_name": "CASA JAIA",
    "issues": []
   },
-  "2faff1c3-457d-4c41-b98e-608f6e97f737": {
-   "name": "Villa Jayden",
-   "slug": "villa-jayden",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV/2165-E",
-   "register_licence": "ETV2165E",
-   "register_places": 6,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "SA CALETA HILL",
-   "issues": []
-  },
   "80e1df34-04b1-4b5c-9524-99f34cc89be3": {
    "name": "Villa Jeanette",
    "slug": "villa-jeanette",
@@ -2538,19 +2482,6 @@
    "register_name": "CAN COSMI",
    "issues": []
   },
-  "8f7a0e01-6389-4c1c-a069-df4ad7c5404e": {
-   "name": "Villa Lino",
-   "slug": "villa-lino",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2241-E",
-   "register_licence": "ETV2241E",
-   "register_places": 12,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "CA NA MESTRA",
-   "issues": []
-  },
   "fed5a5a2-40c8-4d1e-8b22-07e94d483588": {
    "name": "Villa Livia",
    "slug": "villa-livia",
@@ -2640,19 +2571,6 @@
    "register_municipality": "SANT JOSEP DE SA TALAIA",
    "register": "habitatges-turistics",
    "register_name": "LAS ARENAS",
-   "issues": []
-  },
-  "4bd0e80f-6813-4eab-9f7a-bb8312e3d673": {
-   "name": "Villa Maia",
-   "slug": "villa-maia",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2151-E",
-   "register_licence": "ETV2151E",
-   "register_places": 9,
-   "register_municipality": "SANT JOSEP DE SA TALAIA",
-   "register": "habitatges-turistics",
-   "register_name": "VILLA VIOLA",
    "issues": []
   },
   "0e185320-b09f-4a24-abcc-fea8694eaa62": {
@@ -3306,19 +3224,6 @@
    "register_name": "CASA TOSKAN",
    "issues": []
   },
-  "4af7c460-fa77-4796-ab2c-5da599eb048a": {
-   "name": "Villa Vanessa",
-   "slug": "villa-vanessa",
-   "status": "verified",
-   "ok": true,
-   "licence": "ETV-2585-E",
-   "register_licence": "ETV2585E",
-   "register_places": 12,
-   "register_municipality": "SANTA EULARIA DES RIU",
-   "register": "habitatges-turistics",
-   "register_name": "CAN GECO",
-   "issues": []
-  },
   "457fc290-3889-4435-9c67-f7d7781dda04": {
    "name": "Villa Vidal",
    "slug": "villa-vidal",
@@ -3466,13 +3371,12 @@
  "counts": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 257
+  "verified": 250
  },
  "hidden": [],
  "flagged": [
   "Can Arte",
   "Can Aspen",
-  "Can Beso",
   "Can Brooke",
   "Can Milna",
   "Can Milna Deluxe",
@@ -3495,7 +3399,6 @@
   "Finca Utopia Xarraca",
   "La Flaca",
   "Villa Apia",
-  "Villa Auren",
   "Villa Buena Ibiza",
   "Villa Fico",
   "Villa Ingrid",
