@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-30T12:33:45Z",
+ "fetched_at": "2026-12-31T12:53:53Z",
  "destination": "Ibiza",
  "api_host": "api.inveniohomes.com",
- "available_in_account": 2735,
- "published": 261,
+ "available_in_account": 2736,
+ "published": 259,
  "api_switch_on": 89,
- "recently_unpublished": 14,
+ "recently_unpublished": 13,
  "dcc": 17,
  "regions": 5,
  "areas": 44,
- "photos": 1565,
+ "photos": 1553,
  "min_price": 1455,
  "max_price": 186516,
  "max_sleeps": 28,
  "licence_check": {
   "format_differs": 2,
   "not_in_register": 1,
-  "verified": 258
+  "verified": 256
  },
  "licence_hidden": 0
 }
