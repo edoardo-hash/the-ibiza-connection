@@ -507,7 +507,7 @@
   "v_uuid": "4f976bc3-e520-4789-b94d-1e699cfce86b",
   "nightly_from": 6600,
   "nightly_to": 11000,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 11,
   "real_bathrooms": 10,
   "licence_check": {
@@ -1514,7 +1514,7 @@
   "v_uuid": "e7a2a8ce-63de-4933-bdb2-0d134e076a3b",
   "nightly_from": 1573,
   "nightly_to": 4400,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 9,
   "real_bathrooms": 11,
   "licence_check": {
@@ -1882,9 +1882,9 @@
   "lng": 1.48865,
   "v_id": 369,
   "v_uuid": "be3fcb08-6dd8-4644-85a9-8b1fc0a95b8c",
-  "nightly_from": 1971,
+  "nightly_from": 2530,
   "nightly_to": 4558,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 8,
   "real_bathrooms": 7,
   "licence_check": {
@@ -2236,9 +2236,9 @@
   "lng": 1.30417,
   "v_id": 1106,
   "v_uuid": "79d89a93-81aa-43a8-b426-7b64ba45af4d",
-  "nightly_from": 4715,
+  "nightly_from": 6569,
   "nightly_to": 9508,
-  "rate_rows": 5,
+  "rate_rows": 4,
   "real_bedrooms": 9,
   "real_bathrooms": 9,
   "licence_check": {
@@ -3028,7 +3028,7 @@
   "v_uuid": "bab4ff1a-a272-4dc2-8f1e-0637d2053bea",
   "nightly_from": 1415,
   "nightly_to": 2633,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -3322,7 +3322,7 @@
   "v_uuid": "5df336ed-657f-4269-9e22-138b305f242e",
   "nightly_from": 1493,
   "nightly_to": 14850,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -3735,9 +3735,9 @@
   "lng": 1.37691,
   "v_id": 16318,
   "v_uuid": "925b6e38-2177-4be1-a353-fcc5e9032afc",
-  "nightly_from": 943,
+  "nightly_from": 1210,
   "nightly_to": 2507,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -3949,7 +3949,7 @@
   "bedrooms": 6,
   "bathrooms": 6,
   "sleeps": 12,
-  "price_from": 10472,
+  "price_from": 11550,
   "price_to": 29568,
   "price_on_request": false,
   "min_nights": 3,
@@ -4096,9 +4096,9 @@
   "lng": 1.48591,
   "v_id": 159,
   "v_uuid": "fb1a986d-b4c0-4636-be68-84543836634d",
-  "nightly_from": 1496,
+  "nightly_from": 1650,
   "nightly_to": 4224,
-  "rate_rows": 50,
+  "rate_rows": 49,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -4638,7 +4638,7 @@
   "v_uuid": "a1166e7b-39f2-4d88-afb7-a54883b91e41",
   "nightly_from": 2483,
   "nightly_to": 4950,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -4996,7 +4996,7 @@
   "v_uuid": "62cdf013-9b7c-44e4-8615-46d72a6c9318",
   "nightly_from": 1022,
   "nightly_to": 1415,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -5409,7 +5409,7 @@
   "v_uuid": "fb9529d3-6c51-4955-b72e-2e62e1958ae3",
   "nightly_from": 877,
   "nightly_to": 2051,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -7188,7 +7188,7 @@
   "v_uuid": "776f3315-5d60-45b1-b335-08369da4009a",
   "nightly_from": 693,
   "nightly_to": 6930,
-  "rate_rows": 18,
+  "rate_rows": 17,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -7583,9 +7583,9 @@
   "lng": 1.34262,
   "v_id": 9709,
   "v_uuid": "061e8895-4853-4cb4-8603-eb8f7be45ba7",
-  "nightly_from": 3929,
+  "nightly_from": 4400,
   "nightly_to": 9429,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -8012,9 +8012,9 @@
   "lng": 1.47939,
   "v_id": 227,
   "v_uuid": "e565b8f0-9f62-47dd-bc8f-6db93c96ee25",
-  "nightly_from": 1855,
+  "nightly_from": 2200,
   "nightly_to": 2200,
-  "rate_rows": 2,
+  "rate_rows": 1,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -8769,7 +8769,7 @@
   "v_uuid": "08dc2fd0-a549-4734-ab30-64edc61cc023",
   "nightly_from": 628,
   "nightly_to": 2161,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -9077,7 +9077,7 @@
   "v_uuid": "61f5c229-744c-49d6-b1f3-5631570088d7",
   "nightly_from": 2358,
   "nightly_to": 5029,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 7,
   "real_bathrooms": 6,
   "licence_check": {
@@ -9536,7 +9536,7 @@
   "v_uuid": "4a40a937-1fa3-4ad4-9bc0-db56fab986e5",
   "nightly_from": 786,
   "nightly_to": 2515,
-  "rate_rows": 22,
+  "rate_rows": 21,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -9926,7 +9926,7 @@
   "v_uuid": "3bb030c2-99bc-4737-a9cb-85c86bd62612",
   "nightly_from": 1666,
   "nightly_to": 4165,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -10428,7 +10428,7 @@
   "v_uuid": "e9de14fc-9c93-46ca-a7e5-6584885bb149",
   "nightly_from": 2572,
   "nightly_to": 6429,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 7,
   "real_bathrooms": 8,
   "licence_check": {
@@ -10937,7 +10937,7 @@
   "v_uuid": "2e5becff-5985-45c8-8038-93e932375aa6",
   "nightly_from": 2768,
   "nightly_to": 5715,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -11306,7 +11306,7 @@
   "v_uuid": "520702ac-3544-4770-bd95-a1d8adbaa511",
   "nightly_from": 2161,
   "nightly_to": 8800,
-  "rate_rows": 15,
+  "rate_rows": 14,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -11893,7 +11893,7 @@
   "v_uuid": "e2c5d919-edd7-4d0b-96e0-9ee1eb082ba9",
   "nightly_from": 629,
   "nightly_to": 2908,
-  "rate_rows": 14,
+  "rate_rows": 13,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -12355,7 +12355,7 @@
   "v_uuid": "acb19b6b-ef04-45bd-9449-cdd83eaa6b36",
   "nightly_from": 605,
   "nightly_to": 1383,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -12646,7 +12646,7 @@
   "v_uuid": "3f8398f2-941a-48d5-af86-3d1f53cae734",
   "nightly_from": 637,
   "nightly_to": 1572,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 7,
   "real_bathrooms": 6,
   "licence_check": {
@@ -13765,7 +13765,7 @@
   "v_uuid": "94678e3a-3a9a-4289-9b6a-0747128c152b",
   "nightly_from": 1965,
   "nightly_to": 4636,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -15128,7 +15128,7 @@
   "v_uuid": "eca65e40-b221-432e-85f7-6a331bd0d962",
   "nightly_from": 1586,
   "nightly_to": 4703,
-  "rate_rows": 49,
+  "rate_rows": 48,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -15948,7 +15948,7 @@
   "v_uuid": "e0db50cc-71f6-4c3c-9c7b-9bba4f7b3429",
   "nightly_from": 1800,
   "nightly_to": 4200,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 12,
   "real_bathrooms": 11,
   "licence_check": {
@@ -16844,7 +16844,7 @@
   "v_uuid": "92145a0b-0e21-4f55-85ae-ac3ad0360390",
   "nightly_from": 629,
   "nightly_to": 2750,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -18151,7 +18151,7 @@
   "v_uuid": "c753cad1-30f0-4e9d-b3f2-ab39ffb94f97",
   "nightly_from": 943,
   "nightly_to": 4086,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 9,
   "real_bathrooms": 8,
   "licence_check": {
@@ -18591,7 +18591,7 @@
   "v_uuid": "baef5895-0bbc-4685-af11-b9db2c0fe74c",
   "nightly_from": 1100,
   "nightly_to": 2602,
-  "rate_rows": 19,
+  "rate_rows": 18,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -18958,7 +18958,7 @@
   "v_uuid": "8915a428-1bd4-437c-86b7-feccf76dc561",
   "nightly_from": 943,
   "nightly_to": 3300,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -19446,7 +19446,7 @@
   "v_uuid": "e15bf762-2270-4a99-9466-a6dfeb54eac3",
   "nightly_from": 1965,
   "nightly_to": 4715,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -21187,7 +21187,7 @@
   "v_uuid": "0e185320-b09f-4a24-abcc-fea8694eaa62",
   "nightly_from": 2358,
   "nightly_to": 4950,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -23003,7 +23003,7 @@
   "v_uuid": "231e563f-a91b-48af-9622-ccafe5a6cbd9",
   "nightly_from": 865,
   "nightly_to": 1965,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -23982,7 +23982,7 @@
   "v_uuid": "8b2fd6dc-4fad-4943-9a0c-29e92f014a6e",
   "nightly_from": 1886,
   "nightly_to": 5500,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -24315,7 +24315,7 @@
   "v_uuid": "07af07d6-9ccf-4763-a11f-e3996c05143f",
   "nightly_from": 1179,
   "nightly_to": 3471,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -25020,7 +25020,7 @@
   "v_uuid": "34c5fc1f-d6c8-442e-97af-e6cdc3d07f6a",
   "nightly_from": 589,
   "nightly_to": 6322,
-  "rate_rows": 20,
+  "rate_rows": 19,
   "real_bedrooms": 6,
   "real_bathrooms": 4,
   "licence_check": {
@@ -25702,7 +25702,7 @@
   "v_uuid": "e1d9aa73-d553-4192-a915-ec482fde8a12",
   "nightly_from": 2129,
   "nightly_to": 4208,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -26781,7 +26781,7 @@
   "v_uuid": "05cbe639-a6e3-457d-abef-e4fa515f6541",
   "nightly_from": 2829,
   "nightly_to": 3458,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -27161,7 +27161,7 @@
   "v_uuid": "ca94a11c-9ee3-40ac-968d-9cb9d8f5f922",
   "nightly_from": 2947,
   "nightly_to": 7858,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -27710,7 +27710,7 @@
   "v_uuid": "4af7c460-fa77-4796-ab2c-5da599eb048a",
   "nightly_from": 1965,
   "nightly_to": 4465,
-  "rate_rows": 17,
+  "rate_rows": 16,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -28468,9 +28468,9 @@
   "lng": 1.22067,
   "v_id": 82,
   "v_uuid": "159d1fd8-5f4c-4d05-9c7a-4236dae0e0e6",
-  "nightly_from": 1210,
+  "nightly_from": 1330,
   "nightly_to": 3043,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -29571,9 +29571,9 @@
   "lng": 1.30985,
   "v_id": 220,
   "v_uuid": "931a43ed-023e-43ea-989d-3fe9ca5536c3",
-  "nightly_from": 880,
+  "nightly_from": 943,
   "nightly_to": 2515,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -29827,7 +29827,7 @@
   "v_uuid": "a9504ecd-6331-4a28-ad7d-d594a0cdb48d",
   "nightly_from": 1100,
   "nightly_to": 1980,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 7,
   "licence_check": {
@@ -30549,7 +30549,7 @@
   "v_uuid": "70a22162-ced1-4e7e-ad3e-7bab2ca75401",
   "nightly_from": 1415,
   "nightly_to": 12353,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -30861,7 +30861,7 @@
   "v_uuid": "a83f428c-54b1-4b95-aaa0-2f9479142a69",
   "nightly_from": 1650,
   "nightly_to": 2515,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 9,
   "real_bathrooms": 8,
   "licence_check": {
@@ -31721,7 +31721,7 @@
   "v_uuid": "ec0a9480-d5da-4d7c-a5ef-46789931e9c9",
   "nightly_from": 1572,
   "nightly_to": 3850,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 4,
   "licence_check": {
@@ -32392,7 +32392,7 @@
   "v_uuid": "601f3976-3acf-4e5a-9679-8bf5cd267071",
   "nightly_from": 644,
   "nightly_to": 1336,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 3,
   "licence_check": {
@@ -32697,7 +32697,7 @@
   "v_uuid": "ee922962-acd8-4a0a-b0e5-33f375433270",
   "nightly_from": 1022,
   "nightly_to": 1886,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -33230,7 +33230,7 @@
   "v_uuid": "58bcde38-3683-46a6-a729-dc35d11b356c",
   "nightly_from": 1100,
   "nightly_to": 2109,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -34367,9 +34367,9 @@
   "lng": 1.4452,
   "v_id": 816,
   "v_uuid": "8f090aca-ab07-4e48-b81b-af92d89bac4d",
-  "nightly_from": 2358,
+  "nightly_from": 3135,
   "nightly_to": 3607,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -34714,7 +34714,7 @@
   "v_uuid": "93448023-1a59-4973-ad2e-9da449a4ebc7",
   "nightly_from": 1210,
   "nightly_to": 2248,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -35036,7 +35036,7 @@
   "v_uuid": "6807c8cd-1daa-44a7-9ed3-cc1348b56851",
   "nightly_from": 695,
   "nightly_to": 2076,
-  "rate_rows": 38,
+  "rate_rows": 37,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -35307,9 +35307,9 @@
   "lng": 1.43974,
   "v_id": 1161,
   "v_uuid": "ef6b79fc-a60e-4e94-a2c0-7d0b23a07952",
-  "nightly_from": 605,
+  "nightly_from": 935,
   "nightly_to": 935,
-  "rate_rows": 2,
+  "rate_rows": 1,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -35606,9 +35606,9 @@
   "lng": 1.47518,
   "v_id": 7851,
   "v_uuid": "422056d9-7dc6-4f27-8280-06e7c8233324",
-  "nightly_from": 2436,
+  "nightly_from": 2695,
   "nightly_to": 2695,
-  "rate_rows": 2,
+  "rate_rows": 1,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -35939,7 +35939,7 @@
   "v_uuid": "d8b9294c-db7e-4260-9bd1-a1b86a89b34c",
   "nightly_from": 660,
   "nightly_to": 1089,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 5,
   "real_bathrooms": 6,
   "licence_check": {
@@ -36721,9 +36721,9 @@
   "lng": 1.45235,
   "v_id": 1198,
   "v_uuid": "982ec12a-6adc-4fb1-b744-034e2a76b971",
-  "nightly_from": 1100,
+  "nightly_from": 1309,
   "nightly_to": 1309,
-  "rate_rows": 2,
+  "rate_rows": 1,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -37045,9 +37045,9 @@
   "lng": 1.29881,
   "v_id": 872,
   "v_uuid": "9c11c75f-881e-4129-8a73-408ff346b544",
-  "nightly_from": 943,
+  "nightly_from": 1336,
   "nightly_to": 1729,
-  "rate_rows": 5,
+  "rate_rows": 4,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -37318,7 +37318,7 @@
   "v_uuid": "2362c75a-ea34-418d-893a-47d6bb33aabc",
   "nightly_from": 1022,
   "nightly_to": 3536,
-  "rate_rows": 14,
+  "rate_rows": 13,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -38179,9 +38179,9 @@
   "lng": 1.35634,
   "v_id": 554,
   "v_uuid": "4cbc29a5-782c-44d1-8ee3-98e62a628245",
-  "nightly_from": 865,
+  "nightly_from": 1038,
   "nightly_to": 2138,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 3,
   "licence_check": {
@@ -38468,9 +38468,9 @@
   "lng": 1.28997,
   "v_id": 2117,
   "v_uuid": "c6f07ad8-b8c8-4a28-b7ed-1c73877407ab",
-  "nightly_from": 979,
+  "nightly_from": 1540,
   "nightly_to": 3190,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -38814,7 +38814,7 @@
   "v_uuid": "50d0d1f9-e253-4748-9399-8a64078c2a1d",
   "nightly_from": 1415,
   "nightly_to": 3772,
-  "rate_rows": 18,
+  "rate_rows": 17,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -39239,7 +39239,7 @@
   "v_uuid": "071e8d5f-9ab5-4dbf-8a98-50f7a257e04e",
   "nightly_from": 943,
   "nightly_to": 4086,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -39992,9 +39992,9 @@
   "lng": 1.38259,
   "v_id": 7855,
   "v_uuid": "c04544dd-cd56-4f1f-a015-b79a72891d1f",
-  "nightly_from": 396,
+  "nightly_from": 436,
   "nightly_to": 1634,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 5,
   "real_bathrooms": 3,
   "licence_check": {
@@ -41067,7 +41067,7 @@
   "v_uuid": "593e9e3f-e94b-4d3f-80a4-54e55960b28a",
   "nightly_from": 9286,
   "nightly_to": 22143,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -41535,7 +41535,7 @@
   "v_uuid": "bf673d5e-8261-4155-ada8-ff2efeb875b1",
   "nightly_from": 943,
   "nightly_to": 4086,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -42632,7 +42632,7 @@
   "v_uuid": "4d18f5a3-87ce-4686-90b1-0eb086ddd0ce",
   "nightly_from": 396,
   "nightly_to": 5544,
-  "rate_rows": 16,
+  "rate_rows": 15,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -43042,9 +43042,9 @@
   "lng": 1.42231,
   "v_id": 1168,
   "v_uuid": "ded1897d-0c8d-4db0-b993-b7c832696c5d",
-  "nightly_from": 786,
+  "nightly_from": 1265,
   "nightly_to": 1485,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -43329,7 +43329,7 @@
   "v_uuid": "2b15c0fd-4a02-419d-828c-fb6a0b74a665",
   "nightly_from": 2122,
   "nightly_to": 2436,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 5,
   "real_bathrooms": 4,
   "licence_check": {
@@ -43755,7 +43755,7 @@
   "v_uuid": "a095e481-4d08-4d68-8678-7f0d896c23f6",
   "nightly_from": 1179,
   "nightly_to": 1650,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -44125,7 +44125,7 @@
   "v_uuid": "e771f93c-313a-4ce0-b52a-d02a81fd351f",
   "nightly_from": 1258,
   "nightly_to": 3137,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -44815,7 +44815,7 @@
   "v_uuid": "798225ee-194f-455e-8c36-693133905584",
   "nightly_from": 1415,
   "nightly_to": 2515,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -45307,7 +45307,7 @@
   "v_uuid": "3eae78ac-3600-465c-b3ca-3d81f0693ac0",
   "nightly_from": 2279,
   "nightly_to": 3300,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -45794,7 +45794,7 @@
   "v_uuid": "593fa913-51e7-4eb5-8bfe-d74f405540a9",
   "nightly_from": 2723,
   "nightly_to": 7779,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -47272,7 +47272,7 @@
   "v_uuid": "e1d6c33f-d1e9-4139-a992-cf4c774cff3d",
   "nightly_from": 1415,
   "nightly_to": 3572,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -48289,7 +48289,7 @@
   "v_uuid": "4d4c79ef-059d-4aaa-a268-46f07fb7ca51",
   "nightly_from": 7779,
   "nightly_to": 15558,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 8,
   "real_bathrooms": 8,
   "licence_check": {
@@ -48733,9 +48733,9 @@
   "lng": 1.39958,
   "v_id": 1232,
   "v_uuid": "752fed36-1450-4d56-882b-1183c02f4253",
-  "nightly_from": 3379,
+  "nightly_from": 3536,
   "nightly_to": 4479,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -49034,7 +49034,7 @@
   "v_uuid": "f9cebf85-2563-4a20-9981-41848382ee80",
   "nightly_from": 1100,
   "nightly_to": 1870,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -49881,7 +49881,7 @@
   "v_uuid": "de60b310-1b03-41fc-9256-1ede6c9b07f8",
   "nightly_from": 3143,
   "nightly_to": 4715,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 6,
   "licence_check": {
@@ -51079,9 +51079,9 @@
   "lng": 1.34092,
   "v_id": 17401,
   "v_uuid": "3065b54e-ddfb-446c-8190-e0a735f323f1",
-  "nightly_from": 1139,
+  "nightly_from": 1525,
   "nightly_to": 2530,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 6,
   "real_bathrooms": 8,
   "licence_check": {
@@ -52292,7 +52292,7 @@
   "v_uuid": "dbd3c2d4-5dc4-498c-b69a-f978475ef048",
   "nightly_from": 1048,
   "nightly_to": 2423,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -52699,7 +52699,7 @@
   "v_uuid": "234fca47-4bbf-48cf-93a7-1b3a4af4c6b3",
   "nightly_from": 3572,
   "nightly_to": 45000,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -54365,7 +54365,7 @@
   "v_uuid": "82984d73-e0a5-40aa-8a0d-1d21b42adc98",
   "nightly_from": 1981,
   "nightly_to": 5186,
-  "rate_rows": 23,
+  "rate_rows": 22,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -54753,9 +54753,9 @@
   "lng": 1.34133,
   "v_id": 150,
   "v_uuid": "1f845359-70eb-4def-830f-03df5b038b3f",
-  "nightly_from": 12143,
+  "nightly_from": 17143,
   "nightly_to": 26429,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 12,
   "real_bathrooms": 12,
   "licence_check": {
@@ -55124,7 +55124,7 @@
   "v_uuid": "5704c4e6-6afa-49c0-982b-1b76eb0d8d4e",
   "nightly_from": 1022,
   "nightly_to": 1415,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -55459,7 +55459,7 @@
   "v_uuid": "d45be8af-e90f-4129-a9d2-284aa02c8867",
   "nightly_from": 8572,
   "nightly_to": 9429,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -55894,7 +55894,7 @@
   "v_uuid": "89e71069-e246-424b-b650-8a8ae6f31dec",
   "nightly_from": 1886,
   "nightly_to": 2829,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -56398,7 +56398,7 @@
   "v_uuid": "48723692-d0e0-4586-9203-d2fff762d410",
   "nightly_from": 3041,
   "nightly_to": 8415,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 7,
   "real_bathrooms": 8,
   "licence_check": {
@@ -57043,7 +57043,7 @@
   "v_uuid": "f5526abb-9f3c-4275-aed6-5ebfe57056e4",
   "nightly_from": 575,
   "nightly_to": 2555,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -57958,9 +57958,9 @@
   "lng": 1.51309,
   "v_id": 184,
   "v_uuid": "e52660c8-33f9-4484-be3d-09c4112edef3",
-  "nightly_from": 792,
+  "nightly_from": 1053,
   "nightly_to": 2360,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -58550,7 +58550,7 @@
   "v_uuid": "8ad7b0f3-5566-45c8-baeb-c7f4103f3f7f",
   "nightly_from": 943,
   "nightly_to": 1258,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -58964,9 +58964,9 @@
   "lng": 1.26479,
   "v_id": 147,
   "v_uuid": "c62be673-a4ef-465b-9426-6bc68d51ffbc",
-  "nightly_from": 943,
+  "nightly_from": 1100,
   "nightly_to": 1886,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -60387,7 +60387,7 @@
   "v_uuid": "2807edf4-94cf-4e5b-b100-2debf646a7cf",
   "nightly_from": 990,
   "nightly_to": 2138,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -62197,7 +62197,7 @@
   "v_uuid": "69f7e082-f679-477e-94d0-e8b4ff348fab",
   "nightly_from": 1320,
   "nightly_to": 2200,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -62656,7 +62656,7 @@
   "v_uuid": "4e1a315f-d303-4938-afb6-5e3d3dc532b5",
   "nightly_from": 2286,
   "nightly_to": 14000,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -64039,7 +64039,7 @@
   "v_uuid": "a1f34a77-76f6-47bc-a844-30fbbf1011d5",
   "nightly_from": 1572,
   "nightly_to": 2200,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -64367,7 +64367,7 @@
   "v_uuid": "11f487fb-7b24-4bd0-ab77-b980aff32a25",
   "nightly_from": 786,
   "nightly_to": 1399,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -64692,7 +64692,7 @@
   "v_uuid": "78005492-88ef-4dc7-8349-a434eb421888",
   "nightly_from": 1425,
   "nightly_to": 1804,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -66798,7 +66798,7 @@
   "v_uuid": "73be8a15-2770-481d-a59a-4e49f182a515",
   "nightly_from": 1650,
   "nightly_to": 4636,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 5,
   "real_bathrooms": 6,
   "licence_check": {
@@ -67157,7 +67157,7 @@
   "v_uuid": "8c1fba59-753b-41fc-91d0-9969f5e4d952",
   "nightly_from": 396,
   "nightly_to": 1144,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 4,
   "real_bathrooms": 2,
   "licence_check": {
@@ -68098,7 +68098,7 @@
   "v_uuid": "073df9c8-8aff-4d78-a38b-b216c7684ebe",
   "nightly_from": 880,
   "nightly_to": 2358,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -69748,7 +69748,7 @@
   "v_uuid": "ff05e659-edc5-4037-b9b9-f9b6c4af7003",
   "nightly_from": 744,
   "nightly_to": 2475,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -70059,7 +70059,7 @@
   "v_uuid": "9a632db9-01ac-4f50-a7f1-d8e242e6395b",
   "nightly_from": 660,
   "nightly_to": 1089,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -70822,7 +70822,7 @@
   "v_uuid": "5a44b163-3a31-4991-9585-ec3a0e639071",
   "nightly_from": 1430,
   "nightly_to": 2750,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -71274,7 +71274,7 @@
   "v_uuid": "0ac83836-1122-48ed-8871-66f5a4a4048d",
   "nightly_from": 466,
   "nightly_to": 1743,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 3,
   "licence_check": {
@@ -73141,7 +73141,7 @@
   "v_uuid": "a6e7b687-be58-47d4-86c6-d7afcd5f7dc4",
   "nightly_from": 7143,
   "nightly_to": 21429,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -73935,7 +73935,7 @@
   "v_uuid": "487e2406-ddd3-4241-b2f1-5f1d5b4facc2",
   "nightly_from": 550,
   "nightly_to": 2122,
-  "rate_rows": 15,
+  "rate_rows": 14,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -77048,7 +77048,7 @@
   "v_uuid": "a8b7fb50-77c3-47d9-985c-da9f2790c4f1",
   "nightly_from": 550,
   "nightly_to": 1155,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -77537,7 +77537,7 @@
   "v_uuid": "76459e7c-6003-4286-9da2-0dff87c98258",
   "nightly_from": 1320,
   "nightly_to": 4400,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -78356,7 +78356,7 @@
   "v_uuid": "b049f8f5-e5df-4028-8cdd-20cc9d54abdf",
   "nightly_from": 1081,
   "nightly_to": 1572,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -78628,7 +78628,7 @@
   "v_uuid": "082ff8da-4a64-4598-965c-1accad1f3b46",
   "nightly_from": 377,
   "nightly_to": 1396,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 6,
   "real_bathrooms": 4,
   "licence_check": {
@@ -79099,7 +79099,7 @@
   "v_uuid": "1c83427b-86c4-47e9-ae65-b7cdcf729bfd",
   "nightly_from": 1132,
   "nightly_to": 3819,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -79461,7 +79461,7 @@
   "v_uuid": "22c3b2d6-ae4b-4384-bce6-6fea74ca309f",
   "nightly_from": 1331,
   "nightly_to": 2853,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -79884,7 +79884,7 @@
   "v_uuid": "1ea685a6-382a-4067-926e-5159a35a11d3",
   "nightly_from": 1572,
   "nightly_to": 5815,
-  "rate_rows": 13,
+  "rate_rows": 12,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -80442,7 +80442,7 @@
   "v_uuid": "3902ea3f-0b22-4790-8863-249f1efc987e",
   "nightly_from": 5343,
   "nightly_to": 10000,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 6,
   "real_bathrooms": 6,
   "licence_check": {
@@ -82165,7 +82165,7 @@
   "v_uuid": "432bf4bf-2db2-4caa-b4be-f33bd77d8f04",
   "nightly_from": 2955,
   "nightly_to": 3693,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -82418,7 +82418,7 @@
   "v_uuid": "e4041595-3dbb-444b-b6b5-ab7bd57ff949",
   "nightly_from": 616,
   "nightly_to": 616,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -83652,7 +83652,7 @@
   "v_uuid": "5e0d0f87-cb58-4491-a185-1e3837f0114c",
   "nightly_from": 2853,
   "nightly_to": 3922,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -84085,7 +84085,7 @@
   "v_uuid": "4d72a45f-7fce-48c0-b43a-1228532582be",
   "nightly_from": 1258,
   "nightly_to": 1320,
-  "rate_rows": 5,
+  "rate_rows": 4,
   "real_bedrooms": 4,
   "real_bathrooms": 4,
   "licence_check": {
@@ -84612,9 +84612,9 @@
   "lng": 1.32331,
   "v_id": 1136,
   "v_uuid": "7dfbaad5-5ea3-4b63-904f-a492c356ef7e",
-  "nightly_from": 1415,
+  "nightly_from": 1572,
   "nightly_to": 1572,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 6,
   "real_bathrooms": 5,
   "licence_check": {
@@ -84808,7 +84808,7 @@
   "license": "ETV-2312-E",
   "dcc": false,
   "api_switch_on": false,
-  "unpublished_on": "2026-12-31",
+  "unpublished_on": null,
   "amenities": [
    "Air Conditioning",
    "Alarm",
@@ -85382,7 +85382,7 @@
   "v_uuid": "a8ec48f9-ef5f-4da0-9c28-acd86c6f0fd7",
   "nightly_from": 2122,
   "nightly_to": 4243,
-  "rate_rows": 8,
+  "rate_rows": 12,
   "real_bedrooms": 9,
   "real_bathrooms": 10,
   "licence_check": {
@@ -86101,7 +86101,7 @@
   "v_uuid": "8c832cc8-2b49-4aea-a112-a0ea91e14040",
   "nightly_from": 473,
   "nightly_to": 748,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -87349,7 +87349,7 @@
   "v_uuid": "7a56b50e-6578-49b5-a9da-57f5cfd157c2",
   "nightly_from": 660,
   "nightly_to": 1018,
-  "rate_rows": 8,
+  "rate_rows": 7,
   "real_bedrooms": 3,
   "real_bathrooms": 3,
   "licence_check": {
@@ -87731,7 +87731,7 @@
   "v_uuid": "8b30acda-2fc0-48a7-ae28-8a6cb84ad3f0",
   "nightly_from": 521,
   "nightly_to": 4406,
-  "rate_rows": 51,
+  "rate_rows": 50,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -88428,7 +88428,7 @@
   "v_uuid": "98de65de-2fad-4c60-aac6-4e52a40a2fdf",
   "nightly_from": 550,
   "nightly_to": 675,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -89125,7 +89125,7 @@
   "v_uuid": "c1ee3aaa-550f-454c-98db-df066e2e5474",
   "nightly_from": 550,
   "nightly_to": 1155,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 4,
   "real_bathrooms": 3,
   "licence_check": {
@@ -90336,7 +90336,7 @@
   "v_uuid": "a83921b9-98d4-41e0-abc8-d12121bc09af",
   "nightly_from": 403,
   "nightly_to": 3203,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 2,
   "real_bathrooms": 2,
   "licence_check": {
@@ -90709,7 +90709,7 @@
   "v_uuid": "05e708f6-9c71-49a3-9adc-78ceb357461c",
   "nightly_from": 473,
   "nightly_to": 528,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -91109,7 +91109,7 @@
   "v_uuid": "154e625f-14f6-4bff-bc4c-287bf9bda1ed",
   "nightly_from": 1375,
   "nightly_to": 3610,
-  "rate_rows": 12,
+  "rate_rows": 11,
   "real_bedrooms": 5,
   "real_bathrooms": 5,
   "licence_check": {
@@ -91415,9 +91415,9 @@
   "lng": 1.57712,
   "v_id": 9733,
   "v_uuid": "12f557bd-36fd-4d25-8d36-c5f4130baf2e",
-  "nightly_from": 605,
+  "nightly_from": 660,
   "nightly_to": 825,
-  "rate_rows": 6,
+  "rate_rows": 5,
   "real_bedrooms": 3,
   "real_bathrooms": 3,
   "licence_check": {
@@ -92086,7 +92086,7 @@
   "v_uuid": "eee6e598-ee82-4075-9b20-1f7f9aa36550",
   "nightly_from": 1705,
   "nightly_to": 3355,
-  "rate_rows": 9,
+  "rate_rows": 8,
   "real_bedrooms": 3,
   "real_bathrooms": 3,
   "licence_check": {
@@ -93339,7 +93339,7 @@
   "v_uuid": "dead4e39-fd34-4cf4-86f8-205004678193",
   "nightly_from": 2200,
   "nightly_to": 3080,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 7,
   "real_bathrooms": 7,
   "licence_check": {
@@ -95136,7 +95136,7 @@
   "v_uuid": "6d28fa6d-a580-43e5-8622-34b8f8181b19",
   "nightly_from": 1281,
   "nightly_to": 1281,
-  "rate_rows": 2,
+  "rate_rows": 1,
   "real_bedrooms": 3,
   "real_bathrooms": 5,
   "licence_check": {
@@ -95438,9 +95438,9 @@
   "lng": 1.42991,
   "v_id": 19257,
   "v_uuid": "2d2f9751-7c52-4c07-8e7a-d8568e0a9f42",
-  "nightly_from": 198,
+  "nightly_from": 208,
   "nightly_to": 773,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -95807,9 +95807,9 @@
   "lng": 1.43384,
   "v_id": 19258,
   "v_uuid": "ad676935-0c88-48d9-b84c-581e3295edb4",
-  "nightly_from": 198,
+  "nightly_from": 208,
   "nightly_to": 773,
-  "rate_rows": 11,
+  "rate_rows": 10,
   "real_bedrooms": 3,
   "real_bathrooms": 2,
   "licence_check": {
@@ -96205,7 +96205,7 @@
   "v_uuid": "a2f9886d-6a6b-46fc-97d1-5bafd8e369c6",
   "nightly_from": 550,
   "nightly_to": 1069,
-  "rate_rows": 10,
+  "rate_rows": 9,
   "real_bedrooms": 4,
   "real_bathrooms": 2,
   "licence_check": {
@@ -96560,7 +96560,7 @@
   "v_uuid": "55887b5a-b3b7-4a20-b413-8a9951014177",
   "nightly_from": 550,
   "nightly_to": 550,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 2,
   "real_bathrooms": 3,
   "licence_check": {
@@ -97638,9 +97638,9 @@
   "lng": 1.45425,
   "v_id": 16590,
   "v_uuid": "cdfcedfd-1943-447c-baf9-a457e8aced58",
-  "nightly_from": 393,
+  "nightly_from": 407,
   "nightly_to": 495,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 2,
   "real_bathrooms": 2,
   "licence_check": {
@@ -98490,7 +98490,7 @@
   "v_uuid": "bfd0a5cc-03da-41c6-aa07-b2b5757a2223",
   "nightly_from": 330,
   "nightly_to": 363,
-  "rate_rows": 4,
+  "rate_rows": 3,
   "real_bedrooms": 1,
   "real_bathrooms": 1,
   "licence_check": {
@@ -98878,7 +98878,7 @@
   "v_uuid": "ad6e3c4e-1fcf-47d0-9def-71afa337e6b2",
   "nightly_from": 280,
   "nightly_to": 338,
-  "rate_rows": 7,
+  "rate_rows": 6,
   "real_bedrooms": 1,
   "real_bathrooms": 1,
   "licence_check": {
